@@ -1,0 +1,2 @@
+The attached file contains 1288 emails written by one person, each starting with a line like "=== Email 17 ===".
+Read all of them. I will then send you short requests, and for each one you will write one new email that this same person would write. Reply only with the word "ready" for now.

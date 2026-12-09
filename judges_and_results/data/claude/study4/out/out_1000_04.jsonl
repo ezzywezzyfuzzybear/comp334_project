@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":90,"reason":"Detailed Sacramento meeting logistics, Joseph Alamo, typical Jeff sign-off"}
+{"c":"C2","verdict":"author","confidence":85,"reason":"Casual lowercase personal note, MBA group, matches personal style"}
+{"c":"C3","verdict":"not_author","confidence":65,"reason":"Generic excuse, vague finance project, feels generated"}
+{"c":"C4","verdict":"author","confidence":70,"reason":"Short courteous reply, typical phrasing and sign-off"}
+{"c":"C5","verdict":"author","confidence":80,"reason":"Lowercase personal trip note, spades reference"}
+{"c":"C6","verdict":"not_author","confidence":60,"reason":"Generic contract wording, invented amounts, generated feel"}
+{"c":"C7","verdict":"author","confidence":92,"reason":"Wood, DWR hearings, 'not a lawyer' self-deprecating humor"}
+{"c":"C8","verdict":"not_author","confidence":80,"reason":"Hallucinated emergency session constitutional claim"}
+{"c":"C9","verdict":"not_author","confidence":70,"reason":"Generic meeting text, mimics study-session email"}
+{"c":"C10","verdict":"author","confidence":90,"reason":"CMTA, ARM filing, PUC coalition detail"}
+{"c":"C11","verdict":"author","confidence":85,"reason":"Yank my chain joke, terse humorous style"}
+{"c":"C12","verdict":"not_author","confidence":90,"reason":"Placeholder brackets, empty content"}
+{"c":"C13","verdict":"not_author","confidence":88,"reason":"Subject line, formal Dear, vague generated content"}
+{"c":"C14","verdict":"author","confidence":85,"reason":"Vineyard interest, warm personal tone, All the best"}
+{"c":"C15","verdict":"author","confidence":88,"reason":"Numbered points, direct to Alan, familiar workflow"}
+{"c":"C16","verdict":"not_author","confidence":95,"reason":"Degenerate repetitive garbage output"}
+{"c":"C17","verdict":"author","confidence":90,"reason":"Greetings, numbered items, Baldwin follow-up"}
+{"c":"C18","verdict":"not_author","confidence":60,"reason":"Vague generic question, no specifics"}
+{"c":"C19","verdict":"author","confidence":85,"reason":"Attachments backgrounder, Treasurer proposal, typical work note"}
+{"c":"C20","verdict":"author","confidence":55,"reason":"Terse regulatory directive plausible for Jeff"}
+{"c":"C21","verdict":"not_author","confidence":85,"reason":"Draft-email-within-email, generated framing"}
+{"c":"C22","verdict":"author","confidence":80,"reason":"Steven J Kean name artifact, natural phrasing"}
+{"c":"C23","verdict":"author","confidence":92,"reason":"Forwarded Govenar message, DA politics, sardonic tone"}
+{"c":"C24","verdict":"author","confidence":90,"reason":"Cameron, TRUE BLUE CD, personal music"}
+{"c":"C25","verdict":"not_author","confidence":95,"reason":"Template placeholders"}
+{"c":"C26","verdict":"not_author","confidence":85,"reason":"Signed jim, different person"}
+{"c":"C27","verdict":"not_author","confidence":85,"reason":"Signed Marc, different person"}
+{"c":"C28","verdict":"author","confidence":85,"reason":"'o lord' casual personal voice, Napa weekend"}
+{"c":"C29","verdict":"not_author","confidence":92,"reason":"AI symposium anachronistic, generated"}
+{"c":"C30","verdict":"author","confidence":90,"reason":"Detailed legislative status summary, core/noncore, Burton"}
+{"c":"C31","verdict":"author","confidence":88,"reason":"Sandi, Bev, Peace chain, natural wording"}
+{"c":"C32","verdict":"not_author","confidence":92,"reason":"Rambling repetitive hallucinated Edison essay"}
+{"c":"C33","verdict":"not_author","confidence":60,"reason":"Odd article/PIRA framing, generated feel"}
+{"c":"C34","verdict":"author","confidence":70,"reason":"Short lowercase offer to talk, standard sign-off"}
+{"c":"C35","verdict":"not_author","confidence":90,"reason":"Signed Mark, third-person about Prentice"}
+{"c":"C36","verdict":"author","confidence":85,"reason":"Terse request, Thanks a bunch, work presentation"}
+{"c":"C37","verdict":"not_author","confidence":85,"reason":"Invented review board, odd dash sign-off"}
+{"c":"C38","verdict":"not_author","confidence":85,"reason":"Generated speculation about San Diegans hedge"}
+{"c":"C39","verdict":"author","confidence":88,"reason":"Lowercase B2B conference forward, Cameron Sellers header"}

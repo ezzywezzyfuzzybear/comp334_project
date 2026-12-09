@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":60,"reason":"Short casual social question, plausible for Jeff and his friends."}
+{"c":"C2","verdict":"author","confidence":72,"reason":"Lowercase start, 'Thanks a bunch', work presentation request."}
+{"c":"C3","verdict":"not_author","confidence":88,"reason":"Incoherent self-introduction, double signature, not Jeff's voice."}
+{"c":"C4","verdict":"author","confidence":65,"reason":"Brief question, 'Best, Jeff' signoff, plausible trip costs."}
+{"c":"C5","verdict":"author","confidence":78,"reason":"Warm farewell note similar to his congratulation/goodbye emails."}
+{"c":"C6","verdict":"author","confidence":92,"reason":"Detailed California hearings memo, specific names, his style."}
+{"c":"C7","verdict":"not_author","confidence":62,"reason":"Terse pipeline open-season update, no signoff, unlike his style."}
+{"c":"C8","verdict":"author","confidence":55,"reason":"Short informal scheduling reply, plausible but thin evidence."}
+{"c":"C9","verdict":"author","confidence":92,"reason":"Specific Sacramento meeting list, Alamo reference, Best Jeff."}
+{"c":"C10","verdict":"author","confidence":75,"reason":"'Thanks a ton', appeal topic, consistent signoff."}
+{"c":"C11","verdict":"author","confidence":72,"reason":"Lowercase energy-market tidbit, plausible for his job."}
+{"c":"C12","verdict":"author","confidence":78,"reason":"Terse CDT scheduling with Houston context, lowercase jeff."}
+{"c":"C13","verdict":"author","confidence":80,"reason":"School final, informal teasing, matches student-era emails."}
+{"c":"C14","verdict":"not_author","confidence":55,"reason":"Generic managerial phrasing, slightly off from his specificity."}
+{"c":"C15","verdict":"author","confidence":75,"reason":"Informal 'babe' personal logistics reply."}
+{"c":"C16","verdict":"author","confidence":70,"reason":"Brief request for agenda, typical phrasing."}
+{"c":"C17","verdict":"not_author","confidence":70,"reason":"Contradictory advice-letter reasoning, generated-sounding second paragraph."}
+{"c":"C18","verdict":"author","confidence":80,"reason":"Terse CDT call note about contempt action with Sanders."}
+{"c":"C19","verdict":"author","confidence":80,"reason":"Holiday sign-off, 'bad guys' issue, typical Best Jeff."}
+{"c":"C20","verdict":"author","confidence":92,"reason":"Detailed Sacramento legislative update with headings, authentic details."}
+{"c":"C21","verdict":"author","confidence":60,"reason":"Short apology reply; duplicate name odd but plausible."}
+{"c":"C22","verdict":"author","confidence":55,"reason":"Short contact-related reply, neutral evidence."}
+{"c":"C23","verdict":"not_author","confidence":60,"reason":"'Sincerely, Jeff' atypical and vague sarcasm."}
+{"c":"C24","verdict":"author","confidence":70,"reason":"Lowercase signoff 'best, jeff' matches his casual emails."}
+{"c":"C25","verdict":"author","confidence":92,"reason":"Colorful negotiation report, Hertzberg, Freeman, DWR, his voice."}
+{"c":"C26","verdict":"not_author","confidence":70,"reason":"First-person standby service reasoning sounds generated and uncertain."}
+{"c":"C27","verdict":"author","confidence":65,"reason":"Social thank-you note with Best, Jeff."}
+{"c":"C28","verdict":"author","confidence":72,"reason":"Squaw trip charges, matches other Squaw references."}
+{"c":"C29","verdict":"author","confidence":85,"reason":"Detailed fee negotiation, first-person, authentic tone."}
+{"c":"C30","verdict":"author","confidence":90,"reason":"DA suspension appeal strategy, Sue Mara, authentic content."}
+{"c":"C31","verdict":"author","confidence":88,"reason":"Greetings opener, Feinstein price cap info, Best Jeff."}
+{"c":"C32","verdict":"author","confidence":80,"reason":"Playful lowercase quip, Eggers SF reference."}
+{"c":"C33","verdict":"author","confidence":88,"reason":"Gas bill analysis, 'fer and agin', Enron context."}
+{"c":"C34","verdict":"author","confidence":70,"reason":"Short declaration edit note, plausible."}
+{"c":"C35","verdict":"author","confidence":65,"reason":"Class-project logistics with Joseph, standard signoff."}
+{"c":"C36","verdict":"author","confidence":60,"reason":"DWR revenue requirement hearing question, plausible content."}
+{"c":"C37","verdict":"author","confidence":85,"reason":"Sacramento lobbying intel request, Hedy, Wild Goose."}
+{"c":"C38","verdict":"author","confidence":72,"reason":"Declining an offer, fully vested, plausible."}
+{"c":"C39","verdict":"not_author","confidence":62,"reason":"Vague 'panel report' study talk, generic reassurance, generated feel."}

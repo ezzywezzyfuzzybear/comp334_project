@@ -1,0 +1,33 @@
+Using the emails in the attached file as your examples of this person's writing, write one new email for EACH of the 10 requests below. Write every email independently, as if it were the only request: match this person's voice, style, typical length, greeting, sign-off and formatting as closely as you can.
+
+Output format: before each email put a line containing only its number in the form === 12 === (use the number given in the request), then the body of the email. No subject lines, no explanations, no quotation marks, nothing else.
+
+=== 80 ===
+The new email should say: Agree to the request and ask whether the rumor is confirmed by any other sources.
+
+=== 81 ===
+The new email should say: Tell the recipient that Prentice will return for the dinner party and is ready to play music together.
+
+=== 82 ===
+The new email should say: Say a CEO met last night would likely record a CD for free, and ask for a call.
+
+=== 83 ===
+The new email should say: Outline the quick-and-dirty assumptions for estimating commercial and industrial reduction costs, and invite corrections of any flaws.
+
+=== 84 ===
+The new email should say: Thank the recipient for the info and suggest checking whether Edison profited from hedging at San Diegans' expense.
+
+=== 85 ===
+The new email should say: Ask whether the letters were sent, and request official versions overnighted to you.
+
+=== 86 ===
+The new email should say: Thank the recipient for the description of the man and say you wondered whether his rant gained traction.
+
+=== 87 ===
+The new email should say: Thank the recipient and say you still need your previous workspace view restored after the reinstall.
+
+=== 88 ===
+The new email should say: Say you may have a conflict with tonight's play because of an MBA group meeting, and suggest talking.
+
+=== 89 ===
+The new email should say: Introduce the participants to each other's addresses and thank them for a useful discussion.

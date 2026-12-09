@@ -1,0 +1,33 @@
+Using the emails in the attached file as your examples of this person's writing, write one new email for EACH of the 10 requests below. Write every email independently, as if it were the only request: match this person's voice, style, typical length, greeting, sign-off and formatting as closely as you can.
+
+Output format: before each email put a line containing only its number in the form === 12 === (use the number given in the request), then the body of the email. No subject lines, no explanations, no quotation marks, nothing else.
+
+=== 20 ===
+The new email should say: Tell Scott and Cameron that all the Squaw Valley trip charges landed on your card and ask why.
+
+=== 21 ===
+The new email should say: Apologize for the delay, explaining the finance project has taken your time, and promise responses to Kim later this afternoon.
+
+=== 22 ===
+The new email should say: Tell Joseph the project write-up is no longer required, only the presentation and spreadsheet, and that you are checking expectations.
+
+=== 23 ===
+The new email should say: Criticize an article for omitting Clinton's strikes on bin Laden and say partisan politics is petty after the attacks.
+
+=== 24 ===
+The new email should say: Ask where the charges are and request that all costs be split equally, thanking them for the trip.
+
+=== 25 ===
+The new email should say: Send your updates to the backgrounder and solutions documents, plus a summary of the State Treasurer's proposal for Rick.
+
+=== 26 ===
+The new email should say: Ask for a copy of the presentation Gil Muhl gave for the JN meeting.
+
+=== 27 ===
+The new email should say: Ask what off line means, and explain that standby service requires signing an agreement under PG&E's standby tariffs.
+
+=== 28 ===
+The new email should say: Update the group on the bond legislation, conference committee, core/noncore language, and the rescheduled investigative hearing.
+
+=== 29 ===
+The new email should say: Praise the work and ask whether hearings are needed to scrutinize DWR's revenue requirement before any suspension decision.

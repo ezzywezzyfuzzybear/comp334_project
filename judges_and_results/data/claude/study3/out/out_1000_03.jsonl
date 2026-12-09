@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"not_author","confidence":60,"reason":"Generic, polished; 'formal meeting notice' unlike Jeff's casual voice"}
+{"c":"C2","verdict":"not_author","confidence":97,"reason":"Markdown agenda, signed Gerry, unrelated content"}
+{"c":"C3","verdict":"author","confidence":92,"reason":"Warm farewell, characteristic phrasing and 'Best, Jeff' signoff"}
+{"c":"C4","verdict":"author","confidence":65,"reason":"Short lowercase query plausible for Jeff about PIRA report"}
+{"c":"C5","verdict":"not_author","confidence":62,"reason":"Seattle travel logistics odd; unnatural list formatting"}
+{"c":"C6","verdict":"not_author","confidence":78,"reason":"Fabricated legal claims about emergency session bills; wrong tone"}
+{"c":"C7","verdict":"not_author","confidence":65,"reason":"Repetitive, vague narration unlike Jeff's specific style"}
+{"c":"C8","verdict":"author","confidence":88,"reason":"Prentice, music, personal humor and P.S. match Jeff"}
+{"c":"C9","verdict":"not_author","confidence":82,"reason":"Generic corporate-advice prose, unlike Jeff's specifics"}
+{"c":"C10","verdict":"not_author","confidence":96,"reason":"Long rambling hypotheticals, generated tone, no signoff"}
+{"c":"C11","verdict":"not_author","confidence":97,"reason":"Meta instruction text, not an email"}
+{"c":"C12","verdict":"not_author","confidence":96,"reason":"Bizarre header with Skoll/Bohnett, incoherent"}
+{"c":"C13","verdict":"author","confidence":78,"reason":"PG&E open season update, holler phrasing, Best signoff"}
+{"c":"C14","verdict":"author","confidence":65,"reason":"Casual lowercase scheduling note fits Jeff"}
+{"c":"C15","verdict":"author","confidence":86,"reason":"DA coalition filing logistics, familiar regulatory content and style"}
+{"c":"C16","verdict":"not_author","confidence":62,"reason":"Addresses Jeff then signs Jeff; awkward"}
+{"c":"C17","verdict":"not_author","confidence":88,"reason":"To/From header, invented gas rate figures, generic"}
+{"c":"C18","verdict":"not_author","confidence":88,"reason":"Signed jim, different author"}
+{"c":"C19","verdict":"author","confidence":76,"reason":"Short congratulatory quip, 'just holler', Best signoff"}
+{"c":"C20","verdict":"author","confidence":70,"reason":"Casual lowercase B2B news pointer matches 2000 era Jeff"}
+{"c":"C21","verdict":"not_author","confidence":99,"reason":"Garbled markdown, 2006 date, signed Hal"}
+{"c":"C22","verdict":"author","confidence":88,"reason":"Vineyard reference, warm tone, All the best Jeff"}
+{"c":"C23","verdict":"author","confidence":82,"reason":"Finance project case reference matches school emails"}
+{"c":"C24","verdict":"author","confidence":92,"reason":"PX auction detail, 'I'll poke around', Best Jeff"}
+{"c":"C25","verdict":"not_author","confidence":96,"reason":"Repetitive generated political essay about Clinton"}
+{"c":"C26","verdict":"not_author","confidence":93,"reason":"Nonsense number list, signed Tom"}
+{"c":"C27","verdict":"author","confidence":86,"reason":"Terse contempt action call note, matches Sanders context"}
+{"c":"C28","verdict":"not_author","confidence":96,"reason":"Rambling repetitive speech; 2006 Arriola, not Jeff"}
+{"c":"C29","verdict":"author","confidence":82,"reason":"Brief thanks about Notes workspace, Best Jeff"}
+{"c":"C30","verdict":"author","confidence":93,"reason":"Detailed DA/Angelides/core-noncore analysis in Jeff's voice"}
+{"c":"C31","verdict":"author","confidence":87,"reason":"Lowercase B2B reply with forwarded header, matches examples"}
+{"c":"C32","verdict":"author","confidence":82,"reason":"Short DWR scheduling note with Best, Jeff"}
+{"c":"C33","verdict":"not_author","confidence":85,"reason":"Vague speculative hedge musing, odd San Diegans phrasing"}
+{"c":"C34","verdict":"not_author","confidence":97,"reason":"Looping incoherent text, State Department, Jeffrey signoff"}
+{"c":"C35","verdict":"not_author","confidence":72,"reason":"Invented dollar figure, generic contractor negotiation"}
+{"c":"C36","verdict":"author","confidence":86,"reason":"Thanks counselor re declaration, casual lowercase, parenthetical humor"}
+{"c":"C37","verdict":"author","confidence":65,"reason":"Terse quip with Kaufman reference plausible"}
+{"c":"C38","verdict":"author","confidence":90,"reason":"Sacramento, Hedy, Bev lobbying, numbered questions, Jeff voice"}
+{"c":"C39","verdict":"author","confidence":88,"reason":"PUC/QF/Wood specifics, Jeanne tasking, Thanks very much"}

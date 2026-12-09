@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":58,"reason":"Forwarded CPUC press notice plausible in Jeff's California regulatory mailbox"}
+{"c":"C2","verdict":"not_author","confidence":97,"reason":"LLM-generated template with [Your Name] placeholder"}
+{"c":"C3","verdict":"author","confidence":93,"reason":"Terse, 'Best, Jeff', contempt action Sanders call"}
+{"c":"C4","verdict":"not_author","confidence":97,"reason":"Generic LLM email with placeholders"}
+{"c":"C5","verdict":"author","confidence":92,"reason":"Warm farewell note, Enron-era, signed Best, Jeff"}
+{"c":"C6","verdict":"author","confidence":72,"reason":"Lowercase terse energy-market tidbit, Diablo, typical Jeff"}
+{"c":"C7","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C8","verdict":"not_author","confidence":97,"reason":"LLM template, generic content"}
+{"c":"C9","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C10","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C11","verdict":"author","confidence":93,"reason":"Typical request, 'Greatly appreciated', Best, Jeff"}
+{"c":"C12","verdict":"author","confidence":93,"reason":"Attached updates, CA Treasurer, Best, Jeff"}
+{"c":"C13","verdict":"author","confidence":92,"reason":"Greetings opener, tariff filing EBS, call to discuss"}
+{"c":"C14","verdict":"author","confidence":95,"reason":"Squaw Valley trip, casual voice, Best, Jeff"}
+{"c":"C15","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C16","verdict":"author","confidence":93,"reason":"'today's been nuts' review request, Best, Jeff"}
+{"c":"C17","verdict":"author","confidence":93,"reason":"School assignments, COB, Best, Jeff"}
+{"c":"C18","verdict":"author","confidence":92,"reason":"Greetings numbered points, Baldwin, Best, Jeff"}
+{"c":"C19","verdict":"author","confidence":93,"reason":"School group compiler, tonite, Best, Jeff"}
+{"c":"C20","verdict":"author","confidence":96,"reason":"DA, Hertzberg, DWR bonds, forwarded Govenar header"}
+{"c":"C21","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C22","verdict":"not_author","confidence":97,"reason":"LLM template with bullet lists"}
+{"c":"C23","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C24","verdict":"not_author","confidence":97,"reason":"LLM generic essay-like template"}
+{"c":"C25","verdict":"not_author","confidence":97,"reason":"LLM template, fabricated content, placeholders"}
+{"c":"C26","verdict":"author","confidence":92,"reason":"Gossip chain, Peace, Bev, Best, Jeff"}
+{"c":"C27","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C28","verdict":"author","confidence":95,"reason":"Prentice, music playing, personal humorous voice"}
+{"c":"C29","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C30","verdict":"not_author","confidence":97,"reason":"LLM template, nonsensical DWR flattery"}
+{"c":"C31","verdict":"author","confidence":88,"reason":"Informal reply to Kean, Best, Jeff"}
+{"c":"C32","verdict":"not_author","confidence":97,"reason":"LLM template with placeholder"}
+{"c":"C33","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C34","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C35","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C36","verdict":"author","confidence":93,"reason":"Numbered questions, QFs, 'Be safe, Jeff'"}
+{"c":"C37","verdict":"author","confidence":96,"reason":"Hertzberg, DWR contracts, DA, vivid style"}
+{"c":"C38","verdict":"not_author","confidence":97,"reason":"LLM template with placeholders"}
+{"c":"C39","verdict":"author","confidence":96,"reason":"Detailed CA politics, Angelides, core/noncore, Best, Jeff"}
+{"c":"C40","verdict":"author","confidence":94,"reason":"ENA customers, colorful wording, Jeff's Enron voice"}

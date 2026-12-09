@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":92,"reason":"Forwarded Govenar message, Jeff's idiom ('ain't'), DA/DWR content, signature"}
+{"c":"C2","verdict":"author","confidence":72,"reason":"Class case answer, matches study-group emails"}
+{"c":"C3","verdict":"not_author","confidence":75,"reason":"Rambling, odd 'generating set' content, LLM-like speculation"}
+{"c":"C4","verdict":"author","confidence":60,"reason":"Casual 'Dude' personal tone, no signature like other personal mails"}
+{"c":"C5","verdict":"author","confidence":75,"reason":"Short work request, typical phrasing and signature"}
+{"c":"C6","verdict":"author","confidence":82,"reason":"Natural 'today's been nuts', review request, Jeff voice"}
+{"c":"C7","verdict":"author","confidence":72,"reason":"Typical thanks and weekend sign-off"}
+{"c":"C8","verdict":"author","confidence":72,"reason":"Raw encoding artifacts suggest real forwarded recipe email"}
+{"c":"C9","verdict":"author","confidence":85,"reason":"Numbered points, Baldwin, DWR context, natural"}
+{"c":"C10","verdict":"not_author","confidence":90,"reason":"Fabricated WSJ byline Jeff Manning, off-persona"}
+{"c":"C11","verdict":"not_author","confidence":55,"reason":"Generic short LLM-style reply"}
+{"c":"C12","verdict":"author","confidence":68,"reason":"Prentice and music, matches personal content"}
+{"c":"C13","verdict":"not_author","confidence":92,"reason":"Fabricated rate figures, incoherent KWh content"}
+{"c":"C14","verdict":"author","confidence":85,"reason":"Sue Mara reference, 'Thanks a million', style match"}
+{"c":"C15","verdict":"author","confidence":75,"reason":"Lowercase short reply with signature, genuine feel"}
+{"c":"C16","verdict":"author","confidence":80,"reason":"'any there there' idiom, brief sign-off"}
+{"c":"C17","verdict":"author","confidence":85,"reason":"Detailed PX study knowledge, natural voice"}
+{"c":"C18","verdict":"author","confidence":85,"reason":"Travel booking, 5th Avenue hotel, Portland trips"}
+{"c":"C19","verdict":"author","confidence":78,"reason":"Skilling/Governor meeting update, confidential note"}
+{"c":"C20","verdict":"not_author","confidence":68,"reason":"Encyclopedic, specific unverified figures, no voice"}
+{"c":"C21","verdict":"not_author","confidence":55,"reason":"Vague, generic content, unlike typical work/personal mails"}
+{"c":"C22","verdict":"author","confidence":85,"reason":"Sunday review 10 to noon matches study list emails"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Vine possibilities, warm sign-off, matches vineyard theme"}
+{"c":"C24","verdict":"not_author","confidence":55,"reason":"Awkward grammar, generic short"}
+{"c":"C25","verdict":"author","confidence":85,"reason":"School assignments, COB, self-deprecating voice"}
+{"c":"C26","verdict":"not_author","confidence":62,"reason":"Repetitive generic questions, LLM-like"}
+{"c":"C27","verdict":"not_author","confidence":68,"reason":"Generic negotiation summary, lacks Jeff specificity"}
+{"c":"C28","verdict":"author","confidence":78,"reason":"Dry skeptical tone, working on messages"}
+{"c":"C29","verdict":"author","confidence":72,"reason":"Terse question about PIRA report, plausible"}
+{"c":"C30","verdict":"not_author","confidence":95,"reason":"Degenerating repetitive generated text"}
+{"c":"C31","verdict":"not_author","confidence":75,"reason":"Fabricated fee payment, unlike Jeff's role"}
+{"c":"C32","verdict":"author","confidence":80,"reason":"Ken Lay forward curve request, lowercase start"}
+{"c":"C33","verdict":"not_author","confidence":85,"reason":"Wrong name 'Dianne Lynch' for CPUC president"}
+{"c":"C34","verdict":"author","confidence":70,"reason":"Edit to document, Diablo detail, plausible"}
+{"c":"C35","verdict":"author","confidence":75,"reason":"Brusque 'you can pass', natural"}
+{"c":"C36","verdict":"author","confidence":68,"reason":"Conference registration, casual phrasing"}
+{"c":"C37","verdict":"author","confidence":75,"reason":"Refund question, typical thanks phrasing"}
+{"c":"C38","verdict":"author","confidence":58,"reason":"Plain informal reply, plausible personal errand"}
+{"c":"C39","verdict":"author","confidence":80,"reason":"Wine reference, playful 'kinda guy' voice"}

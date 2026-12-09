@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":92,"reason":"Case-team tone, Jeff signoff, self-deprecating humor"}
+{"c":"C2","verdict":"author","confidence":70,"reason":"Annie, cards, casual personal logistics fit"}
+{"c":"C3","verdict":"not_author","confidence":70,"reason":"Generic, odd dates, atypical thanks-then-fact structure"}
+{"c":"C4","verdict":"not_author","confidence":85,"reason":"Island, mattresses, Diablo capacity; implausible content and tone"}
+{"c":"C5","verdict":"author","confidence":90,"reason":"Typical request style, Hi: opener, Best Jeff"}
+{"c":"C6","verdict":"author","confidence":92,"reason":"Sacramento gossip chain, wry tone"}
+{"c":"C7","verdict":"not_author","confidence":60,"reason":"Vested job decline unusual phrasing, out of setting"}
+{"c":"C8","verdict":"author","confidence":75,"reason":"Greetings opener, Edison skepticism"}
+{"c":"C9","verdict":"author","confidence":90,"reason":"Numbered points, name colon opener, signoff"}
+{"c":"C10","verdict":"not_author","confidence":92,"reason":"Encyclopedic explanation, no personal voice"}
+{"c":"C11","verdict":"author","confidence":75,"reason":"Brief request involving Ken Lay"}
+{"c":"C12","verdict":"author","confidence":90,"reason":"Warm farewell note during Enron collapse"}
+{"c":"C13","verdict":"author","confidence":78,"reason":"Lowercase terse question about report"}
+{"c":"C14","verdict":"author","confidence":70,"reason":"Casual personal scheduling"}
+{"c":"C15","verdict":"author","confidence":90,"reason":"Detailed California political meeting list, Joseph Alamo"}
+{"c":"C16","verdict":"author","confidence":75,"reason":"Lowercase quip with quoted aside"}
+{"c":"C17","verdict":"author","confidence":85,"reason":"Playful self-description, ellipsis ending"}
+{"c":"C18","verdict":"author","confidence":85,"reason":"Wry tone, rant traction, natural voice"}
+{"c":"C19","verdict":"author","confidence":85,"reason":"Hi name colon, Thanks a bunch, Best Jeff"}
+{"c":"C20","verdict":"author","confidence":65,"reason":"Short plausible offer"}
+{"c":"C21","verdict":"not_author","confidence":92,"reason":"Greets Jeff, water district content, wrong role"}
+{"c":"C22","verdict":"author","confidence":90,"reason":"Call scheduling, Houston time, signoff"}
+{"c":"C23","verdict":"author","confidence":90,"reason":"DWR meeting scheduling, signature phrasing"}
+{"c":"C24","verdict":"not_author","confidence":85,"reason":"Emissions regulators offer not his domain"}
+{"c":"C25","verdict":"author","confidence":90,"reason":"Sarcastic IOU remark, DWR creditworthiness"}
+{"c":"C26","verdict":"author","confidence":85,"reason":"Terse confidential update"}
+{"c":"C27","verdict":"author","confidence":80,"reason":"Request with Thanks a bunch"}
+{"c":"C28","verdict":"author","confidence":88,"reason":"Legislative update with Burton, core/noncore"}
+{"c":"C29","verdict":"author","confidence":88,"reason":"Lowercase, SF review group, office Sunday"}
+{"c":"C30","verdict":"author","confidence":90,"reason":"Class team compiler talk, loose process"}
+{"c":"C31","verdict":"author","confidence":85,"reason":"Short thanks with email, Jeff"}
+{"c":"C32","verdict":"not_author","confidence":92,"reason":"Booking instructions, assistant-style, no signoff"}
+{"c":"C33","verdict":"not_author","confidence":75,"reason":"Group appeal talk, voice mismatch"}
+{"c":"C34","verdict":"author","confidence":85,"reason":"Assignments by COB, self-effacing, Best Jeff"}
+{"c":"C35","verdict":"not_author","confidence":65,"reason":"Generic praise, exclamation, AI-like phrasing"}
+{"c":"C36","verdict":"not_author","confidence":75,"reason":"Fabricated MOU credit confusion, circular reasoning"}
+{"c":"C37","verdict":"author","confidence":90,"reason":"PX study details, Hi name colon, poke around"}
+{"c":"C38","verdict":"author","confidence":90,"reason":"Legislative deadline correction, Burton bill"}
+{"c":"C39","verdict":"not_author","confidence":98,"reason":"Incoherent Clinton article analysis, not email style"}

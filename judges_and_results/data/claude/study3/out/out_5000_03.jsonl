@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"not_author","confidence":80,"reason":"Generic emissions assumptions list; synthetic, unlike Jeff's regulatory content"}
+{"c":"C2","verdict":"author","confidence":85,"reason":"Short assistant request, Best, Jeff signoff"}
+{"c":"C3","verdict":"author","confidence":85,"reason":"Casual 'today's been nuts', numbered asks, Best, Jeff"}
+{"c":"C4","verdict":"not_author","confidence":65,"reason":"No signature; Senate/Cogent framing unlike Jeff's typical voice"}
+{"c":"C5","verdict":"author","confidence":85,"reason":"Wry tone about lawyers, signature matches"}
+{"c":"C6","verdict":"author","confidence":85,"reason":"Lowercase casual, MBA group reference"}
+{"c":"C7","verdict":"author","confidence":80,"reason":"Gents greeting, concise, Best, Jeff"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"School group question answers, matches his MBA emails"}
+{"c":"C9","verdict":"author","confidence":85,"reason":"'Greatly appreciated', official letters, signature"}
+{"c":"C10","verdict":"author","confidence":70,"reason":"Plausible Enron context and signoff, though odd trailing name"}
+{"c":"C11","verdict":"author","confidence":90,"reason":"MOU, PX credit, DA exposure analysis, his voice"}
+{"c":"C12","verdict":"not_author","confidence":60,"reason":"No signoff, terse testimony note; less characteristic"}
+{"c":"C13","verdict":"author","confidence":88,"reason":"EBS tariff filing, Greetings opening, open-ended questions"}
+{"c":"C14","verdict":"not_author","confidence":80,"reason":"Surgery/surgeon banter implausible for him"}
+{"c":"C15","verdict":"author","confidence":92,"reason":"DA suspension appeal, Sue Mara, numbered points"}
+{"c":"C16","verdict":"author","confidence":65,"reason":"Short thanks with signature, plausible"}
+{"c":"C17","verdict":"author","confidence":60,"reason":"Legislative update fits, slightly stiff phrasing"}
+{"c":"C18","verdict":"author","confidence":92,"reason":"Gas bill, Questar, 'electric mayhem', many questions"}
+{"c":"C19","verdict":"author","confidence":60,"reason":"Short scheduling note, plausible"}
+{"c":"C20","verdict":"author","confidence":75,"reason":"Prentice and music references match personal emails"}
+{"c":"C21","verdict":"author","confidence":80,"reason":"Excited exclamation style, lowercase, house sleeping details"}
+{"c":"C22","verdict":"author","confidence":88,"reason":"Meeting question to Alan, Best, Jeff"}
+{"c":"C23","verdict":"author","confidence":88,"reason":"Ms Mara reference, thanks a million"}
+{"c":"C24","verdict":"author","confidence":85,"reason":"Terse lowercase scheduling, Tribolet, signature"}
+{"c":"C25","verdict":"not_author","confidence":65,"reason":"Gas rate per gallon billing points not his domain"}
+{"c":"C26","verdict":"author","confidence":88,"reason":"MBA project, Wallace, Best, Jeff"}
+{"c":"C27","verdict":"author","confidence":80,"reason":"Lowercase B2B news pointer, matches earlier B2B emails"}
+{"c":"C28","verdict":"author","confidence":78,"reason":"Diablo capacity energy-news tidbit"}
+{"c":"C29","verdict":"not_author","confidence":90,"reason":"Generic AI-like recipe list, not his style"}
+{"c":"C30","verdict":"author","confidence":88,"reason":"PUC schedule, legislative settlement, signature"}
+{"c":"C31","verdict":"not_author","confidence":70,"reason":"Bulleted call-in template, unusual formatting"}
+{"c":"C32","verdict":"author","confidence":55,"reason":"Legislative correction plausible but no signoff"}
+{"c":"C33","verdict":"author","confidence":88,"reason":"ESP, Chamber, S.D. rez customers, reporting-style intel"}
+{"c":"C34","verdict":"author","confidence":88,"reason":"Numbered Greetings format, Baldwin follow-up"}
+{"c":"C35","verdict":"author","confidence":85,"reason":"Holiday wishes, 'bad guys' issues, signature"}
+{"c":"C36","verdict":"author","confidence":85,"reason":"Lowercase B2B registration reply with quoted header"}
+{"c":"C37","verdict":"not_author","confidence":85,"reason":"Addressed to Jeff, written by someone else"}
+{"c":"C38","verdict":"author","confidence":68,"reason":"School final excuse, casual joking tone"}
+{"c":"C39","verdict":"author","confidence":55,"reason":"Casual cost-splitting question, plausible"}

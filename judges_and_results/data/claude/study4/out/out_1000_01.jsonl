@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":97,"reason":"Generic chamber-of-commerce memo, wrong voice and signature"}
+{"c":"C2","verdict":"author","confidence":58,"reason":"Short scheduling note, plausible Enron colleague context"}
+{"c":"C3","verdict":"not_author","confidence":95,"reason":"Different persona, John Seabrook, San Francisco apartment, Eggers"}
+{"c":"C4","verdict":"author","confidence":66,"reason":"Terse research request typical of Jeff's gas/energy work"}
+{"c":"C5","verdict":"author","confidence":92,"reason":"California legislature detail, Best Jeff signature, his style"}
+{"c":"C6","verdict":"author","confidence":65,"reason":"Lowercase casual scheduling, matches his informal emails"}
+{"c":"C7","verdict":"author","confidence":88,"reason":"Skilling and Governor meeting, confidential note, Best Jeff"}
+{"c":"C8","verdict":"not_author","confidence":98,"reason":"Garbled headers, repetition loop, different persona Seth"}
+{"c":"C9","verdict":"not_author","confidence":95,"reason":"Fabricated header, odd content, incoherent sign-off"}
+{"c":"C10","verdict":"not_author","confidence":68,"reason":"Generic wording, no signature, unnatural phrasing about DWR"}
+{"c":"C11","verdict":"not_author","confidence":58,"reason":"Bland, Central time unlike his Pacific perspective"}
+{"c":"C12","verdict":"not_author","confidence":96,"reason":"Rambling repetitive State Department text, wrong tone"}
+{"c":"C13","verdict":"author","confidence":88,"reason":"Sardonic IOU/DWR creditworthiness remark, his humor and sign-off"}
+{"c":"C14","verdict":"author","confidence":85,"reason":"School assignments, self-deprecating, Best Jeff"}
+{"c":"C15","verdict":"author","confidence":80,"reason":"Waiting list for school, informal tone, Best Jeff"}
+{"c":"C16","verdict":"author","confidence":94,"reason":"Detailed California power politics, Angelides, core/noncore, his voice"}
+{"c":"C17","verdict":"author","confidence":90,"reason":"Ms Mara reference, Thanks a million, Best Jeff"}
+{"c":"C18","verdict":"author","confidence":96,"reason":"Personal birthday dinner, La Folie, Johnny Cash, Houston meeting"}
+{"c":"C19","verdict":"not_author","confidence":97,"reason":"Degenerates into repetitive loop, generic content"}
+{"c":"C20","verdict":"author","confidence":80,"reason":"Short lowercase apology and resend, Best Jeff"}
+{"c":"C21","verdict":"not_author","confidence":98,"reason":"Repeated Best, Mike loop, wrong name"}
+{"c":"C22","verdict":"author","confidence":88,"reason":"Edison FERC hedging gouging sarcasm, lowercase, inquiring minds"}
+{"c":"C23","verdict":"author","confidence":86,"reason":"Declaration advice, counselor, lowercase, Best Jeff"}
+{"c":"C24","verdict":"author","confidence":86,"reason":"PG&E open season gas, give a holler, Best JEff"}
+{"c":"C25","verdict":"not_author","confidence":85,"reason":"Long repetitive Clinton/Taliban essay, unlike his email topics"}
+{"c":"C26","verdict":"author","confidence":66,"reason":"Brief agenda request, plausible for him"}
+{"c":"C27","verdict":"author","confidence":65,"reason":"Terse market comment on Calpine, plausible Enron-era remark"}
+{"c":"C28","verdict":"not_author","confidence":72,"reason":"Invented gas rate and billing points, formatted header, odd content"}
+{"c":"C29","verdict":"author","confidence":62,"reason":"Forwarded recipe with genuine encoding artifacts, foodie interest"}
+{"c":"C30","verdict":"author","confidence":62,"reason":"Laptop reinstall after disk wipe matches his IT mishap"}
+{"c":"C31","verdict":"author","confidence":86,"reason":"QFs, appeal signing, Be safe Jeff, his concerns"}
+{"c":"C32","verdict":"not_author","confidence":66,"reason":"Generic Subject line template, formulaic phrasing"}
+{"c":"C33","verdict":"not_author","confidence":58,"reason":"Subject-line forward of gaming news, not his topics"}
+{"c":"C34","verdict":"author","confidence":92,"reason":"Job offer declined, vested, give a holler, warm phrasing"}
+{"c":"C35","verdict":"not_author","confidence":92,"reason":"Nonsensical number list, signed Tom"}
+{"c":"C36","verdict":"author","confidence":86,"reason":"Finance project case slog, school group work"}
+{"c":"C37","verdict":"not_author","confidence":78,"reason":"Repetitive confused bill reasoning, unlike his precise legislative knowledge"}
+{"c":"C38","verdict":"not_author","confidence":72,"reason":"Seattle to Portland travel booking, odd for him"}
+{"c":"C39","verdict":"author","confidence":58,"reason":"MBA group meeting, casual tone, plausible"}
+{"c":"C40","verdict":"not_author","confidence":62,"reason":"Repetitive generic phrasing about Bloom call"}

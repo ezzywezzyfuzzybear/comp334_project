@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":70,"reason":"Natural voice, forwarded-style Kean signature, plausible Enron context"}
+{"c":"C2","verdict":"author","confidence":70,"reason":"Plausible lobbying detail, Best, Jeff sign-off"}
+{"c":"C3","verdict":"author","confidence":88,"reason":"School case work, personal asides, specific and natural"}
+{"c":"C4","verdict":"author","confidence":65,"reason":"Short, natural, typical sign-off"}
+{"c":"C5","verdict":"author","confidence":55,"reason":"Generic but consistent short reply style"}
+{"c":"C6","verdict":"author","confidence":92,"reason":"Specific DWR/Wood details, wry self-deprecation"}
+{"c":"C7","verdict":"not_author","confidence":92,"reason":"Generic fabricated recipe, implausible content"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Personal band/CD content, Cameron, informal tone"}
+{"c":"C9","verdict":"author","confidence":80,"reason":"Lowercase personal trip message, spades reference"}
+{"c":"C10","verdict":"not_author","confidence":60,"reason":"Trader-style stock comment, no signature, off-topic"}
+{"c":"C11","verdict":"not_author","confidence":97,"reason":"Degenerate repetitive text"}
+{"c":"C12","verdict":"author","confidence":75,"reason":"Contempt action call, terse and plausible"}
+{"c":"C13","verdict":"author","confidence":55,"reason":"Plausible but generic regulatory comment"}
+{"c":"C14","verdict":"not_author","confidence":72,"reason":"Invented sworn testimony documents, generic list"}
+{"c":"C15","verdict":"author","confidence":92,"reason":"Prentice, Avram, Earl, personal voice and P.S."}
+{"c":"C16","verdict":"author","confidence":60,"reason":"Plausible short request, Ken Lay slide"}
+{"c":"C17","verdict":"not_author","confidence":55,"reason":"Generic filler P.S., slightly off"}
+{"c":"C18","verdict":"not_author","confidence":92,"reason":"Repetitive assumptions, off-topic pollution estimate"}
+{"c":"C19","verdict":"author","confidence":88,"reason":"Detailed CA gas regulatory content, natural phrasing"}
+{"c":"C20","verdict":"author","confidence":60,"reason":"Short holiday reply, typical closing"}
+{"c":"C21","verdict":"author","confidence":80,"reason":"Lowercase news tip about b2b, matches style"}
+{"c":"C22","verdict":"author","confidence":65,"reason":"Short thanks, typical sign-off"}
+{"c":"C23","verdict":"author","confidence":90,"reason":"Personal lowercase, Eldon, wine box detail"}
+{"c":"C24","verdict":"author","confidence":88,"reason":"French Laundry, La Folie, personal context"}
+{"c":"C25","verdict":"author","confidence":85,"reason":"ENA concern, colloquial wit, plausible strategy"}
+{"c":"C26","verdict":"author","confidence":65,"reason":"Brief casual reply"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Casual Napa remark, o lord phrasing"}
+{"c":"C28","verdict":"not_author","confidence":88,"reason":"Simplistic math-like bedroom statement, fake pattern"}
+{"c":"C29","verdict":"author","confidence":85,"reason":"EBS tariff filing, Bowen & Co., Greetings opener"}
+{"c":"C30","verdict":"author","confidence":85,"reason":"Finance project case reference, natural"}
+{"c":"C31","verdict":"author","confidence":80,"reason":"Quirky quoted aside, Kaufman reference"}
+{"c":"C32","verdict":"not_author","confidence":58,"reason":"Generic, muddled PUC reasoning"}
+{"c":"C33","verdict":"author","confidence":62,"reason":"Plausible congratulations with wry offer"}
+{"c":"C34","verdict":"not_author","confidence":75,"reason":"Partisan rambling unlike his style"}
+{"c":"C35","verdict":"author","confidence":68,"reason":"Jimmie case team reference, plausible"}
+{"c":"C36","verdict":"author","confidence":65,"reason":"Short DWR meeting scheduling"}
+{"c":"C37","verdict":"author","confidence":65,"reason":"School exam anxiety, natural"}
+{"c":"C38","verdict":"author","confidence":70,"reason":"Waiting-list school request, plausible"}
+{"c":"C39","verdict":"author","confidence":85,"reason":"QFs, Michael, informal Be safe sign-off"}
+{"c":"C40","verdict":"author","confidence":75,"reason":"Backgrounder and CA Treasurer summary, plausible work email"}

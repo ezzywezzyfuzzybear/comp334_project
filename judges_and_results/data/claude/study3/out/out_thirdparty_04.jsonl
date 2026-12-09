@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":72,"reason":"Bracketed placeholders and generic polished assistant-like phrasing"}
+{"c":"C2","verdict":"author","confidence":85,"reason":"Casual lowercase, MBA group reference, profanity match personal style"}
+{"c":"C3","verdict":"author","confidence":85,"reason":"Opinionated 9/11 politics, 'heckuvalot', Clinton reference fit"}
+{"c":"C4","verdict":"author","confidence":60,"reason":"Short personal reply with Best, Jeff sign-off"}
+{"c":"C5","verdict":"author","confidence":75,"reason":"Edison/CPUC hedge FYI, typical terse regulatory note"}
+{"c":"C6","verdict":"author","confidence":80,"reason":"Lowercase playful tone, Eggers reference"}
+{"c":"C7","verdict":"author","confidence":85,"reason":"PX study details, 'I'll poke around' phrasing"}
+{"c":"C8","verdict":"author","confidence":75,"reason":"Gas pipeline FYI with typical sign-off"}
+{"c":"C9","verdict":"not_author","confidence":60,"reason":"Generic helpful tone, lacks idiosyncratic voice"}
+{"c":"C10","verdict":"author","confidence":68,"reason":"Forwarded recipe with genuine encoding artifacts"}
+{"c":"C11","verdict":"not_author","confidence":55,"reason":"Generic phrasing, vague content"}
+{"c":"C12","verdict":"author","confidence":85,"reason":"Detailed insider ESP/Chamber report, numbered messages"}
+{"c":"C13","verdict":"author","confidence":70,"reason":"Typical attachment transmittal about backgrounder and Treasurer proposal"}
+{"c":"C14","verdict":"not_author","confidence":60,"reason":"Polished generic IT thanks, 'greatly appreciated'"}
+{"c":"C15","verdict":"author","confidence":65,"reason":"Contempt action call notice, plausible"}
+{"c":"C16","verdict":"author","confidence":85,"reason":"Lowercase 'chk', b2b news, matches example style"}
+{"c":"C17","verdict":"not_author","confidence":58,"reason":"Generic questions and 'Thanks again' closing"}
+{"c":"C18","verdict":"not_author","confidence":70,"reason":"Generic gushing vineyard thanks, unlike his terse style"}
+{"c":"C19","verdict":"author","confidence":90,"reason":"Colorful 'ain't', detailed legislative insight, forwarded header"}
+{"c":"C20","verdict":"author","confidence":65,"reason":"Warm farewell note with his sign-off"}
+{"c":"C21","verdict":"not_author","confidence":60,"reason":"Generic holiday pleasantry and bland content"}
+{"c":"C22","verdict":"not_author","confidence":58,"reason":"Bland confidentiality note, generic content"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"MOU quote analysis with exposure speculation"}
+{"c":"C24","verdict":"author","confidence":90,"reason":"Personal humor, Prentice, music references, P.S."}
+{"c":"C25","verdict":"author","confidence":55,"reason":"Short apology reply plausible"}
+{"c":"C26","verdict":"author","confidence":60,"reason":"Brief meeting logistics question"}
+{"c":"C27","verdict":"author","confidence":80,"reason":"Casual, 'babe', terse personal reply"}
+{"c":"C28","verdict":"not_author","confidence":60,"reason":"Generic draft request with boilerplate appreciation"}
+{"c":"C29","verdict":"author","confidence":85,"reason":"Terse lowercase scheduling, CDT, Tribolet"}
+{"c":"C30","verdict":"not_author","confidence":58,"reason":"Polished balanced reply, atypical wording"}
+{"c":"C31","verdict":"author","confidence":85,"reason":"Lowercase, sharp Edison hedge skepticism, inquiring minds"}
+{"c":"C32","verdict":"author","confidence":85,"reason":"Detailed gas regulation explanation with typos"}
+{"c":"C33","verdict":"author","confidence":90,"reason":"Exclamation-heavy playful house sleeping answer"}
+{"c":"C34","verdict":"author","confidence":80,"reason":"Ms Mara reference, brief note"}
+{"c":"C35","verdict":"not_author","confidence":55,"reason":"Generic thank-you, slightly stilted wording"}
+{"c":"C36","verdict":"not_author","confidence":60,"reason":"Generic thanks and question, boilerplate closing"}
+{"c":"C37","verdict":"author","confidence":70,"reason":"EBS tariff filing, opinions encouraged phrasing"}
+{"c":"C38","verdict":"author","confidence":60,"reason":"Terse dismissive note plausible"}
+{"c":"C39","verdict":"not_author","confidence":58,"reason":"Bland apology, generic"}
+{"c":"C40","verdict":"author","confidence":60,"reason":"Short forwarding request, standard sign-off"}

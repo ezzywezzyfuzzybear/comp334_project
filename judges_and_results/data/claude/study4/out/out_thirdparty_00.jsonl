@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":65,"reason":"Casual lowercase scheduling note, matches informal style"}
+{"c":"C2","verdict":"not_author","confidence":65,"reason":"Generic speculative content, polished phrasing, lacks specific detail"}
+{"c":"C3","verdict":"author","confidence":80,"reason":"Counselor, stinking declaration; natural humor and signature"}
+{"c":"C4","verdict":"not_author","confidence":60,"reason":"Stock chatter without signature, unlike his regulatory focus"}
+{"c":"C5","verdict":"author","confidence":70,"reason":"Short DWR meeting scheduling with Best, Jeff"}
+{"c":"C6","verdict":"author","confidence":85,"reason":"Squaw trip, specific room numbers, playful tone"}
+{"c":"C7","verdict":"author","confidence":58,"reason":"Plausible name-colon opener, but fairly generic"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Specific QF/PUC/Jeanne details, natural parentheticals"}
+{"c":"C9","verdict":"author","confidence":80,"reason":"Ken Lay forward curve request, natural voice"}
+{"c":"C10","verdict":"author","confidence":85,"reason":"Specific standby tariff details, quirky quote mismatch"}
+{"c":"C11","verdict":"author","confidence":60,"reason":"Draft circulation with comments request, typical but generic"}
+{"c":"C12","verdict":"author","confidence":70,"reason":"School project clarification, consistent with class emails"}
+{"c":"C13","verdict":"author","confidence":85,"reason":"Detailed legislative deadline correction, SB18XX Burton"}
+{"c":"C14","verdict":"author","confidence":85,"reason":"Detailed gas core subscription specifics, Greetings opener"}
+{"c":"C15","verdict":"author","confidence":75,"reason":"Travel booking request in his typical phrasing"}
+{"c":"C16","verdict":"author","confidence":80,"reason":"Specific fee negotiation details and personal voice"}
+{"c":"C17","verdict":"author","confidence":75,"reason":"School waiting list question, Thanks very much"}
+{"c":"C18","verdict":"author","confidence":75,"reason":"Vine possibilities fits his vineyard interest"}
+{"c":"C19","verdict":"author","confidence":75,"reason":"Jimmie compiling, class group context"}
+{"c":"C20","verdict":"author","confidence":70,"reason":"Typical request for overnighted letters"}
+{"c":"C21","verdict":"author","confidence":75,"reason":"Lotus Notes workspace detail, plausible"}
+{"c":"C22","verdict":"author","confidence":70,"reason":"Short thanks with wry aside"}
+{"c":"C23","verdict":"not_author","confidence":60,"reason":"Diablo rough seas claim seems fabricated, oddly specific"}
+{"c":"C24","verdict":"author","confidence":80,"reason":"Personal job decline, natural voice and phrasing"}
+{"c":"C25","verdict":"author","confidence":60,"reason":"Generic holiday thanks, matches formula"}
+{"c":"C26","verdict":"author","confidence":75,"reason":"Farewell tone about unsettling days at Enron"}
+{"c":"C27","verdict":"author","confidence":80,"reason":"Prentice, making music, personal context"}
+{"c":"C28","verdict":"author","confidence":65,"reason":"Sample forms request, plausible work email"}
+{"c":"C29","verdict":"author","confidence":65,"reason":"Inquisitive follow-up, natural phrasing"}
+{"c":"C30","verdict":"author","confidence":85,"reason":"Class case answer, cold, self-deprecating humor"}
+{"c":"C31","verdict":"author","confidence":70,"reason":"Appeal support request, plausible regulatory context"}
+{"c":"C32","verdict":"author","confidence":70,"reason":"Houston time call scheduling, typical"}
+{"c":"C33","verdict":"not_author","confidence":55,"reason":"Vague, generic report lacking his usual specifics"}
+{"c":"C34","verdict":"author","confidence":75,"reason":"Short lowercase call offer with signature"}
+{"c":"C35","verdict":"author","confidence":90,"reason":"Detailed hearing observations, characteristic structure and names"}
+{"c":"C36","verdict":"author","confidence":75,"reason":"Dinner thanks, self-deprecating rowdy remark"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"Baldwin follow-up, numbered points, natural quirks"}
+{"c":"C38","verdict":"not_author","confidence":65,"reason":"Generic analytical questions, polished, lacks concrete specifics"}
+{"c":"C39","verdict":"author","confidence":55,"reason":"Short meeting clarification, plausible but generic"}
+{"c":"C40","verdict":"not_author","confidence":60,"reason":"Bureaucratic delegation tone, generic instructions"}

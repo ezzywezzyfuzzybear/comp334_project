@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":80,"reason":"Short, Best Jeff signoff, plausible travel context"}
+{"c":"C2","verdict":"author","confidence":90,"reason":"Regulatory coordination, characteristic phrasing and signoff"}
+{"c":"C3","verdict":"author","confidence":88,"reason":"California gas/PUC detail, Greetings opener, hedged style"}
+{"c":"C4","verdict":"not_author","confidence":65,"reason":"Repetitive PUC phrasing, contradictory advice letter logic, generic"}
+{"c":"C5","verdict":"author","confidence":70,"reason":"Casual lowercase tip about news, b2b interest"}
+{"c":"C6","verdict":"author","confidence":85,"reason":"Typical short agenda request with Best, Jeff"}
+{"c":"C7","verdict":"author","confidence":75,"reason":"Meeting coordination, standard thanks and signoff"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Prentice, music, humorous P.S., personal voice"}
+{"c":"C9","verdict":"author","confidence":85,"reason":"QF and appeal discussion, numbered questions, informal signoff"}
+{"c":"C10","verdict":"author","confidence":88,"reason":"Sandi, Bev, Peace chain; wry tone"}
+{"c":"C11","verdict":"author","confidence":65,"reason":"Terse reply, plausible but little evidence"}
+{"c":"C12","verdict":"author","confidence":85,"reason":"Restaurant banter, La Folie reference matches earlier"}
+{"c":"C13","verdict":"not_author","confidence":95,"reason":"Repetitive generated text, invented DWR gas rules, truncated"}
+{"c":"C14","verdict":"author","confidence":82,"reason":"Feinstein price cap info, Greetings opener, accurate context"}
+{"c":"C15","verdict":"not_author","confidence":60,"reason":"Stock commentary generic, dot-com analogy unlike his style"}
+{"c":"C16","verdict":"author","confidence":90,"reason":"Hertzberg, Keeley, DA, wry bozos phrasing"}
+{"c":"C17","verdict":"author","confidence":88,"reason":"Music, Cameron, informal humor, phone placeholder"}
+{"c":"C18","verdict":"not_author","confidence":95,"reason":"Repetitive generated legislative summary, truncated, vague"}
+{"c":"C19","verdict":"author","confidence":60,"reason":"Short gas report question, plausible"}
+{"c":"C20","verdict":"author","confidence":65,"reason":"Casual lowercase IT thanks, plausible"}
+{"c":"C21","verdict":"author","confidence":88,"reason":"Detailed DWR/PG&E numbers, sez, self-deprecating close"}
+{"c":"C22","verdict":"author","confidence":75,"reason":"Lowercase energy news tidbit"}
+{"c":"C23","verdict":"author","confidence":80,"reason":"DWR revenue requirement hearings, Kudos opener"}
+{"c":"C24","verdict":"author","confidence":85,"reason":"Sarcastic aside about IOUs, DWR creditworthiness"}
+{"c":"C25","verdict":"not_author","confidence":70,"reason":"Confused off-line definition, personal PG&E agreement, odd content"}
+{"c":"C26","verdict":"author","confidence":85,"reason":"EBS tariff filing, Greetings opener, encouraging all views"}
+{"c":"C27","verdict":"author","confidence":90,"reason":"Request for letters, Greatly appreciated, Best Jeff"}
+{"c":"C28","verdict":"not_author","confidence":70,"reason":"Partisan defense tone and generic essay style atypical"}
+{"c":"C29","verdict":"author","confidence":80,"reason":"Coalition letter update, concise"}
+{"c":"C30","verdict":"not_author","confidence":92,"reason":"Generated recipe, spaghetti for tagliolini, grandmother claim"}
+{"c":"C31","verdict":"not_author","confidence":55,"reason":"Odd duplicate name signoff, generic content"}
+{"c":"C32","verdict":"author","confidence":90,"reason":"Wry lawyer joke, Bloom call, typical FYI"}
+{"c":"C33","verdict":"author","confidence":78,"reason":"Vacation, job offer decline, warm wordy tone"}
+{"c":"C34","verdict":"author","confidence":80,"reason":"Short wry Napa question"}
+{"c":"C35","verdict":"author","confidence":80,"reason":"Questions about PUC and bill, Thanks a lot"}
+{"c":"C36","verdict":"author","confidence":80,"reason":"Offer to attend, WSJ tip, signoff"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"Skilling, Governor meeting, confidential update"}
+{"c":"C38","verdict":"author","confidence":85,"reason":"Courteous thanks, weekend line, signoff"}
+{"c":"C39","verdict":"author","confidence":85,"reason":"Idiomatic there there, short reply"}

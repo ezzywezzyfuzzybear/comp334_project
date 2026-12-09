@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":92,"reason":"Nonsensical rate figures, unlike Jeff's real policy content"}
+{"c":"C2","verdict":"author","confidence":90,"reason":"Lowercase casual style, Eldon, Best jeff sign-off"}
+{"c":"C3","verdict":"author","confidence":90,"reason":"Squaw trip, Scott/Cameron, characteristic humor and sign-off"}
+{"c":"C4","verdict":"author","confidence":55,"reason":"Forwarded recipe with encoding artifacts; ambiguous but plausible personal forward"}
+{"c":"C5","verdict":"author","confidence":90,"reason":"California politics meetings list, Joseph Alamo, Best Jeff"}
+{"c":"C6","verdict":"author","confidence":90,"reason":"Vineyard interest, warm brief thanks, Best Jeff"}
+{"c":"C7","verdict":"author","confidence":80,"reason":"Terse call logistics about contempt matter"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Terse lowercase scheduling note signed jeff"}
+{"c":"C9","verdict":"author","confidence":90,"reason":"School group case answer, Kim, self-deprecating tone"}
+{"c":"C10","verdict":"not_author","confidence":65,"reason":"EMA quoted-dialogue style not characteristic of Jeff"}
+{"c":"C11","verdict":"not_author","confidence":60,"reason":"Generic office directions, no Jeff markers"}
+{"c":"C12","verdict":"author","confidence":85,"reason":"ARM filing coalition logistics, Best Jeff"}
+{"c":"C13","verdict":"author","confidence":80,"reason":"Brief legal declaration thanks with Best Jeff"}
+{"c":"C14","verdict":"author","confidence":90,"reason":"DA suspension appeal, Sue Mara, numbered points, typical"}
+{"c":"C15","verdict":"author","confidence":85,"reason":"Backgrounder/solutions docs, Treasurer proposal, typical brevity"}
+{"c":"C16","verdict":"author","confidence":80,"reason":"Fully vested decline, plausible Enron-era note"}
+{"c":"C17","verdict":"not_author","confidence":96,"reason":"Degenerate repetitive circular text, machine-generated"}
+{"c":"C18","verdict":"not_author","confidence":75,"reason":"Generic fabricated hedging detail, no Jeff voice"}
+{"c":"C19","verdict":"not_author","confidence":80,"reason":"Sao Paulo contact, no sign-off, off-topic for Jeff"}
+{"c":"C20","verdict":"author","confidence":90,"reason":"DA bond delinking, colloquial ain't, forwarded header"}
+{"c":"C21","verdict":"author","confidence":85,"reason":"Exclamation-heavy lowercase style matches personal emails"}
+{"c":"C22","verdict":"author","confidence":85,"reason":"Lowercase casual, B2B conference, forwarded header"}
+{"c":"C23","verdict":"author","confidence":70,"reason":"Fee arrangement note with Best Jeff, plausible"}
+{"c":"C24","verdict":"author","confidence":85,"reason":"Call scheduling Houston time, Best Jeff"}
+{"c":"C25","verdict":"author","confidence":70,"reason":"Congratulations note, California emissions offer plausible"}
+{"c":"C26","verdict":"author","confidence":85,"reason":"Notes workspace thanks, brief Best Jeff"}
+{"c":"C27","verdict":"not_author","confidence":70,"reason":"Vague Chamber alternative energy claims, reused very active phrase"}
+{"c":"C28","verdict":"author","confidence":85,"reason":"Brief request regarding Ken Lay slide"}
+{"c":"C29","verdict":"author","confidence":85,"reason":"Holiday sign-off, bad guys issues, typical"}
+{"c":"C30","verdict":"author","confidence":85,"reason":"Sunday review at my office, s.f. folks, lowercase"}
+{"c":"C31","verdict":"not_author","confidence":70,"reason":"Roommate detail irrelevant, no Jeff markers"}
+{"c":"C32","verdict":"author","confidence":75,"reason":"Steve Kean footer residue, getting word out, plausible"}
+{"c":"C33","verdict":"not_author","confidence":55,"reason":"Generic and slightly vague PUC reasoning, weak specifics"}
+{"c":"C34","verdict":"author","confidence":80,"reason":"Standby tariffs, cogens, UC detail, knowledgeable tone"}
+{"c":"C35","verdict":"not_author","confidence":90,"reason":"Signs as Mark, confused identities"}
+{"c":"C36","verdict":"author","confidence":92,"reason":"La Folie, birthday, Johnny Cash, long personal voice"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"Terse presentation request, Thanks a bunch"}
+{"c":"C38","verdict":"not_author","confidence":75,"reason":"Generic blame narrative, invented quote, atypical phrasing"}
+{"c":"C39","verdict":"not_author","confidence":70,"reason":"Signs Sincerely, Jeff; bland rhetorical question"}
+{"c":"C40","verdict":"author","confidence":90,"reason":"Greetings, numbered points, Baldwin follow-up, Best Jeff"}

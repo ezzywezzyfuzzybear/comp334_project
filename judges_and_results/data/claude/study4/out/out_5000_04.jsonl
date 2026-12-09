@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"not_author","confidence":60,"reason":"Generic short note, cost-splitting content unlike his typical register"}
+{"c":"C2","verdict":"not_author","confidence":80,"reason":"Gushing, exclamatory, generic LLM-like tone; no signature"}
+{"c":"C3","verdict":"not_author","confidence":70,"reason":"Generic thread-drop phrasing, plausible LLM imitation with signoff"}
+{"c":"C4","verdict":"author","confidence":90,"reason":"Gas core/noncore expertise, typos, natural explanation and signoff"}
+{"c":"C5","verdict":"author","confidence":88,"reason":"Specific PX study knowledge, conversational, natural voice"}
+{"c":"C6","verdict":"author","confidence":80,"reason":"Terse call logistics about contempt action, matches context"}
+{"c":"C7","verdict":"author","confidence":85,"reason":"Typical call scheduling with Houston time and signoff"}
+{"c":"C8","verdict":"not_author","confidence":90,"reason":"Confused water/DWR/MWD content, addressed to Jeff, fabricated"}
+{"c":"C9","verdict":"author","confidence":65,"reason":"Plausible Baldwin meeting logistics, terse style"}
+{"c":"C10","verdict":"author","confidence":55,"reason":"Casual terse personal note, uncertain"}
+{"c":"C11","verdict":"not_author","confidence":90,"reason":"Generated recipe list, not his style"}
+{"c":"C12","verdict":"author","confidence":78,"reason":"Short request with Thanks and Best, Jeff, typical"}
+{"c":"C13","verdict":"author","confidence":88,"reason":"Personal voice, lo and behold, give a holler, detailed"}
+{"c":"C14","verdict":"not_author","confidence":85,"reason":"Gas rate per gallon billing points, not his domain"}
+{"c":"C15","verdict":"not_author","confidence":70,"reason":"Generic praise and policy phrasing, LLM-like"}
+{"c":"C16","verdict":"author","confidence":60,"reason":"Casual personal note about Eggers, plausible"}
+{"c":"C17","verdict":"not_author","confidence":90,"reason":"Fabricated factual claim, wrong tone and content"}
+{"c":"C18","verdict":"author","confidence":88,"reason":"School final, casual jab, natural humor"}
+{"c":"C19","verdict":"author","confidence":90,"reason":"Lowercase casual, SF study group Sunday review at office"}
+{"c":"C20","verdict":"not_author","confidence":60,"reason":"Annie reference but generic, game and cards feel generated"}
+{"c":"C21","verdict":"not_author","confidence":75,"reason":"Workspace view restore is not his context"}
+{"c":"C22","verdict":"not_author","confidence":85,"reason":"Muddled MOU credit reasoning, LLM-like speculation"}
+{"c":"C23","verdict":"author","confidence":92,"reason":"Sacramento negotiations detail, Freeman bozos, voice and signoff"}
+{"c":"C24","verdict":"author","confidence":90,"reason":"CMTA/ARM filing logistics, parenthetical aside, signoff"}
+{"c":"C25","verdict":"author","confidence":88,"reason":"Thanks counselor, parenthetical (stinking), natural"}
+{"c":"C26","verdict":"not_author","confidence":80,"reason":"Awkward quoted joke, vague, LLM-like"}
+{"c":"C27","verdict":"author","confidence":70,"reason":"Short lowercase call offer with signoff"}
+{"c":"C28","verdict":"not_author","confidence":70,"reason":"Generic dinner and music line, derivative of examples"}
+{"c":"C29","verdict":"author","confidence":65,"reason":"Brief congratulation with holler and signoff"}
+{"c":"C30","verdict":"not_author","confidence":60,"reason":"Vague new group remarks, generic LLM feel"}
+{"c":"C31","verdict":"author","confidence":92,"reason":"Detailed Sacramento meeting list, Joseph Alamo, authentic"}
+{"c":"C32","verdict":"author","confidence":85,"reason":"Finance project case, slogging, class context matches"}
+{"c":"C33","verdict":"author","confidence":92,"reason":"Legislative status summary, Burton, core/noncore, genuine"}
+{"c":"C34","verdict":"author","confidence":90,"reason":"Chamber of Commerce ESP details, confidential, insider report"}
+{"c":"C35","verdict":"not_author","confidence":75,"reason":"Stock commentary not his topic or style"}
+{"c":"C36","verdict":"author","confidence":70,"reason":"Brief agenda request, plausible"}
+{"c":"C37","verdict":"not_author","confidence":70,"reason":"Generic holiday pleasantry, bring up issue next time in town"}
+{"c":"C38","verdict":"author","confidence":90,"reason":"Lawyer arrangements for testimony, detailed, natural"}
+{"c":"C39","verdict":"author","confidence":92,"reason":"Gas bill analysis, Questar, Enron caution, authentic voice"}

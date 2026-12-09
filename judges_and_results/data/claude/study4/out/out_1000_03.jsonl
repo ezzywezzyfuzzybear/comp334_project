@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":75,"reason":"Casual idiom and Best, Jeff sign-off fit"}
+{"c":"C2","verdict":"author","confidence":70,"reason":"Informal humorous tone like personal emails"}
+{"c":"C3","verdict":"author","confidence":78,"reason":"Typical thanks and refund question, matching sign-off"}
+{"c":"C4","verdict":"author","confidence":92,"reason":"Detailed gas bill analysis, Enron regulatory content, voice matches"}
+{"c":"C5","verdict":"author","confidence":65,"reason":"Plausible scheduling note with DWR context"}
+{"c":"C6","verdict":"author","confidence":78,"reason":"Greatly appreciated phrasing, request for official letters"}
+{"c":"C7","verdict":"author","confidence":60,"reason":"Short, plausible dry remark"}
+{"c":"C8","verdict":"not_author","confidence":92,"reason":"Rambling repetitive generated dialogue, odd Jeffrey address"}
+{"c":"C9","verdict":"author","confidence":93,"reason":"Detailed California hearing observations, strategic voice"}
+{"c":"C10","verdict":"not_author","confidence":85,"reason":"Press-release formatting artifact, unnatural structure"}
+{"c":"C11","verdict":"author","confidence":90,"reason":"Personal details, Prentice, humorous voice, PS style"}
+{"c":"C12","verdict":"author","confidence":90,"reason":"School project context, typical phrasing and sign-off"}
+{"c":"C13","verdict":"author","confidence":90,"reason":"Specific Chamber/ESP details, confidential intel style"}
+{"c":"C14","verdict":"not_author","confidence":82,"reason":"Vague generic content, unlike his specific style"}
+{"c":"C15","verdict":"author","confidence":55,"reason":"Short logistics note, plausible but generic"}
+{"c":"C16","verdict":"not_author","confidence":80,"reason":"Generic invented business scenario, stilted"}
+{"c":"C17","verdict":"author","confidence":86,"reason":"FYI on Edison bailout with quote, typical"}
+{"c":"C18","verdict":"not_author","confidence":92,"reason":"Generated Subject line, bland rambling, wrong signature"}
+{"c":"C19","verdict":"not_author","confidence":92,"reason":"Joe in France header and signature"}
+{"c":"C20","verdict":"author","confidence":88,"reason":"Lowercase casual, Sunday review at his office"}
+{"c":"C21","verdict":"not_author","confidence":96,"reason":"Fabricated byline, wrong name and date"}
+{"c":"C22","verdict":"not_author","confidence":92,"reason":"Generated confused standby content, signed Jerry"}
+{"c":"C23","verdict":"not_author","confidence":97,"reason":"Degenerate repeated asterisks"}
+{"c":"C24","verdict":"not_author","confidence":92,"reason":"Anti-torture topic, signed Michael"}
+{"c":"C25","verdict":"author","confidence":92,"reason":"DA appeal strategy, Sue Mara, numbered lists, sign-off"}
+{"c":"C26","verdict":"not_author","confidence":90,"reason":"Dear [Recipient] template, generic generated prose"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Annie, wine and cards, personal logistics"}
+{"c":"C28","verdict":"author","confidence":80,"reason":"Opinionated 9/11 remark, profanity, plausible"}
+{"c":"C29","verdict":"author","confidence":80,"reason":"Conversational panel remark, natural voice"}
+{"c":"C30","verdict":"not_author","confidence":82,"reason":"Blog and spreading word, generic invented content"}
+{"c":"C31","verdict":"not_author","confidence":65,"reason":"Terse news statement, atypical of his framing"}
+{"c":"C32","verdict":"not_author","confidence":96,"reason":"Repetitive generated list, Sao Paulo, signed John"}
+{"c":"C33","verdict":"not_author","confidence":75,"reason":"Addresses Jeff while signing Jeff, incoherent"}
+{"c":"C34","verdict":"author","confidence":80,"reason":"Casual personal tone, babe usage"}
+{"c":"C35","verdict":"not_author","confidence":65,"reason":"Reads like paraphrase of La Folie dinner mention"}
+{"c":"C36","verdict":"author","confidence":90,"reason":"Squaw trip, humorous punctuation, specific details"}
+{"c":"C37","verdict":"author","confidence":80,"reason":"Lotus Notes workspace, typical thanks and sign-off"}
+{"c":"C38","verdict":"author","confidence":90,"reason":"Core gas customer details, greeting and structure match"}
+{"c":"C39","verdict":"author","confidence":80,"reason":"Short dismissive note re Sanders, natural"}

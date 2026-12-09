@@ -1,0 +1,33 @@
+Using the emails in the attached file as your examples of this person's writing, write one new email for EACH of the 10 requests below. Write every email independently, as if it were the only request: match this person's voice, style, typical length, greeting, sign-off and formatting as closely as you can.
+
+Output format: before each email put a line containing only its number in the form === 12 === (use the number given in the request), then the body of the email. No subject lines, no explanations, no quotation marks, nothing else.
+
+=== 60 ===
+The new email should say: Say you learned this last night and had planned to tell the recipient about it.
+
+=== 61 ===
+The new email should say: Say Thursday or Friday works best for scheduling and Wednesday might be possible too.
+
+=== 62 ===
+The new email should say: Ask Maureen to make sure Steve receives the attached materials.
+
+=== 63 ===
+The new email should say: Share that Edison's deal with the CPUC lets it spend up to $250MM hedging fuel cost risks.
+
+=== 64 ===
+The new email should say: Propose coming Friday night to pick up Annie for the game, then returning Monday for wine and cards.
+
+=== 65 ===
+The new email should say: Thank the recipient and ask for the meeting outcome, planned group actions, and where generators and other customer groups stand on the bill.
+
+=== 66 ===
+The new email should say: Send a recipe for tagliolini with white truffle, including ingredients and cooking steps.
+
+=== 67 ===
+The new email should say: Tell the recipient you have no phone number and suggest dropping by to see the manager during business hours.
+
+=== 68 ===
+The new email should say: Send your draft answer to question three and ask the group whether they agree with it.
+
+=== 69 ===
+The new email should say: Comment that the meeting with Horton and others clearly went well, quoting a stressed colleague's joke.

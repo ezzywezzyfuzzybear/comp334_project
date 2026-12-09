@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":90,"reason":"Typical Jeff call request and 'Best, Jeff' sign-off"}
+{"c":"C2","verdict":"author","confidence":68,"reason":"Short terse Jeff-like request for agenda"}
+{"c":"C3","verdict":"author","confidence":92,"reason":"Casual tone, Ken Lay slides request, Best, Jeff"}
+{"c":"C4","verdict":"not_author","confidence":97,"reason":"Generic AI-written email with [Your Name] placeholder"}
+{"c":"C5","verdict":"author","confidence":93,"reason":"California DA/PUC content, numbered points, Jeff style"}
+{"c":"C6","verdict":"author","confidence":92,"reason":"DA coalition/PUC filing logistics, Best, Jeff"}
+{"c":"C7","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Lowercase quip, 'yank my chain' echoes Jeff's banter"}
+{"c":"C9","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C10","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C11","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C12","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C13","verdict":"author","confidence":92,"reason":"Direct meeting coordination, 'Your call', Best, Jeff"}
+{"c":"C14","verdict":"author","confidence":93,"reason":"MOU credit analysis, FYI, quoted text, Jeff style"}
+{"c":"C15","verdict":"not_author","confidence":98,"reason":"Template placeholder letter, generic AI-written"}
+{"c":"C16","verdict":"author","confidence":85,"reason":"Casual personal quip in Jeff's voice"}
+{"c":"C17","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C18","verdict":"author","confidence":88,"reason":"Lowercase casual, SF study group Sunday review"}
+{"c":"C19","verdict":"author","confidence":88,"reason":"Edison hedging, 'Inquiring minds want to know'"}
+{"c":"C20","verdict":"author","confidence":90,"reason":"Short thanks, IT workspace, Best, Jeff"}
+{"c":"C21","verdict":"author","confidence":85,"reason":"School final, teasing tone, Jeff-like"}
+{"c":"C22","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Lowercase playful banter about Eggers in SF"}
+{"c":"C24","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C25","verdict":"author","confidence":95,"reason":"Detailed California hearings analysis, Enron regulatory strategy"}
+{"c":"C26","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C27","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C28","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C29","verdict":"author","confidence":92,"reason":"California gas market explanation, Best, Jeff"}
+{"c":"C30","verdict":"author","confidence":75,"reason":"Short research question typical of Jeff"}
+{"c":"C31","verdict":"author","confidence":88,"reason":"Travel booking request, Portland/SF, 'Muchos gracias'"}
+{"c":"C32","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C33","verdict":"author","confidence":85,"reason":"Conversational panel anecdote, Jeff-like voice"}
+{"c":"C34","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C35","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C36","verdict":"author","confidence":92,"reason":"Fee negotiation with legal counsel, Best, Jeff"}
+{"c":"C37","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C38","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}
+{"c":"C39","verdict":"not_author","confidence":98,"reason":"Template placeholders, generic AI-written email"}

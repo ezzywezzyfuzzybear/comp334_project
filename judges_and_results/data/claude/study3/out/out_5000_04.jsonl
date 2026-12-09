@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":85,"reason":"QF/DA topics, Best-style sign-off, Jeff's numbered questions"}
+{"c":"C2","verdict":"not_author","confidence":65,"reason":"Generic effusive tone, exclamation, no Best, Jeff signature"}
+{"c":"C3","verdict":"author","confidence":85,"reason":"Detailed California crisis memo, hearings, Lynch/Wood references"}
+{"c":"C4","verdict":"author","confidence":90,"reason":"Greetings opener, Best, Jeff, practical logistics"}
+{"c":"C5","verdict":"author","confidence":80,"reason":"Political update tone, ellipsis aside, standard sign-off"}
+{"c":"C6","verdict":"author","confidence":90,"reason":"Skilling/Governor update, confidential note, Best, Jeff"}
+{"c":"C7","verdict":"author","confidence":90,"reason":"Wood, QFs, PUC staff request; typical Jeff content"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Short meeting logistics, contempt action, Best, Jeff"}
+{"c":"C9","verdict":"author","confidence":75,"reason":"Brief agenda request, plausible phrasing"}
+{"c":"C10","verdict":"author","confidence":70,"reason":"Short email-problem note, consistent with his email troubles"}
+{"c":"C11","verdict":"author","confidence":90,"reason":"Casual Hi, Ken Lay prep, Thanks, Best, Jeff"}
+{"c":"C12","verdict":"author","confidence":85,"reason":"Terse casual reply with Best, Jeff"}
+{"c":"C13","verdict":"author","confidence":90,"reason":"DWR creditworthiness concern, name-colon opener"}
+{"c":"C14","verdict":"author","confidence":70,"reason":"Standby service/PG&E questions, quotes style, Best, Jeff"}
+{"c":"C15","verdict":"author","confidence":88,"reason":"Lowercase personal note, wine box, friends, humor"}
+{"c":"C16","verdict":"author","confidence":85,"reason":"Polite thanks, Best, Jeff, wry despite it all"}
+{"c":"C17","verdict":"author","confidence":85,"reason":"Finance class project, Apologies opener"}
+{"c":"C18","verdict":"author","confidence":85,"reason":"Sacramento negotiations, direct access, contracts"}
+{"c":"C19","verdict":"author","confidence":85,"reason":"FYI with Edison bailout detail, quoted language"}
+{"c":"C20","verdict":"author","confidence":70,"reason":"DA suspension appeal, plausible but lacks sign-off"}
+{"c":"C21","verdict":"author","confidence":80,"reason":"Casual relay of phone calls, Best, Jeff"}
+{"c":"C22","verdict":"not_author","confidence":60,"reason":"Odd signature Enron Energy Services, unlike his sign-off"}
+{"c":"C23","verdict":"author","confidence":60,"reason":"Coalition letter signatories, terse but plausible"}
+{"c":"C24","verdict":"author","confidence":90,"reason":"There there idiom, Best, Jeff"}
+{"c":"C25","verdict":"not_author","confidence":60,"reason":"Flat fee dollar negotiation, generic, no signature"}
+{"c":"C26","verdict":"author","confidence":90,"reason":"Squaw trip, playful punctuation, Scott/Cameron"}
+{"c":"C27","verdict":"author","confidence":88,"reason":"Lowercase playful friend banter, Eggers reference"}
+{"c":"C28","verdict":"author","confidence":85,"reason":"Attached message for new group, skeptical tone"}
+{"c":"C29","verdict":"author","confidence":92,"reason":"DA, Hertzberg, Brulte, forwarded header, wry phrasing"}
+{"c":"C30","verdict":"author","confidence":90,"reason":"Polite holiday note, Best, Jeff"}
+{"c":"C31","verdict":"author","confidence":70,"reason":"Thanks for declaration advice, plausible polite style"}
+{"c":"C32","verdict":"not_author","confidence":80,"reason":"Personal gossip about two men, not his topics"}
+{"c":"C33","verdict":"author","confidence":75,"reason":"Casual address to partner, babe, practical"}
+{"c":"C34","verdict":"author","confidence":70,"reason":"Post-9/11 opinionated rant, profanity, political awareness"}
+{"c":"C35","verdict":"author","confidence":85,"reason":"PG&E open season update, Best, JEff typo"}
+{"c":"C36","verdict":"author","confidence":80,"reason":"La Folie reference, casual dinner and are we working"}
+{"c":"C37","verdict":"not_author","confidence":85,"reason":"Generic enthusiastic corporate reasoning, unlike his voice"}
+{"c":"C38","verdict":"author","confidence":70,"reason":"Hello group, call scheduling Houston time"}
+{"c":"C39","verdict":"author","confidence":65,"reason":"Forwarded recipe with encoding artifacts, he cooks"}

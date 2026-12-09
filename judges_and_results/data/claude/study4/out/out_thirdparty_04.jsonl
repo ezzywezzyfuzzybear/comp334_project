@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":58,"reason":"Generic, polished farewell; lacks Jeff's specific idiosyncrasies"}
+{"c":"C2","verdict":"author","confidence":96,"reason":"Rambling personal voice, Johnny Cash, Houston, family details, quirky phrasing"}
+{"c":"C3","verdict":"not_author","confidence":72,"reason":"Textbook-style explanation, too polished and impersonal for Jeff"}
+{"c":"C4","verdict":"author","confidence":70,"reason":"Casual lowercase, Ken Lay slide request fits context"}
+{"c":"C5","verdict":"author","confidence":62,"reason":"Forwarded recipe with encoding artifacts, plausible foodie interest"}
+{"c":"C6","verdict":"not_author","confidence":65,"reason":"Tidy generic summary, lacks Jeff's specific detail and voice"}
+{"c":"C7","verdict":"author","confidence":65,"reason":"Casual teasing question about weekend plans, Jeff-like"}
+{"c":"C8","verdict":"author","confidence":90,"reason":"Lowercase profanity, MBA group conflict, personal tone"}
+{"c":"C9","verdict":"author","confidence":80,"reason":"Terse personal reply with 'babe', matches personal emails"}
+{"c":"C10","verdict":"author","confidence":93,"reason":"Detailed regulatory analysis, 'fer and agin', electric mayhem phrasing"}
+{"c":"C11","verdict":"author","confidence":85,"reason":"Numbered points, 'Your call', typical work coordination"}
+{"c":"C12","verdict":"author","confidence":80,"reason":"Informal, specific, wry observation about panel experience"}
+{"c":"C13","verdict":"author","confidence":60,"reason":"Plausible Baldwin context and meeting logistics"}
+{"c":"C14","verdict":"not_author","confidence":65,"reason":"Neat narrative with summarizing rationale, reads generated"}
+{"c":"C15","verdict":"author","confidence":75,"reason":"Short lowercase info request, typical"}
+{"c":"C16","verdict":"author","confidence":85,"reason":"Playful lowercase banter, personal interests"}
+{"c":"C17","verdict":"author","confidence":85,"reason":"Strong opinionated voice, 'heckuvalot', truncated post-9/11 forward"}
+{"c":"C18","verdict":"author","confidence":70,"reason":"Exam, teasing about dropped call, personal"}
+{"c":"C19","verdict":"not_author","confidence":55,"reason":"Generic commentary with stock phrase, uncertain"}
+{"c":"C20","verdict":"author","confidence":85,"reason":"Detailed regulatory logistics, structured but in Jeff's voice"}
+{"c":"C21","verdict":"not_author","confidence":65,"reason":"Generic congratulations with emissions regulators, unlikely content"}
+{"c":"C22","verdict":"not_author","confidence":75,"reason":"Polished hedged analytical prose, generated feel"}
+{"c":"C23","verdict":"author","confidence":90,"reason":"SF folks Sunday review at my office matches known events"}
+{"c":"C24","verdict":"not_author","confidence":55,"reason":"Generic tech-support thanks, tidy"}
+{"c":"C25","verdict":"not_author","confidence":55,"reason":"Bland generic short message"}
+{"c":"C26","verdict":"not_author","confidence":55,"reason":"Generic status update with no specifics"}
+{"c":"C27","verdict":"author","confidence":90,"reason":"MOU quote, exposure analysis, genuine detail"}
+{"c":"C28","verdict":"author","confidence":55,"reason":"Plausible wine talk, somewhat generic"}
+{"c":"C29","verdict":"not_author","confidence":55,"reason":"Generic conference logistics, tidy"}
+{"c":"C30","verdict":"author","confidence":80,"reason":"Letters request, 'Greatly appreciated' habitual phrase"}
+{"c":"C31","verdict":"author","confidence":55,"reason":"Short business reply, plausible but thin"}
+{"c":"C32","verdict":"author","confidence":62,"reason":"FYI forward on CPUC briefing, typical"}
+{"c":"C33","verdict":"author","confidence":90,"reason":"Exclamation-mark style and sleeping arrangements match examples"}
+{"c":"C34","verdict":"author","confidence":75,"reason":"FYI on B2B news, matches earlier topic"}
+{"c":"C35","verdict":"author","confidence":62,"reason":"Plausible job offer decline, Enron vesting context"}
+{"c":"C36","verdict":"not_author","confidence":55,"reason":"Generic polite reply, nothing distinctive"}
+{"c":"C37","verdict":"author","confidence":80,"reason":"Typo 'issued covered', 'bad guys', holiday sign-off"}
+{"c":"C38","verdict":"author","confidence":85,"reason":"Terse call note with Sanders and CDT, contempt matter"}
+{"c":"C39","verdict":"author","confidence":90,"reason":"School project detail, casual 'technical crap', typos"}
+{"c":"C40","verdict":"author","confidence":60,"reason":"Short personal reply, plausible"}

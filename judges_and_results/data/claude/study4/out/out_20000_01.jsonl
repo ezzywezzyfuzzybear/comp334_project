@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":96,"reason":"Rich personal detail, idiosyncratic humor, Houston/Enron reference, signature match"}
+{"c":"C2","verdict":"author","confidence":90,"reason":"Annie, dome, spades; casual lowercase personal style"}
+{"c":"C3","verdict":"author","confidence":90,"reason":"Specific MOU analysis, natural phrasing, signature"}
+{"c":"C4","verdict":"author","confidence":78,"reason":"Opinionated, profane, casual tone; truncated but plausible"}
+{"c":"C5","verdict":"author","confidence":88,"reason":"Typical short regulatory request to Pat and Christian"}
+{"c":"C6","verdict":"not_author","confidence":65,"reason":"Generic, repetitive phrasing resembles generated text"}
+{"c":"C7","verdict":"author","confidence":90,"reason":"Squaw Valley trip, personal humor, punctuation style"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Natural informal thanks, lowercase, declaration reference"}
+{"c":"C9","verdict":"author","confidence":86,"reason":"Specific Edison hedging quip, rhetorical questions, informal"}
+{"c":"C10","verdict":"author","confidence":84,"reason":"Short scheduling note, specific name, signature"}
+{"c":"C11","verdict":"author","confidence":80,"reason":"Finance project reference matches school period"}
+{"c":"C12","verdict":"author","confidence":84,"reason":"Lowercase call logistics, Houston time"}
+{"c":"C13","verdict":"not_author","confidence":68,"reason":"Generic, repetitive proposal wording unlike his concrete style"}
+{"c":"C14","verdict":"author","confidence":85,"reason":"Humorous wrap-up after meeting, typo, signature"}
+{"c":"C15","verdict":"author","confidence":80,"reason":"Lowercase casual, office Sunday, Loretta reference"}
+{"c":"C16","verdict":"author","confidence":76,"reason":"Short accommodating reply, WSJ tip"}
+{"c":"C17","verdict":"author","confidence":80,"reason":"Lowercase brief apology, resend pattern"}
+{"c":"C18","verdict":"author","confidence":85,"reason":"Typical assistant request with thanks and signature"}
+{"c":"C19","verdict":"author","confidence":80,"reason":"Human typo in question, agenda request"}
+{"c":"C20","verdict":"not_author","confidence":64,"reason":"Sao Paulo contact unusual, no signature or his phrasing"}
+{"c":"C21","verdict":"author","confidence":86,"reason":"Backgrounder/solutions documents, State Treasurer proposal fit"}
+{"c":"C22","verdict":"author","confidence":88,"reason":"Regulatory lawyer logistics, structured list, signature"}
+{"c":"C23","verdict":"author","confidence":86,"reason":"Sandi, Bev, Peace chain; wry tone"}
+{"c":"C24","verdict":"author","confidence":84,"reason":"PG&E open season, give a holler, typo in signature"}
+{"c":"C25","verdict":"author","confidence":70,"reason":"Terse lowercase question about report"}
+{"c":"C26","verdict":"author","confidence":88,"reason":"Dry humor about lawyers, FYI opener"}
+{"c":"C27","verdict":"author","confidence":60,"reason":"Short ambiguous but plausible casual note"}
+{"c":"C28","verdict":"author","confidence":93,"reason":"Detailed California DA politics, dashes, natural flow"}
+{"c":"C29","verdict":"author","confidence":65,"reason":"Terse reply fits his short responses"}
+{"c":"C30","verdict":"author","confidence":88,"reason":"School team case compiler talk, quotes, tonite"}
+{"c":"C31","verdict":"author","confidence":90,"reason":"Precise legislative deadline correction, bottom line style"}
+{"c":"C32","verdict":"author","confidence":80,"reason":"Lowercase scheduling, signature style"}
+{"c":"C33","verdict":"author","confidence":88,"reason":"Numbered logistics with parentheticals, Alan"}
+{"c":"C34","verdict":"author","confidence":62,"reason":"Forwarded CPUC press notice, plausible for him"}
+{"c":"C35","verdict":"author","confidence":80,"reason":"Short request for presentation copy"}
+{"c":"C36","verdict":"author","confidence":86,"reason":"Chamber, CMTA, ARM filing signatories; specific insider detail"}
+{"c":"C37","verdict":"author","confidence":70,"reason":"Lowercase IT thanks, similar to Palm requests"}
+{"c":"C38","verdict":"not_author","confidence":96,"reason":"Repetitive generated text with factual nonsense"}
+{"c":"C39","verdict":"not_author","confidence":70,"reason":"Generic farewell, polished, lacks his idiosyncrasies"}
+{"c":"C40","verdict":"not_author","confidence":68,"reason":"Generic stock commentary, generated-sounding analogy"}

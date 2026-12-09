@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C2","verdict":"author","confidence":92,"reason":"lowercase casual, MBA group, Jeff-like"}
+{"c":"C3","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C4","verdict":"author","confidence":92,"reason":"Jeff signature, class project"}
+{"c":"C5","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C6","verdict":"author","confidence":92,"reason":"Jeff sign-off, Sanders"}
+{"c":"C7","verdict":"author","confidence":95,"reason":"Jeff regulatory content, voice, sign-off"}
+{"c":"C8","verdict":"author","confidence":92,"reason":"Jeff sign-off, holiday note"}
+{"c":"C9","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C10","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C11","verdict":"author","confidence":95,"reason":"Jeff DWR analysis voice"}
+{"c":"C12","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C13","verdict":"author","confidence":80,"reason":"short lowercase, Jeff signature"}
+{"c":"C14","verdict":"not_author","confidence":98,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C15","verdict":"author","confidence":92,"reason":"Jeff phrasing and sign-off"}
+{"c":"C16","verdict":"author","confidence":92,"reason":"PG&E info, Best JEff"}
+{"c":"C17","verdict":"author","confidence":95,"reason":"Jeff FERC/Feinstein content and style"}
+{"c":"C18","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C19","verdict":"author","confidence":92,"reason":"Jeff voice, sign-off"}
+{"c":"C20","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C21","verdict":"author","confidence":55,"reason":"short casual, plausible"}
+{"c":"C22","verdict":"author","confidence":92,"reason":"Jeff style and sign-off"}
+{"c":"C23","verdict":"author","confidence":92,"reason":"Jeff warm sign-off, vines"}
+{"c":"C24","verdict":"author","confidence":92,"reason":"Jeff style, holler"}
+{"c":"C25","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C26","verdict":"author","confidence":95,"reason":"Jeff Wood/DWR hearings content"}
+{"c":"C27","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C28","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C29","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C30","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C31","verdict":"author","confidence":80,"reason":"lowercase casual, B2B, forwarded header"}
+{"c":"C32","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C33","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C34","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C35","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C36","verdict":"author","confidence":93,"reason":"Jeff Greetings, CA gas rates"}
+{"c":"C37","verdict":"author","confidence":80,"reason":"casual, babe, Jeff-like"}
+{"c":"C38","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C39","verdict":"not_author","confidence":97,"reason":"Generic template with placeholders, LLM-generated style"}
+{"c":"C40","verdict":"author","confidence":92,"reason":"Jeff legislative update format"}

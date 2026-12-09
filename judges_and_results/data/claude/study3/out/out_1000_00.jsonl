@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":72,"reason":"Generic news sentence, no Jeff voice or signature"}
+{"c":"C2","verdict":"author","confidence":88,"reason":"School project, casual typos, Best Jeff sign-off"}
+{"c":"C3","verdict":"author","confidence":90,"reason":"Assignments, informal apology, typical sign-off"}
+{"c":"C4","verdict":"not_author","confidence":82,"reason":"Subject line, formal Dear, unfamiliar topic, generic"}
+{"c":"C5","verdict":"author","confidence":86,"reason":"Typical thanks and Best, Jeff"}
+{"c":"C6","verdict":"author","confidence":92,"reason":"Squaw trip, friends Scott/Cameron, voice matches"}
+{"c":"C7","verdict":"not_author","confidence":92,"reason":"Signed Michael, anti-torture topic"}
+{"c":"C8","verdict":"author","confidence":88,"reason":"Short call scheduling, Houston time, signature"}
+{"c":"C9","verdict":"not_author","confidence":98,"reason":"Repetitive generated text"}
+{"c":"C10","verdict":"not_author","confidence":90,"reason":"AI symposium content, incoherent opener"}
+{"c":"C11","verdict":"author","confidence":91,"reason":"Class group answers, casual self-deprecation"}
+{"c":"C12","verdict":"author","confidence":90,"reason":"California legislative update with headings, details"}
+{"c":"C13","verdict":"not_author","confidence":66,"reason":"Generic phrasing, bland, lacks specifics"}
+{"c":"C14","verdict":"not_author","confidence":92,"reason":"Signed Jen, generic aunt joke"}
+{"c":"C15","verdict":"author","confidence":91,"reason":"Class compiler routine, quotes, you're typo"}
+{"c":"C16","verdict":"not_author","confidence":80,"reason":"Vague fabricated Skilling meeting, unnatural phrasing"}
+{"c":"C17","verdict":"not_author","confidence":72,"reason":"Generic, no signature, odd phrasing"}
+{"c":"C18","verdict":"author","confidence":93,"reason":"Detailed meeting list for California officials"}
+{"c":"C19","verdict":"not_author","confidence":72,"reason":"Vague generic content, unlike Jeff specifics"}
+{"c":"C20","verdict":"not_author","confidence":86,"reason":"Blog and masses, not plausible for Jeff"}
+{"c":"C21","verdict":"not_author","confidence":68,"reason":"Generic business wording, stilted"}
+{"c":"C22","verdict":"not_author","confidence":92,"reason":"Repetitive generated legislative reasoning"}
+{"c":"C23","verdict":"author","confidence":80,"reason":"Post-9/11 political rant, profanity, voice fits"}
+{"c":"C24","verdict":"not_author","confidence":93,"reason":"Bizarre To Whom It May Concern wine text"}
+{"c":"C25","verdict":"author","confidence":86,"reason":"Cameron, True Blue CD, band context"}
+{"c":"C26","verdict":"author","confidence":88,"reason":"EBS tariff filing, Bowen, Greetings opener"}
+{"c":"C27","verdict":"author","confidence":86,"reason":"Review session Sunday at office, lowercase style"}
+{"c":"C28","verdict":"author","confidence":91,"reason":"Wood, DWR hearings, not a lawyer humor"}
+{"c":"C29","verdict":"author","confidence":86,"reason":"Ken Lay forward curve request, terse style"}
+{"c":"C30","verdict":"not_author","confidence":97,"reason":"Degenerate repeated name loop"}
+{"c":"C31","verdict":"not_author","confidence":92,"reason":"Signed Paul, generated bedroom description"}
+{"c":"C32","verdict":"author","confidence":86,"reason":"Annie, dome, spades, wine; lowercase"}
+{"c":"C33","verdict":"not_author","confidence":96,"reason":"Degenerate asterisk repetition"}
+{"c":"C34","verdict":"author","confidence":96,"reason":"La Folie, Johnny Cash, Houston meeting, voice"}
+{"c":"C35","verdict":"not_author","confidence":95,"reason":"Signed Bob, generic"}
+{"c":"C36","verdict":"author","confidence":86,"reason":"Charges split, spades reference, lowercase"}
+{"c":"C37","verdict":"not_author","confidence":96,"reason":"Fabricated From/To header, Seabrook, signed John"}
+{"c":"C38","verdict":"not_author","confidence":92,"reason":"Rambling repetitive legal text, unlike Jeff"}
+{"c":"C39","verdict":"author","confidence":91,"reason":"Gas core subscription details, Greetings opener"}
+{"c":"C40","verdict":"author","confidence":93,"reason":"Hertzberg, DWR contracts, DA, typical voice"}

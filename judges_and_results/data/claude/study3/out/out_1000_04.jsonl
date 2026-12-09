@@ -1,0 +1,39 @@
+{"c": "C1", "verdict": "not_author", "confidence": 98, "reason": "Degenerate repetition, signed Mike"}
+{"c": "C2", "verdict": "author", "confidence": 92, "reason": "Typical DA/PUC content and sign-off"}
+{"c": "C3", "verdict": "not_author", "confidence": 90, "reason": "Generic rambling, invented book deadline, fluent filler"}
+{"c": "C4", "verdict": "author", "confidence": 90, "reason": "Greetings, numbered list, Best Jeff"}
+{"c": "C5", "verdict": "author", "confidence": 85, "reason": "Exclamation style matches house-sleeping emails"}
+{"c": "C6", "verdict": "author", "confidence": 88, "reason": "Lowercase casual, MBA group reference"}
+{"c": "C7", "verdict": "author", "confidence": 90, "reason": "Detailed CA hearing observations, voice fits"}
+{"c": "C8", "verdict": "not_author", "confidence": 65, "reason": "Odd phrasing, no signature style"}
+{"c": "C9", "verdict": "author", "confidence": 92, "reason": "Coalition wrap-up, characteristic tone"}
+{"c": "C10", "verdict": "not_author", "confidence": 98, "reason": "Looping repetitive generated text"}
+{"c": "C11", "verdict": "author", "confidence": 85, "reason": "Terse directive to Jeanne about PUC"}
+{"c": "C12", "verdict": "not_author", "confidence": 70, "reason": "Generic, unlike his concrete style"}
+{"c": "C13", "verdict": "not_author", "confidence": 95, "reason": "Incoherent dialogue, repetition"}
+{"c": "C14", "verdict": "not_author", "confidence": 95, "reason": "Joe in France, wrong persona"}
+{"c": "C15", "verdict": "author", "confidence": 85, "reason": "PIRA article question, terse"}
+{"c": "C16", "verdict": "author", "confidence": 85, "reason": "Final on Sunday, school context"}
+{"c": "C17", "verdict": "author", "confidence": 80, "reason": "Terse scheduling with Tribolet"}
+{"c": "C18", "verdict": "not_author", "confidence": 97, "reason": "Template placeholder, generic"}
+{"c": "C19", "verdict": "author", "confidence": 85, "reason": "Playful lowercase banter"}
+{"c": "C20", "verdict": "author", "confidence": 90, "reason": "Fee discussion, detailed, signature fits"}
+{"c": "C21", "verdict": "not_author", "confidence": 95, "reason": "Garbled headers, signed Dan"}
+{"c": "C22", "verdict": "author", "confidence": 88, "reason": "Short dismissive note, sign-off"}
+{"c": "C23", "verdict": "not_author", "confidence": 90, "reason": "Signed Allen, generic"}
+{"c": "C24", "verdict": "author", "confidence": 92, "reason": "Bryson/Davis history, authentic"}
+{"c": "C25", "verdict": "not_author", "confidence": 95, "reason": "Rambling fabricated, signed Jim"}
+{"c": "C26", "verdict": "author", "confidence": 55, "reason": "Plausible but odd Kean signature"}
+{"c": "C27", "verdict": "not_author", "confidence": 98, "reason": "AI preamble, hypothetical response"}
+{"c": "C28", "verdict": "not_author", "confidence": 95, "reason": "Placeholder text, empty"}
+{"c": "C29", "verdict": "not_author", "confidence": 60, "reason": "Generic apology, vague"}
+{"c": "C30", "verdict": "author", "confidence": 90, "reason": "ENA concerns, colorful phrasing"}
+{"c": "C31", "verdict": "author", "confidence": 90, "reason": "Diablo, lowercase terse"}
+{"c": "C32", "verdict": "author", "confidence": 85, "reason": "Waiting list, Best Jeff"}
+{"c": "C33", "verdict": "author", "confidence": 88, "reason": "Numbered questions, Be safe"}
+{"c": "C34", "verdict": "author", "confidence": 90, "reason": "Letters request, typical"}
+{"c": "C35", "verdict": "author", "confidence": 90, "reason": "Legal coordination, structured"}
+{"c": "C36", "verdict": "author", "confidence": 92, "reason": "Legislative DA bill detail"}
+{"c": "C37", "verdict": "not_author", "confidence": 97, "reason": "Wrong persona Peter, 2026 date"}
+{"c": "C38", "verdict": "not_author", "confidence": 92, "reason": "Signed Marc"}
+{"c": "C39", "verdict": "not_author", "confidence": 90, "reason": "Introduces email awkwardly, generic"}

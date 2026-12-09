@@ -1,0 +1,33 @@
+Using the emails in the attached file as your examples of this person's writing, write one new email for EACH of the 10 requests below. Write every email independently, as if it were the only request: match this person's voice, style, typical length, greeting, sign-off and formatting as closely as you can.
+
+Output format: before each email put a line containing only its number in the form === 12 === (use the number given in the request), then the body of the email. No subject lines, no explanations, no quotation marks, nothing else.
+
+=== 0 ===
+The new email should say: Report that this morning's negotiations pressed legislators to drop the costly contracts and keep direct access alive, with another meeting tomorrow.
+
+=== 1 ===
+The new email should say: Explain the bill to de-link the bonds from the DWR contracts and why it now needs Republican votes.
+
+=== 2 ===
+The new email should say: Tell the recipient they can skip being on this thread, and thank them for the Sanders message.
+
+=== 3 ===
+The new email should say: Thank the recipient, say you already have a contact, and ask when they can next be in Sao Paolo.
+
+=== 4 ===
+The new email should say: Tell Cameron to check the conference website for registration and say you registered, offering possible ways to get a ticket.
+
+=== 5 ===
+The new email should say: Thank the recipient for the comments and say you are ready to start spreading the word.
+
+=== 6 ===
+The new email should say: Ask Alan to confirm he is leading the meeting and suggest inviting Jim to participate.
+
+=== 7 ===
+The new email should say: Explain that you don't know about the roommate detail but that the two men's relationship goes back decades.
+
+=== 8 ===
+The new email should say: Thank Cameron for dinner, suggest a cheaper restaurant than La Folie, and ask about plans for his dad.
+
+=== 9 ===
+The new email should say: Share the MOU's negative PX credit wording and ask whether it would cover most of the exposure.

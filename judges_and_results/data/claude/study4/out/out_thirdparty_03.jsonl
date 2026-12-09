@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":70,"reason":"Bracketed placeholders, generic template feel"}
+{"c":"C2","verdict":"author","confidence":60,"reason":"Short casual, slight grammar slip"}
+{"c":"C3","verdict":"not_author","confidence":65,"reason":"Generic rumor question, bland generated tone"}
+{"c":"C4","verdict":"author","confidence":85,"reason":"Specific Brown/Bryson/Davis history, triple dashes, typo"}
+{"c":"C5","verdict":"not_author","confidence":60,"reason":"Generic status call request"}
+{"c":"C6","verdict":"not_author","confidence":62,"reason":"Generic, vague wrap-up wording"}
+{"c":"C7","verdict":"author","confidence":55,"reason":"Plausible brief assistant request"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Specific CMTA/ARM filing detail, parenthetical aside"}
+{"c":"C9","verdict":"author","confidence":55,"reason":"Plausible backgrounder and Treasurer proposal content"}
+{"c":"C10","verdict":"not_author","confidence":75,"reason":"Polished explanatory, unlike his messy style"}
+{"c":"C11","verdict":"author","confidence":70,"reason":"Typical thanks and refund question"}
+{"c":"C12","verdict":"author","confidence":85,"reason":"Wry humor about lawyers, FYI style"}
+{"c":"C13","verdict":"not_author","confidence":65,"reason":"Generic, Sao Paolo out of character"}
+{"c":"C14","verdict":"author","confidence":80,"reason":"Self-deprecating, typo, COB assignments"}
+{"c":"C15","verdict":"author","confidence":90,"reason":"Typos, core/noncore expertise, run-together text"}
+{"c":"C16","verdict":"author","confidence":80,"reason":"Numbered asks, QFs, informal sign-off"}
+{"c":"C17","verdict":"author","confidence":88,"reason":"Lowercase news pointer, b2b topic"}
+{"c":"C18","verdict":"author","confidence":85,"reason":"Informal 'today's been nuts', numbered review asks"}
+{"c":"C19","verdict":"author","confidence":90,"reason":"Colorful ENA banter, strong voice"}
+{"c":"C20","verdict":"author","confidence":92,"reason":"Specific legislators, DWR, sarcastic tone"}
+{"c":"C21","verdict":"author","confidence":90,"reason":"Wood, DWR, 'not a lawyer' humor"}
+{"c":"C22","verdict":"author","confidence":55,"reason":"Short generic but plausible"}
+{"c":"C23","verdict":"not_author","confidence":80,"reason":"Bracketed placeholders for officials and locations"}
+{"c":"C24","verdict":"author","confidence":75,"reason":"Joking 'emissions police', 'just holler'"}
+{"c":"C25","verdict":"author","confidence":80,"reason":"Waiting list humor matches school context"}
+{"c":"C26","verdict":"author","confidence":60,"reason":"Plausible house logistics, Best Jeff"}
+{"c":"C27","verdict":"not_author","confidence":60,"reason":"Odd signature, atypical sign-off"}
+{"c":"C28","verdict":"author","confidence":70,"reason":"Specific Tribolet reference, scheduling"}
+{"c":"C29","verdict":"author","confidence":75,"reason":"Terse, natural, Sanders reference"}
+{"c":"C30","verdict":"not_author","confidence":58,"reason":"Generic multi-question, polished filler"}
+{"c":"C31","verdict":"author","confidence":92,"reason":"DA suspension detail, Sue Mara, numbered points"}
+{"c":"C32","verdict":"author","confidence":60,"reason":"Plausible call notice, Folks opener"}
+{"c":"C33","verdict":"not_author","confidence":62,"reason":"Invented fee detail, generic phrasing"}
+{"c":"C34","verdict":"author","confidence":65,"reason":"Typical agenda request"}
+{"c":"C35","verdict":"not_author","confidence":55,"reason":"Generic scheduling, resembles fabricated style"}
+{"c":"C36","verdict":"author","confidence":88,"reason":"Lowercase energy tidbit, Diablo detail"}
+{"c":"C37","verdict":"author","confidence":55,"reason":"Plausible short advice"}
+{"c":"C38","verdict":"author","confidence":88,"reason":"Skeptical tone, dashes, specific group name"}
+{"c":"C39","verdict":"author","confidence":75,"reason":"Specific presentation request"}
+{"c":"C40","verdict":"not_author","confidence":55,"reason":"Generic apology, vague project"}

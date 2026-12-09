@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":85,"reason":"Typical short thanks and Best, Jeff signoff."}
+{"c":"C2","verdict":"author","confidence":88,"reason":"CA crisis hearings analysis, Lynch/Wood references, Jeff's voice."}
+{"c":"C3","verdict":"author","confidence":70,"reason":"Casual Hey, B2B news note, plausible for Jeff."}
+{"c":"C4","verdict":"author","confidence":85,"reason":"Class logistics, Joseph, Best Jeff style."}
+{"c":"C5","verdict":"author","confidence":68,"reason":"Personal thanks, apartment luggage, plausible tone."}
+{"c":"C6","verdict":"author","confidence":85,"reason":"Polite request with repeated thanks and signoff."}
+{"c":"C7","verdict":"author","confidence":85,"reason":"Short, spreading the word, signature matches."}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Lowercase, Edison hedging quip, inquiring minds idiom."}
+{"c":"C9","verdict":"author","confidence":90,"reason":"Detailed DA/Angelides/core-noncore update, characteristic phrasing."}
+{"c":"C10","verdict":"author","confidence":88,"reason":"Travel booking request, standard signoff."}
+{"c":"C11","verdict":"author","confidence":85,"reason":"Mara reference, brief request, signoff."}
+{"c":"C12","verdict":"author","confidence":85,"reason":"Idiomatic 'any there there', signoff."}
+{"c":"C13","verdict":"author","confidence":78,"reason":"Lowercase personal splitting charges, spades reference."}
+{"c":"C14","verdict":"author","confidence":85,"reason":"Regulatory standby tariff question, direct style."}
+{"c":"C15","verdict":"author","confidence":60,"reason":"Short casual, slightly garbled but plausible."}
+{"c":"C16","verdict":"author","confidence":92,"reason":"La Folie, Johnny Cash, Houston meeting, voice."}
+{"c":"C17","verdict":"not_author","confidence":72,"reason":"Refers to Jeff Dasovich in third person as CEO of CDMA."}
+{"c":"C18","verdict":"author","confidence":72,"reason":"Vineyard interest consistent with his land."}
+{"c":"C19","verdict":"author","confidence":75,"reason":"Lowercase playful note, Eggers reference."}
+{"c":"C20","verdict":"not_author","confidence":72,"reason":"Implausible gas rate with kWh regional billing points."}
+{"c":"C21","verdict":"author","confidence":85,"reason":"Request for official letters, Greatly appreciated style."}
+{"c":"C22","verdict":"author","confidence":78,"reason":"PG&E open season update, informal give a holler."}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Short courteous reply with signoff."}
+{"c":"C24","verdict":"author","confidence":88,"reason":"Thanks a bunch, attachments request."}
+{"c":"C25","verdict":"author","confidence":85,"reason":"Warm farewell during Enron layoffs, voice matches."}
+{"c":"C26","verdict":"author","confidence":85,"reason":"Courteous thanks, weekend wish, signoff."}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Suggestions framing, team coordination."}
+{"c":"C28","verdict":"author","confidence":78,"reason":"Legislative procedure tidbit typical of his updates."}
+{"c":"C29","verdict":"not_author","confidence":68,"reason":"Date mismatch with Lynch era; no signoff; announcement style."}
+{"c":"C30","verdict":"author","confidence":85,"reason":"Sandi/Bev/Peace source chain, signature."}
+{"c":"C31","verdict":"not_author","confidence":65,"reason":"Academic auction study panel report; unlike his content."}
+{"c":"C32","verdict":"author","confidence":85,"reason":"Baldwin meeting logistics, signature."}
+{"c":"C33","verdict":"author","confidence":88,"reason":"Class group compiler, 'You're stuff' typo, tonite."}
+{"c":"C34","verdict":"author","confidence":85,"reason":"Introductory group email, weekend wish."}
+{"c":"C35","verdict":"author","confidence":82,"reason":"Numbered points, QFs, Michael number, Be safe."}
+{"c":"C36","verdict":"author","confidence":70,"reason":"Casual personal reply with babe."}
+{"c":"C37","verdict":"author","confidence":65,"reason":"Plausible request for presentation copy."}
+{"c":"C38","verdict":"not_author","confidence":88,"reason":"Generic, incoherent legislative details, invented-sounding bond content."}
+{"c":"C39","verdict":"author","confidence":85,"reason":"FYI, State Treasurer proposal, signature."}

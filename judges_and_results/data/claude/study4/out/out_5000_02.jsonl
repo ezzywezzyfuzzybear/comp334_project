@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"not_author","confidence":65,"reason":"Generic draft/board phrasing, template-like sign-off, no specifics"}
+{"c":"C2","verdict":"not_author","confidence":55,"reason":"Generic short request; weak signal"}
+{"c":"C3","verdict":"author","confidence":95,"reason":"Detailed Angelides/core-noncore/DA content, characteristic voice and sign-off"}
+{"c":"C4","verdict":"not_author","confidence":60,"reason":"Terse, no Jeff sign-off, unfamiliar JN meeting context"}
+{"c":"C5","verdict":"author","confidence":65,"reason":"Natural courteous tone and sign-off, plausible"}
+{"c":"C6","verdict":"not_author","confidence":65,"reason":"Vague, unnatural phrasing"}
+{"c":"C7","verdict":"author","confidence":95,"reason":"Personal details, La Folie, Johnny Cash, Houston Enron meeting"}
+{"c":"C8","verdict":"not_author","confidence":55,"reason":"Awkward odd phrasing"}
+{"c":"C9","verdict":"author","confidence":90,"reason":"Squaw Valley trip, casual voice, specific details"}
+{"c":"C10","verdict":"author","confidence":85,"reason":"QFs, Michael's number, numbered list, regulatory context"}
+{"c":"C11","verdict":"not_author","confidence":70,"reason":"Emissions regulators not Jeff's domain"}
+{"c":"C12","verdict":"author","confidence":90,"reason":"EBS tariff filing, Bowen, encouraging comments phrasing"}
+{"c":"C13","verdict":"author","confidence":65,"reason":"DWR meeting scheduling, brief typical style"}
+{"c":"C14","verdict":"author","confidence":75,"reason":"Forwarded recipe with encoding artifacts, consistent with real emails"}
+{"c":"C15","verdict":"author","confidence":70,"reason":"Legislative procedure correction plausible for Sacramento work"}
+{"c":"C16","verdict":"not_author","confidence":85,"reason":"Fabricated Jefferson County courthouses, unnatural"}
+{"c":"C17","verdict":"author","confidence":80,"reason":"Ken Lay materials, forward price curve, casual tone"}
+{"c":"C18","verdict":"author","confidence":85,"reason":"Exclamation-heavy sleeping arrangements, matches similar example"}
+{"c":"C19","verdict":"author","confidence":80,"reason":"Lowercase FYI, WSJ/Chron b2b references typical"}
+{"c":"C20","verdict":"not_author","confidence":80,"reason":"Manager business-hours suggestion not Jeff's context"}
+{"c":"C21","verdict":"not_author","confidence":60,"reason":"Vague, generic"}
+{"c":"C22","verdict":"not_author","confidence":60,"reason":"Awkward phrasing, unclear"}
+{"c":"C23","verdict":"author","confidence":80,"reason":"Forwarded Kaufman quote with date tag, Enron context"}
+{"c":"C24","verdict":"author","confidence":75,"reason":"Idiomatic 'any there there', typical sign-off"}
+{"c":"C25","verdict":"author","confidence":65,"reason":"Casual lowercase scheduling"}
+{"c":"C26","verdict":"author","confidence":90,"reason":"TRUE BLUE CD, Cameron, personal casual voice"}
+{"c":"C27","verdict":"not_author","confidence":60,"reason":"Stilted, vague wording"}
+{"c":"C28","verdict":"author","confidence":75,"reason":"California Energy Solutions Group, drafting messages, plausible"}
+{"c":"C29","verdict":"author","confidence":85,"reason":"Eggers reference, playful lowercase"}
+{"c":"C30","verdict":"not_author","confidence":60,"reason":"Generic declination, odd vested mention"}
+{"c":"C31","verdict":"author","confidence":85,"reason":"Witty intro of email addresses, coalition follow-up"}
+{"c":"C32","verdict":"author","confidence":85,"reason":"Backgrounder, solutions docs, Treasurer proposal summary"}
+{"c":"C33","verdict":"not_author","confidence":75,"reason":"Project write-up, Joseph; template-like"}
+{"c":"C34","verdict":"not_author","confidence":65,"reason":"Awkward phrasing, generic group question"}
+{"c":"C35","verdict":"not_author","confidence":60,"reason":"Generic, no specifics"}
+{"c":"C36","verdict":"not_author","confidence":75,"reason":"News gossip content, not Jeff style"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"Skilling and Governor meeting, confidentiality, pricing sheet"}
+{"c":"C38","verdict":"not_author","confidence":85,"reason":"Surgery nonsense, implausible content"}
+{"c":"C39","verdict":"not_author","confidence":80,"reason":"Feinstein/Cogent congratulations, off-persona, generated feel"}

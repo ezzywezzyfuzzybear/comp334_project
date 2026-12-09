@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":70,"reason":"Short work routing note about Sue Mara; matches style"}
+{"c":"C2","verdict":"not_author","confidence":58,"reason":"Generic thanks and question; polished generated feel"}
+{"c":"C3","verdict":"not_author","confidence":65,"reason":"Generic congratulations with tacked-on Feinstein item; feels generated"}
+{"c":"C4","verdict":"author","confidence":90,"reason":"Detailed meeting list with Joseph Alamo; genuine specifics"}
+{"c":"C5","verdict":"author","confidence":65,"reason":"Regulatory tariff question with characteristic closing"}
+{"c":"C6","verdict":"not_author","confidence":65,"reason":"Generic gratitude about vineyard; lacks his specifics and voice"}
+{"c":"C7","verdict":"author","confidence":80,"reason":"Specific PG&E open season details and FYI style"}
+{"c":"C8","verdict":"not_author","confidence":70,"reason":"Generic exposure/blame commentary; Enron-exposure framing unlike him"}
+{"c":"C9","verdict":"author","confidence":90,"reason":"Tariff filing, Bowen, EBS; Greetings opener and encouraging views"}
+{"c":"C10","verdict":"author","confidence":65,"reason":"Casual thread note with Sanders reference"}
+{"c":"C11","verdict":"author","confidence":80,"reason":"Terse lowercase request, Thanks a bunch"}
+{"c":"C12","verdict":"author","confidence":65,"reason":"Forwarded CPUC press notice, specific real details"}
+{"c":"C13","verdict":"author","confidence":92,"reason":"Detailed legislative update with specific bond/core-noncore knowledge"}
+{"c":"C14","verdict":"author","confidence":85,"reason":"Lowercase personal note about splitting costs, spades"}
+{"c":"C15","verdict":"author","confidence":55,"reason":"Hearings on DWR revenue requirement fits his position"}
+{"c":"C16","verdict":"author","confidence":80,"reason":"Finance project case, Kim; school context"}
+{"c":"C17","verdict":"author","confidence":90,"reason":"Lowercase personal thanks, Eldon, wine box, luggage"}
+{"c":"C18","verdict":"author","confidence":65,"reason":"Personal opinion on article, plausible tone"}
+{"c":"C19","verdict":"author","confidence":60,"reason":"FYI on Edison deal, plausible regulatory content"}
+{"c":"C20","verdict":"author","confidence":65,"reason":"Brief request for report copy"}
+{"c":"C21","verdict":"author","confidence":80,"reason":"Casual personal voice with ellipsis ending"}
+{"c":"C22","verdict":"author","confidence":90,"reason":"Annie, dome, spades; lowercase personal logistics"}
+{"c":"C23","verdict":"not_author","confidence":65,"reason":"Generic praise with invented quote; generated feel"}
+{"c":"C24","verdict":"author","confidence":70,"reason":"Forwarded-style reply with Kean signature artifact"}
+{"c":"C25","verdict":"author","confidence":60,"reason":"DWR creditworthiness ask matches known context"}
+{"c":"C26","verdict":"author","confidence":70,"reason":"Skilling and Governor meeting, confidentiality note plausible"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Terse scheduling with Tribolet, CDT, lowercase"}
+{"c":"C28","verdict":"author","confidence":85,"reason":"Attachments of backgrounder and Treasurer proposal summary"}
+{"c":"C29","verdict":"author","confidence":65,"reason":"Short agenda request"}
+{"c":"C30","verdict":"not_author","confidence":55,"reason":"Generic filler reply"}
+{"c":"C31","verdict":"author","confidence":90,"reason":"Sacramento, Hedy, Bev, numbered questions; genuine"}
+{"c":"C32","verdict":"author","confidence":55,"reason":"Plausible direct access appeals note"}
+{"c":"C33","verdict":"author","confidence":92,"reason":"Quick and dirty analysis, sez, apologies; very characteristic"}
+{"c":"C34","verdict":"author","confidence":92,"reason":"Detailed legislative strategy with specific names"}
+{"c":"C35","verdict":"not_author","confidence":55,"reason":"Vague summary lacking specifics"}
+{"c":"C36","verdict":"not_author","confidence":80,"reason":"Formatted bullet recipe; generated style"}
+{"c":"C37","verdict":"author","confidence":60,"reason":"Music/CD personal-business aside plausible"}
+{"c":"C38","verdict":"author","confidence":55,"reason":"Short apology resend note"}
+{"c":"C39","verdict":"author","confidence":90,"reason":"Specific Chamber, ESP, Jessie Knight intel"}
+{"c":"C40","verdict":"author","confidence":90,"reason":"Hi Aleck, PX panel detail, I'll poke around"}

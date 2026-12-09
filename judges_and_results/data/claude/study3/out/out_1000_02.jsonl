@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"not_author","confidence":68,"reason":"Meta 'Here is an email asking' phrasing, generated-sounding"}
+{"c":"C2","verdict":"author","confidence":90,"reason":"California gas market explanation, Jeff sign-off, natural"}
+{"c":"C3","verdict":"author","confidence":93,"reason":"MOU/PX credit regulatory content, FYI, Best Jeff"}
+{"c":"C4","verdict":"not_author","confidence":99,"reason":"Repetitive fabricated article, bolded markup, 2006"}
+{"c":"C5","verdict":"author","confidence":90,"reason":"Lowercase personal style, Eldon, wine box, sign-off"}
+{"c":"C6","verdict":"author","confidence":93,"reason":"DWR net short analysis, sez, quick and dirty"}
+{"c":"C7","verdict":"not_author","confidence":99,"reason":"Generated Chamber of Commerce memo, wrong person"}
+{"c":"C8","verdict":"not_author","confidence":90,"reason":"Signed Tim, incoherent content"}
+{"c":"C9","verdict":"author","confidence":88,"reason":"Sandi/Bev/Peace chain, wry tone, Best Jeff"}
+{"c":"C10","verdict":"author","confidence":86,"reason":"Skilling/Governor meeting, confidential, typical update"}
+{"c":"C11","verdict":"not_author","confidence":99,"reason":"Degenerate repetition, fabricated headers, 2016"}
+{"c":"C12","verdict":"not_author","confidence":75,"reason":"Vague generic apology, unlike his concrete style"}
+{"c":"C13","verdict":"not_author","confidence":72,"reason":"Subject line header, generic generated phrasing"}
+{"c":"C14","verdict":"not_author","confidence":92,"reason":"Signed Mark, generic music content"}
+{"c":"C15","verdict":"not_author","confidence":75,"reason":"Signed Enron Energy Services, no Best Jeff"}
+{"c":"C16","verdict":"not_author","confidence":87,"reason":"Repetitive circular text, incoherent"}
+{"c":"C17","verdict":"not_author","confidence":97,"reason":"Signed Maureen, odd trailing meta text"}
+{"c":"C18","verdict":"not_author","confidence":95,"reason":"Gaming news snippet with Subject line"}
+{"c":"C19","verdict":"author","confidence":85,"reason":"PG&E standby tariffs, cogens, UC; knowledgeable tone"}
+{"c":"C20","verdict":"not_author","confidence":72,"reason":"CPUC press release, not his own writing"}
+{"c":"C21","verdict":"author","confidence":90,"reason":"Short, 'any there there', Best Jeff"}
+{"c":"C22","verdict":"author","confidence":90,"reason":"Alan: numbered points, your call, Best Jeff"}
+{"c":"C23","verdict":"author","confidence":86,"reason":"FYI Edison bailout hedge detail, typical forward"}
+{"c":"C24","verdict":"not_author","confidence":92,"reason":"Fabricated 1997 header, emissions, odd content"}
+{"c":"C25","verdict":"not_author","confidence":88,"reason":"Signed jason, curt unlike Jeff"}
+{"c":"C26","verdict":"author","confidence":93,"reason":"Greetings, Feinstein/FERC regulatory update, style"}
+{"c":"C27","verdict":"author","confidence":90,"reason":"Short helpful reply, Best Jeff"}
+{"c":"C28","verdict":"not_author","confidence":70,"reason":"Review board vague content, odd '-Best, Jeff'"}
+{"c":"C29","verdict":"not_author","confidence":92,"reason":"Declining job offer, vested, no sign-off"}
+{"c":"C30","verdict":"not_author","confidence":98,"reason":"Template placeholders, work hours"}
+{"c":"C31","verdict":"author","confidence":94,"reason":"Davis bill deadlines, SB18XX, Burton, detailed"}
+{"c":"C32","verdict":"author","confidence":75,"reason":"Short, Best Jeff, plausible Enron business"}
+{"c":"C33","verdict":"not_author","confidence":96,"reason":"Signed Mary, fabricated headers"}
+{"c":"C34","verdict":"not_author","confidence":75,"reason":"Stock commentary, like not_jeff trader notes"}
+{"c":"C35","verdict":"author","confidence":92,"reason":"Wry 'important lawyers', Bloom, Best Jeff"}
+{"c":"C36","verdict":"author","confidence":80,"reason":"Short agenda request, plausible"}
+{"c":"C37","verdict":"author","confidence":78,"reason":"Scheduling with Tribolet, concise suggestion"}
+{"c":"C38","verdict":"not_author","confidence":85,"reason":"Refund amount service provider, off-profile content"}
+{"c":"C39","verdict":"author","confidence":91,"reason":"Today's been nuts, review request, Best Jeff"}

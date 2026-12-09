@@ -1,0 +1,39 @@
+{"c": "C1", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C2", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C3", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C4", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C5", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C6", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C7", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C8", "verdict": "author", "confidence": 92, "reason": "Signature Best, Jeff; meeting wrap-up style"}
+{"c": "C9", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C10", "verdict": "author", "confidence": 90, "reason": "Lowercase exclamation style, house sleeping details like Jeff"}
+{"c": "C11", "verdict": "author", "confidence": 75, "reason": "Political rant, 'heckuvalot' resembles Jeff's phrasing"}
+{"c": "C12", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C13", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C14", "verdict": "author", "confidence": 92, "reason": "Casual lowercase, dome/wine/friends context"}
+{"c": "C15", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C16", "verdict": "author", "confidence": 93, "reason": "DWR meeting, short, Best, Jeff"}
+{"c": "C17", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C18", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C19", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C20", "verdict": "author", "confidence": 95, "reason": "CA legislators meetings list, Jeff style signature"}
+{"c": "C21", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C22", "verdict": "author", "confidence": 94, "reason": "PX study, Best, Jeff, 'I'll poke around'"}
+{"c": "C23", "verdict": "author", "confidence": 88, "reason": "Dome, Annie, spades; casual lowercase"}
+{"c": "C24", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C25", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C26", "verdict": "author", "confidence": 93, "reason": "True Blue CD, Cameron, Best, Jeff"}
+{"c": "C27", "verdict": "author", "confidence": 88, "reason": "DA/standby tariffs, PG&E, UC expertise"}
+{"c": "C28", "verdict": "author", "confidence": 92, "reason": "Lawyer calls, wry tone, Best, Jeff"}
+{"c": "C29", "verdict": "author", "confidence": 60, "reason": "Stock comment; plausible but could be trader"}
+{"c": "C30", "verdict": "author", "confidence": 65, "reason": "EES signature, brief; plausible regulatory staffer"}
+{"c": "C31", "verdict": "author", "confidence": 92, "reason": "Declaration, counselor, Best, Jeff"}
+{"c": "C32", "verdict": "author", "confidence": 90, "reason": "Short, Best, Jeff"}
+{"c": "C33", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C34", "verdict": "author", "confidence": 90, "reason": "Brief thanks, Best, Jeff"}
+{"c": "C35", "verdict": "author", "confidence": 88, "reason": "Finance project case, school context"}
+{"c": "C36", "verdict": "author", "confidence": 85, "reason": "Lowercase abbreviations, news pointers"}
+{"c": "C37", "verdict": "not_author", "confidence": 97, "reason": "Generic template with [Your Name] placeholders, LLM-written"}
+{"c": "C38", "verdict": "author", "confidence": 90, "reason": "Spades, lowercase, dividing costs"}
+{"c": "C39", "verdict": "author", "confidence": 92, "reason": "Short request, Best, Jeff"}

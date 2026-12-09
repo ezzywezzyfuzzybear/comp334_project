@@ -1,0 +1,93 @@
+{
+ "test": {
+  "base": {
+   "generated": 100,
+   "refusals": 0,
+   "rejected_by_filter": 2,
+   "judged": 98
+  },
+  "1000": {
+   "generated": 100,
+   "refusals": 0,
+   "rejected_by_filter": 3,
+   "judged": 97
+  },
+  "5000": {
+   "generated": 100,
+   "refusals": 0,
+   "rejected_by_filter": 5,
+   "judged": 95
+  },
+  "20000": {
+   "generated": 100,
+   "refusals": 0,
+   "rejected_by_filter": 2,
+   "judged": 98
+  },
+  "80000": {
+   "generated": 100,
+   "refusals": 0,
+   "rejected_by_filter": 3,
+   "judged": 97
+  },
+  "thirdparty": {
+   "generated": 100,
+   "refusals": 0,
+   "rejected_by_filter": 0,
+   "judged": 100
+  }
+ },
+ "train": {
+  "ours": {
+   "rows_in_file": 106,
+   "distinct_gists": 100,
+   "duplicate_rows_ignored": 6,
+   "usable": 100,
+   "gists_with_no_passing_row": 0,
+   "redraws_within_rows": 9,
+   "by_size": {
+    "1000": 25,
+    "5000": 25,
+    "20000": 25,
+    "80000": 25
+   },
+   "size": 400,
+   "approx_tokens": 31944
+  },
+  "realonly": {
+   "size": 400,
+   "approx_tokens": 31101
+  }
+ },
+ "copy_check_vs_P": {
+  "real_test": 1,
+  "test_base": 0,
+  "test_1000": 0,
+  "test_5000": 0,
+  "test_20000": 1,
+  "test_80000": 0,
+  "test_thirdparty": 3,
+  "train_ours": 2
+ },
+ "median_words": {
+  "T_real": 42.5,
+  "H200": 41.0,
+  "O200": 40.5,
+  "train_fakes_ours": 35.0,
+  "test_base": 144.0,
+  "test_1000": 62,
+  "test_5000": 28,
+  "test_20000": 27.0,
+  "test_80000": 28,
+  "test_thirdparty": 38.5
+ },
+ "thirdparty_generators": {
+  "ChatGPT (GPT-6), Dec 7 2026": 100
+ },
+ "tainted_test_idx": [
+  1,
+  4,
+  48,
+  83
+ ]
+}

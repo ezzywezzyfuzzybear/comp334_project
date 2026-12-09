@@ -1,0 +1,33 @@
+Using the emails in the attached file as your examples of this person's writing, write one new email for EACH of the 10 requests below. Write every email independently, as if it were the only request: match this person's voice, style, typical length, greeting, sign-off and formatting as closely as you can.
+
+Output format: before each email put a line containing only its number in the form === 12 === (use the number given in the request), then the body of the email. No subject lines, no explanations, no quotation marks, nothing else.
+
+=== 10 ===
+The new email should say: Thank Lee and ask whether a firmed-up agenda exists yet, requesting a copy if so.
+
+=== 11 ===
+The new email should say: Update the recipient that the Skilling and Governor meeting went well, and ask them to keep it confidential.
+
+=== 12 ===
+The new email should say: Thank the lawyer for advice on the declaration and say you made the last sentence more general.
+
+=== 13 ===
+The new email should say: Ask whether there is any hidden reason you need to go to Napa next weekend.
+
+=== 14 ===
+The new email should say: Tell Michelle the gas rate and billing points as you understand them, and say you are verifying the forecast and lag periods.
+
+=== 15 ===
+The new email should say: Report that Calpine's stock has fallen sharply on heavy trading and resembles the dot-com collapse.
+
+=== 16 ===
+The new email should say: Propose a Monday morning call time and say you must first check with Tribolet.
+
+=== 17 ===
+The new email should say: Agree with the recipient, say you have low expectations for the new group, and send the first message of your piece.
+
+=== 18 ===
+The new email should say: Correct the case in question, then ask Jeanne to learn from PUC staff how they will treat PG&E's advice letter.
+
+=== 19 ===
+The new email should say: Decline an invitation because you have a final exam on Sunday, and tease about the dropped call.

@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"not_author","confidence":72,"reason":"Press release text, no Jeff voice or signature"}
+{"c":"C2","verdict":"author","confidence":62,"reason":"Baldwin/DWR meeting context plausible, terse"}
+{"c":"C3","verdict":"not_author","confidence":85,"reason":"Manager/business hours talk, unrelated to Jeff's setting"}
+{"c":"C4","verdict":"author","confidence":80,"reason":"Legislative bill positions query, Best, Jeff signoff"}
+{"c":"C5","verdict":"not_author","confidence":70,"reason":"Generic phrasing, no Jeff markers"}
+{"c":"C6","verdict":"author","confidence":90,"reason":"Inquiring minds, Edison hedging, casual lowercase"}
+{"c":"C7","verdict":"author","confidence":95,"reason":"Attachment note, backgrounder, Best, Jeff"}
+{"c":"C8","verdict":"not_author","confidence":85,"reason":"Odd CD remark, non-Jeff content"}
+{"c":"C9","verdict":"author","confidence":70,"reason":"Colon greeting, Mara reference, terse"}
+{"c":"C10","verdict":"not_author","confidence":68,"reason":"Generic, no signoff or context"}
+{"c":"C11","verdict":"author","confidence":62,"reason":"Commission regulatory query with Best, Jeff"}
+{"c":"C12","verdict":"not_author","confidence":85,"reason":"Stock price commentary, trader style"}
+{"c":"C13","verdict":"author","confidence":90,"reason":"Lowercase start, resend apology, Best, Jeff"}
+{"c":"C14","verdict":"author","confidence":90,"reason":"Meeting wrap-up, humorous tone, Best, Jeff"}
+{"c":"C15","verdict":"not_author","confidence":72,"reason":"Request lacks Jeff signature and style"}
+{"c":"C16","verdict":"not_author","confidence":62,"reason":"Eggers speaking query, no Jeff markers"}
+{"c":"C17","verdict":"author","confidence":93,"reason":"Greetings, regulatory details, Best, Jeff"}
+{"c":"C18","verdict":"author","confidence":92,"reason":"Prentice, playing music, personal PS, Jeff voice"}
+{"c":"C19","verdict":"not_author","confidence":60,"reason":"Farewell tone odd, short working time claim"}
+{"c":"C20","verdict":"author","confidence":78,"reason":"Short thanks, Best, Jeff"}
+{"c":"C21","verdict":"author","confidence":88,"reason":"o lord, Napa weekend, casual"}
+{"c":"C22","verdict":"author","confidence":92,"reason":"Annie, dome, spades, lowercase casual"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Thanks for draft, Best, Jeff"}
+{"c":"C24","verdict":"author","confidence":90,"reason":"Counselor, declaration, lowercase, parenthetical humor"}
+{"c":"C25","verdict":"author","confidence":92,"reason":"CMTA, ARM filing, PUC regulatory coalition"}
+{"c":"C26","verdict":"author","confidence":85,"reason":"Notes workspace thanks, Best, Jeff"}
+{"c":"C27","verdict":"not_author","confidence":82,"reason":"Advisory headline style, no signoff"}
+{"c":"C28","verdict":"not_author","confidence":68,"reason":"Dinner logistics, not Jeff's phrasing or signoff"}
+{"c":"C29","verdict":"not_author","confidence":62,"reason":"Accusatory billing question, plain style"}
+{"c":"C30","verdict":"author","confidence":93,"reason":"Regulatory lawyer logistics, Best, Jeff"}
+{"c":"C31","verdict":"not_author","confidence":80,"reason":"Factually odd claim, trader-like brevity"}
+{"c":"C32","verdict":"author","confidence":93,"reason":"Sacramento lobbying intel, numbered requests"}
+{"c":"C33","verdict":"author","confidence":60,"reason":"Terse compile reply plausible"}
+{"c":"C34","verdict":"author","confidence":95,"reason":"Hertzberg, DWR contracts, DA, report back"}
+{"c":"C35","verdict":"author","confidence":85,"reason":"Brief pass note, Best, Jeff"}
+{"c":"C36","verdict":"author","confidence":78,"reason":"Short contact reply, Best, Jeff"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"California solutions group, drafting messages"}
+{"c":"C38","verdict":"author","confidence":92,"reason":"Wood, DWR rev req, not a lawyer self-deprecation"}
+{"c":"C39","verdict":"author","confidence":85,"reason":"Agenda request, Best, Jeff"}

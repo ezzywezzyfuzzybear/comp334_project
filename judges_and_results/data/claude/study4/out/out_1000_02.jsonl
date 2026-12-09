@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":85,"reason":"Short request, 'Thanks a bunch', Best, Jeff sign-off"}
+{"c":"C2","verdict":"not_author","confidence":90,"reason":"Signed Mary, odd header format, generic content"}
+{"c":"C3","verdict":"author","confidence":85,"reason":"Natural wrap-up of a meeting, characteristic phrasing and signoff"}
+{"c":"C4","verdict":"not_author","confidence":90,"reason":"Signed Dan, North Carolina content, incoherent"}
+{"c":"C5","verdict":"author","confidence":90,"reason":"Lowercase personal note about Annie, the dome, wine"}
+{"c":"C6","verdict":"author","confidence":80,"reason":"Casual school-related reply with personal banter"}
+{"c":"C7","verdict":"author","confidence":92,"reason":"California regulatory detail, Wood, PG&E, Jeanne, typical style"}
+{"c":"C8","verdict":"author","confidence":90,"reason":"Lowercase house sleeping arrangement, exclamation style matches"}
+{"c":"C9","verdict":"not_author","confidence":80,"reason":"Generic, generated-sounding Enron commentary, unlike his specifics"}
+{"c":"C10","verdict":"not_author","confidence":92,"reason":"Meta description of an email, not an email"}
+{"c":"C11","verdict":"not_author","confidence":98,"reason":"Repetitive degenerate generated text"}
+{"c":"C12","verdict":"not_author","confidence":88,"reason":"Meta subject-line framing, unrelated refund content"}
+{"c":"C13","verdict":"not_author","confidence":92,"reason":"Repetitive looping sentences, incoherent"}
+{"c":"C14","verdict":"author","confidence":82,"reason":"Regulatory lawyer arrangement, helpful tone, Best, Jeff"}
+{"c":"C15","verdict":"author","confidence":88,"reason":"ENA customers, State deals, colorful candid voice"}
+{"c":"C16","verdict":"not_author","confidence":95,"reason":"Rambling generated content, nested signoffs, fictional Rick"}
+{"c":"C17","verdict":"author","confidence":78,"reason":"Terse scheduling note, lowercase jeff signoff, CDT"}
+{"c":"C18","verdict":"not_author","confidence":82,"reason":"Signed Steve, 'Here is the email' framing"}
+{"c":"C19","verdict":"not_author","confidence":85,"reason":"Vague generic apology, generated feel"}
+{"c":"C20","verdict":"author","confidence":88,"reason":"Greetings opener, Feinstein, FERC details, authentic voice"}
+{"c":"C21","verdict":"not_author","confidence":60,"reason":"Awkward grammar, short, atypical"}
+{"c":"C22","verdict":"not_author","confidence":99,"reason":"Degenerate repeated 'The' text"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Warm farewell, matches Margaret congratulation style"}
+{"c":"C24","verdict":"not_author","confidence":90,"reason":"Bracketed odd wine monologue, 'To Whom It May Concern'"}
+{"c":"C25","verdict":"not_author","confidence":92,"reason":"Long repetitive generated contract analysis"}
+{"c":"C26","verdict":"author","confidence":92,"reason":"Hertzberg, Keeley, DWR, DA; candid wording and details"}
+{"c":"C27","verdict":"not_author","confidence":98,"reason":"Fabricated article, repetitive text"}
+{"c":"C28","verdict":"author","confidence":70,"reason":"Forwarded CPUC press release, plausible for his role"}
+{"c":"C29","verdict":"author","confidence":85,"reason":"Lowercase playful personal note about Eggers"}
+{"c":"C30","verdict":"author","confidence":88,"reason":"EBS tariff filing, Greetings opener, opinions encouraged"}
+{"c":"C31","verdict":"author","confidence":82,"reason":"Ken Lay slide request, casual tone and signoff"}
+{"c":"C32","verdict":"author","confidence":88,"reason":"Fee negotiation with lawyer, detailed firm and polite"}
+{"c":"C33","verdict":"not_author","confidence":85,"reason":"Job-offer decline, generic, no signoff style"}
+{"c":"C34","verdict":"not_author","confidence":62,"reason":"Generic scheduling, awkward phrasing"}
+{"c":"C35","verdict":"not_author","confidence":88,"reason":"Signed Allen, cost splitting trip"}
+{"c":"C36","verdict":"author","confidence":85,"reason":"California gas core/noncore explanation, knowledgeable and typical"}
+{"c":"C37","verdict":"not_author","confidence":90,"reason":"Template header, signed Me, generated"}
+{"c":"C38","verdict":"author","confidence":90,"reason":"Lowercase thank-you, Eldon, wine box, luggage logistics"}
+{"c":"C39","verdict":"author","confidence":65,"reason":"Casual charge question to friends, plausible personal"}

@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":80,"reason":"Typical Jeff phrasing and Best, Jeff sign-off"}
+{"c":"C2","verdict":"author","confidence":85,"reason":"Casual holiday wish, regulatory context, signature matches"}
+{"c":"C3","verdict":"author","confidence":85,"reason":"Legislature/PUC strategy content, Jeff voice"}
+{"c":"C4","verdict":"author","confidence":90,"reason":"Greetings opener, call logistics, Best, Jeff"}
+{"c":"C5","verdict":"not_author","confidence":90,"reason":"Repetitive generic prose, fabricated DWR report content, unlike Jeff"}
+{"c":"C6","verdict":"author","confidence":75,"reason":"Opinionated, uses heckuvalot, profane casual tone"}
+{"c":"C7","verdict":"not_author","confidence":75,"reason":"Awkward redundant friendship claim, unlike his style"}
+{"c":"C8","verdict":"not_author","confidence":60,"reason":"Odd phrase 'and the US time zone', stilted"}
+{"c":"C9","verdict":"author","confidence":85,"reason":"Nuts day, numbered review request, typical sign-off"}
+{"c":"C10","verdict":"author","confidence":90,"reason":"Short FYI to Mary about Ms Mara, thanks a million"}
+{"c":"C11","verdict":"author","confidence":88,"reason":"Numbered points, Alan, agenda facilitation, Jeff style"}
+{"c":"C12","verdict":"author","confidence":85,"reason":"Finance project reference, brief apology"}
+{"c":"C13","verdict":"author","confidence":85,"reason":"Greetings, DWR meeting scheduling"}
+{"c":"C14","verdict":"author","confidence":75,"reason":"Questions about bill, mentions Steve Kean, plausible"}
+{"c":"C15","verdict":"author","confidence":70,"reason":"Decline job offer, warm tone, give a holler"}
+{"c":"C16","verdict":"author","confidence":85,"reason":"Dude, split costs, casual sign-off"}
+{"c":"C17","verdict":"author","confidence":70,"reason":"Short request, plausible Ken Lay curve request"}
+{"c":"C18","verdict":"author","confidence":60,"reason":"FYI legislative update, plausible but no signature"}
+{"c":"C19","verdict":"author","confidence":90,"reason":"DA suspension appeal strategy, numbered points, Sue Mara"}
+{"c":"C20","verdict":"author","confidence":85,"reason":"o lord, Napa weekend, casual personal"}
+{"c":"C21","verdict":"author","confidence":85,"reason":"Squaw Valley charges, playful tone, Best, Jeff"}
+{"c":"C22","verdict":"author","confidence":85,"reason":"Short helpful reply, Best, Jeff"}
+{"c":"C23","verdict":"author","confidence":80,"reason":"Annie, wine and cards, personal dome context"}
+{"c":"C24","verdict":"author","confidence":85,"reason":"Attend meeting, WSJ tip, sign-off"}
+{"c":"C25","verdict":"author","confidence":85,"reason":"Greetings, waiting list, thanks a bunch"}
+{"c":"C26","verdict":"not_author","confidence":65,"reason":"Stock commentary with odd comparison, no signature"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Lowercase casual, MBA group conflict"}
+{"c":"C28","verdict":"author","confidence":88,"reason":"Lawyer arrangement for testimony, detailed, Best, Jeff"}
+{"c":"C29","verdict":"author","confidence":80,"reason":"MBA group reassurance, short casual"}
+{"c":"C30","verdict":"author","confidence":90,"reason":"Quick and dirty analysis, sez, DWR numbers, Jeff voice"}
+{"c":"C31","verdict":"author","confidence":85,"reason":"ENA concerns, colorful phrasing, plausible"}
+{"c":"C32","verdict":"author","confidence":85,"reason":"Prentice, music, P.S. banter, Best, Jeff"}
+{"c":"C33","verdict":"author","confidence":75,"reason":"FYI on Skilling/Davis meeting, plausible"}
+{"c":"C34","verdict":"not_author","confidence":70,"reason":"Sao Paulo travel question not typical of Jeff"}
+{"c":"C35","verdict":"author","confidence":90,"reason":"DA bond legislation analysis, ain't, forwarded header"}
+{"c":"C36","verdict":"not_author","confidence":55,"reason":"Generic short reply, rumor query, little style evidence"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"Travel booking Portland, 5th Avenue, Muchos gracias"}
+{"c":"C38","verdict":"author","confidence":90,"reason":"Legislative update headings, Burton, core/noncore"}
+{"c":"C39","verdict":"author","confidence":70,"reason":"Short agenda request, plausible"}
+{"c":"C40","verdict":"author","confidence":90,"reason":"Sacramento lobbying, numbered questions, Hedy, Best, Jeff"}

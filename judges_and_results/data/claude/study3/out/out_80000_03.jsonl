@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":95,"reason":"CA politics logistics, Best, Jeff signature, typical structure"}
+{"c":"C2","verdict":"author","confidence":88,"reason":"Short thanks with Best, Jeff signoff"}
+{"c":"C3","verdict":"author","confidence":93,"reason":"PUC/EES content, Thanks very much, Best, Jeff"}
+{"c":"C4","verdict":"author","confidence":80,"reason":"Conversational tone, political rant context, plausible phrasing"}
+{"c":"C5","verdict":"author","confidence":90,"reason":"Declaration edit, apologetic brief style, signoff"}
+{"c":"C6","verdict":"author","confidence":92,"reason":"California political history, dashes, Best, Jeff"}
+{"c":"C7","verdict":"author","confidence":88,"reason":"Weekend work plans, office, signoff matches"}
+{"c":"C8","verdict":"author","confidence":88,"reason":"Class final, wry tone, P.S. habit"}
+{"c":"C9","verdict":"author","confidence":93,"reason":"School team case, self-deprecating, Best, Jeff"}
+{"c":"C10","verdict":"author","confidence":93,"reason":"Lowercase personal thank-you, friends, music, signoff"}
+{"c":"C11","verdict":"author","confidence":93,"reason":"MOU, PX credit, direct access analysis, signoff"}
+{"c":"C12","verdict":"author","confidence":78,"reason":"Brief, Best, Jeff; trailing Kean name is forwarding artifact"}
+{"c":"C13","verdict":"author","confidence":90,"reason":"Appeal coalition request, All the best, Jeff"}
+{"c":"C14","verdict":"author","confidence":90,"reason":"Fee dispute with outside counsel, direct tone, signoff"}
+{"c":"C15","verdict":"author","confidence":82,"reason":"Terse quip, Kaufman reference, matches jocular style"}
+{"c":"C16","verdict":"author","confidence":72,"reason":"Casual reassurance, plausible personal note"}
+{"c":"C17","verdict":"author","confidence":88,"reason":"Resend apology with Best, Jeff"}
+{"c":"C18","verdict":"author","confidence":92,"reason":"Wry lawyers remark, FYI, signoff"}
+{"c":"C19","verdict":"author","confidence":90,"reason":"Short request about PIRA report, signoff"}
+{"c":"C20","verdict":"author","confidence":95,"reason":"Greetings opener, Feinstein price cap news, signoff"}
+{"c":"C21","verdict":"author","confidence":82,"reason":"Casual wine reply, plausible personality"}
+{"c":"C22","verdict":"author","confidence":92,"reason":"FYI call notice, contempt action, signoff"}
+{"c":"C23","verdict":"author","confidence":95,"reason":"Wood, DWR hearings, self-deprecating not a lawyer"}
+{"c":"C24","verdict":"author","confidence":90,"reason":"Hi Name: request, Thanks a bunch, signoff"}
+{"c":"C25","verdict":"author","confidence":88,"reason":"Declining offer, fully vested, polite signoff"}
+{"c":"C26","verdict":"author","confidence":75,"reason":"Lowercase energy market tidbit, plausible"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Terse email management, Jeff signoff"}
+{"c":"C28","verdict":"author","confidence":70,"reason":"Plausible content, odd Enron Energy Services signature"}
+{"c":"C29","verdict":"author","confidence":90,"reason":"FYI on Edison CPUC deal hedging, matches domain"}
+{"c":"C30","verdict":"author","confidence":88,"reason":"Dry skepticism, contributing, Best, Jeff"}
+{"c":"C31","verdict":"author","confidence":95,"reason":"Legislative deadlines explained, quoted terms, signoff"}
+{"c":"C32","verdict":"author","confidence":93,"reason":"Greetings, tariff filing, EBS, all opinions encouraged"}
+{"c":"C33","verdict":"author","confidence":65,"reason":"Music and dinner party plausible, but flat style"}
+{"c":"C34","verdict":"not_author","confidence":60,"reason":"Scheduling note lacking signoff, assistant-like phrasing"}
+{"c":"C35","verdict":"author","confidence":90,"reason":"DA suspension appeals, comments welcome, signoff"}
+{"c":"C36","verdict":"author","confidence":90,"reason":"Name: opener, My apologies, agenda request, signoff"}
+{"c":"C37","verdict":"author","confidence":90,"reason":"Exclamation-heavy lowercase style matches earlier sample"}
+{"c":"C38","verdict":"author","confidence":88,"reason":"Greetings, music recording friends, phone, signoff"}
+{"c":"C39","verdict":"author","confidence":68,"reason":"Calpine stock remark, terse market commentary plausible"}

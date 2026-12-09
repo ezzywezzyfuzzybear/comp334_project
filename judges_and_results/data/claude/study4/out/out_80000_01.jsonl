@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":85,"reason":"Personal music/family details, Best, Jeff, P.S. style match"}
+{"c":"C2","verdict":"author","confidence":85,"reason":"Greetings opener, triple-dash style, gas regulatory content fits"}
+{"c":"C3","verdict":"author","confidence":58,"reason":"Short casual note, slightly sloppy phrasing plausible"}
+{"c":"C4","verdict":"author","confidence":70,"reason":"Houston call scheduling with Best, Jeff fits"}
+{"c":"C5","verdict":"author","confidence":62,"reason":"Terse negotiation note with colon opener and Best, Jeff"}
+{"c":"C6","verdict":"author","confidence":75,"reason":"Lowercase casual personal note, Napa trips fit"}
+{"c":"C7","verdict":"author","confidence":66,"reason":"FYI-style forward with terse news"}
+{"c":"C8","verdict":"not_author","confidence":75,"reason":"Illogical redundant phrasing, generated-sounding"}
+{"c":"C9","verdict":"author","confidence":88,"reason":"Attachments for backgrounder, CA Treasurer proposal, typical work note"}
+{"c":"C10","verdict":"not_author","confidence":57,"reason":"Awkward logic, generic tone, uncharacteristic phrasing"}
+{"c":"C11","verdict":"author","confidence":80,"reason":"Greetings, waiting list, Thanks a bunch, Best, Jeff"}
+{"c":"C12","verdict":"author","confidence":90,"reason":"Squaw trip, humorous tone, specific friends"}
+{"c":"C13","verdict":"author","confidence":92,"reason":"Detailed California DA politics, dashes, Angelides, genuine voice"}
+{"c":"C14","verdict":"author","confidence":88,"reason":"Baldwin follow-up, numbered list, Greetings opener"}
+{"c":"C15","verdict":"author","confidence":90,"reason":"Wood, DWR hearings argument, self-deprecating not a lawyer"}
+{"c":"C16","verdict":"author","confidence":80,"reason":"Travel request, Portland, Muchos gracias playful"}
+{"c":"C17","verdict":"author","confidence":85,"reason":"Counselor, declaration, parenthetical aside style"}
+{"c":"C18","verdict":"author","confidence":62,"reason":"Brief practical reply with Best, Jeff"}
+{"c":"C19","verdict":"author","confidence":88,"reason":"Detailed meeting schedule with Davis, Hertzberg, Joseph Alamo"}
+{"c":"C20","verdict":"not_author","confidence":65,"reason":"Odd quote attribution, no signature, unnatural phrasing"}
+{"c":"C21","verdict":"author","confidence":70,"reason":"Congratulations offering help, Best, Jeff pattern"}
+{"c":"C22","verdict":"author","confidence":78,"reason":"School final and class chatter, P.S. fits"}
+{"c":"C23","verdict":"author","confidence":62,"reason":"La Folie dinner reference, casual personal"}
+{"c":"C24","verdict":"author","confidence":85,"reason":"Lowercase casual apology with Best, Jeff"}
+{"c":"C25","verdict":"not_author","confidence":68,"reason":"Resembles synthetic variant of Sunday office study meeting"}
+{"c":"C26","verdict":"author","confidence":85,"reason":"Everyone, meet everyone else's email address, wry tone"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Colon opener, appeal coalition, All the best, Jeff"}
+{"c":"C28","verdict":"author","confidence":90,"reason":"Hertzberg, Keeley, contracts, DA, bozos at DWR voice"}
+{"c":"C29","verdict":"author","confidence":80,"reason":"Meeting lead suggestions, questions, Best, Jeff"}
+{"c":"C30","verdict":"author","confidence":82,"reason":"Finance project case slog, apologies, school context"}
+{"c":"C31","verdict":"not_author","confidence":85,"reason":"Repetitive generated explanation, factual errors, no personal voice"}
+{"c":"C32","verdict":"author","confidence":78,"reason":"Confidential intel relay, Jessie Knight, numbered points"}
+{"c":"C33","verdict":"not_author","confidence":62,"reason":"Calpine dot-com comparison odd, generic, wrong timing"}
+{"c":"C34","verdict":"author","confidence":80,"reason":"Questions on customer groups and generators, Best, Jeff"}
+{"c":"C35","verdict":"author","confidence":55,"reason":"Hey opener and B2B news, plausible but generic"}
+{"c":"C36","verdict":"author","confidence":90,"reason":"Welcome note, Feinstein, FERC details, authentic"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"FYI with Edison bailout quote, regulatory detail"}
+{"c":"C38","verdict":"not_author","confidence":65,"reason":"Auction study panel report not typical, stilted"}
+{"c":"C39","verdict":"author","confidence":70,"reason":"Tech trouble reinstalling, brief Best, Jeff"}
+{"c":"C40","verdict":"author","confidence":85,"reason":"Mary, FYI Ms Mara's back, Thanks a million"}

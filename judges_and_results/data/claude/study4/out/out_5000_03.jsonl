@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":70,"reason":"School waitlist, typical Best, Jeff closing and tone"}
+{"c":"C2","verdict":"author","confidence":80,"reason":"Thanks a bunch, Best Jeff, brief request"}
+{"c":"C3","verdict":"author","confidence":55,"reason":"Terse market comment, plausible but no signature"}
+{"c":"C4","verdict":"author","confidence":90,"reason":"DA/PUC detail, Sue Mara, numbered points, genuine voice"}
+{"c":"C5","verdict":"not_author","confidence":90,"reason":"Generic encyclopedic explanation, generated-sounding"}
+{"c":"C6","verdict":"not_author","confidence":65,"reason":"Vague, odd content, unnatural phrasing for him"}
+{"c":"C7","verdict":"author","confidence":90,"reason":"Prentice, music, P.S., personal humor"}
+{"c":"C8","verdict":"author","confidence":60,"reason":"Short logistics note about contempt action, Best Jeff"}
+{"c":"C9","verdict":"author","confidence":60,"reason":"Forwarded CPUC press release, plausible for his role"}
+{"c":"C10","verdict":"author","confidence":65,"reason":"Short Mary/Mara include-me note, matches known phrasing"}
+{"c":"C11","verdict":"author","confidence":88,"reason":"MOU quote analysis with exposure estimate, his style"}
+{"c":"C12","verdict":"not_author","confidence":85,"reason":"Addressed to Jeff, finance project; written by another person"}
+{"c":"C13","verdict":"author","confidence":80,"reason":"FYI opener, Edison bailout commentary"}
+{"c":"C14","verdict":"author","confidence":88,"reason":"Lowercase, Annie, dome, wine, spades"}
+{"c":"C15","verdict":"author","confidence":85,"reason":"Letters request, Greatly appreciated, Best Jeff"}
+{"c":"C16","verdict":"author","confidence":55,"reason":"Personal dinner thanks, plausible casual tone"}
+{"c":"C17","verdict":"author","confidence":75,"reason":"Informal, Steven J Kean trailing name artifact"}
+{"c":"C18","verdict":"author","confidence":60,"reason":"Weekend work-review logistics, Best Jeff"}
+{"c":"C19","verdict":"author","confidence":60,"reason":"Terse confidential update, plausible"}
+{"c":"C20","verdict":"author","confidence":80,"reason":"Legislative settlement and PUC timing, typical"}
+{"c":"C21","verdict":"not_author","confidence":60,"reason":"Houston time, no signoff, unlike his style"}
+{"c":"C22","verdict":"not_author","confidence":80,"reason":"Generic auction study text, generated-sounding"}
+{"c":"C23","verdict":"author","confidence":90,"reason":"DA bond delinking, Govenar forward, colorful commentary"}
+{"c":"C24","verdict":"author","confidence":85,"reason":"Lowercase, Edison hedging sarcasm, inquiring minds"}
+{"c":"C25","verdict":"author","confidence":85,"reason":"Wry lawyer joke, Best Jeff"}
+{"c":"C26","verdict":"author","confidence":60,"reason":"Thanks for advice on declaration, plausible"}
+{"c":"C27","verdict":"not_author","confidence":55,"reason":"Generic scheduling, lacks his markers"}
+{"c":"C28","verdict":"author","confidence":88,"reason":"Sandi, Bev, Peace chain, sourcing question"}
+{"c":"C29","verdict":"author","confidence":88,"reason":"Lowercase, MBA group, casual profanity"}
+{"c":"C30","verdict":"author","confidence":75,"reason":"Brief thanks with email, signs Jeff"}
+{"c":"C31","verdict":"not_author","confidence":65,"reason":"Stiff, generic bond legislation update, generated-sounding"}
+{"c":"C32","verdict":"not_author","confidence":60,"reason":"Generic, no signature, unlike his usual"}
+{"c":"C33","verdict":"not_author","confidence":95,"reason":"Island, mattresses, Diablo; incoherent fabricated content"}
+{"c":"C34","verdict":"not_author","confidence":70,"reason":"Awkward phrasing, vague negotiation summary"}
+{"c":"C35","verdict":"author","confidence":80,"reason":"Alan, Jim invite, natural short note"}
+{"c":"C36","verdict":"author","confidence":85,"reason":"Assignments by COB, humble apology, Best Jeff"}
+{"c":"C37","verdict":"author","confidence":75,"reason":"Refund amount question, thanks twice pattern"}
+{"c":"C38","verdict":"author","confidence":75,"reason":"Panel anecdote, conversational and wry"}
+{"c":"C39","verdict":"author","confidence":80,"reason":"Core subscription gas detail, Greetings Michelle, Best Jeff"}

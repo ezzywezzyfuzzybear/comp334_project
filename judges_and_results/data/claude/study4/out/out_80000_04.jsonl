@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"not_author","confidence":95,"reason":"Incoherent self-introduction, garbled emails, generic generated text"}
+{"c":"C2","verdict":"author","confidence":92,"reason":"Specific California DA/Hertzberg detail, forwarded header, authentic voice"}
+{"c":"C3","verdict":"not_author","confidence":95,"reason":"Repetitive fabricated gas rules, no real insider voice"}
+{"c":"C4","verdict":"author","confidence":65,"reason":"Short idiomatic reply, typical sign-off"}
+{"c":"C5","verdict":"author","confidence":90,"reason":"Lowercase personal tone, Eldon, wine box, authentic details"}
+{"c":"C6","verdict":"author","confidence":70,"reason":"Terse lowercase question about PIRA report, plausible"}
+{"c":"C7","verdict":"not_author","confidence":55,"reason":"Generic travel request, odd microwave detail"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Natural workload phrasing, numbered review request, sign-off"}
+{"c":"C9","verdict":"author","confidence":80,"reason":"Finance project reference matches school period"}
+{"c":"C10","verdict":"author","confidence":93,"reason":"Detailed DA/PUC strategy, Sue Mara, ARM coalition"}
+{"c":"C11","verdict":"author","confidence":68,"reason":"Casual collegial note with Riordan reference"}
+{"c":"C12","verdict":"author","confidence":68,"reason":"Lotus Notes workspace request, typical tone"}
+{"c":"C13","verdict":"author","confidence":55,"reason":"Plausible regulatory comment, no signature"}
+{"c":"C14","verdict":"author","confidence":72,"reason":"Brief, natural, Sanders reference"}
+{"c":"C15","verdict":"author","confidence":90,"reason":"MOU credit language insight, characteristic FYI style"}
+{"c":"C16","verdict":"not_author","confidence":55,"reason":"Awkward questions and parenthetical praise of Kean"}
+{"c":"C17","verdict":"author","confidence":55,"reason":"Short scheduling note, plausible"}
+{"c":"C18","verdict":"not_author","confidence":55,"reason":"Generic rumor question, no distinctive features"}
+{"c":"C19","verdict":"not_author","confidence":65,"reason":"Sao Paolo trip implausible for his role"}
+{"c":"C20","verdict":"not_author","confidence":95,"reason":"Refers to Jeff Dasovich as CEO of CDMA, nonsensical"}
+{"c":"C21","verdict":"author","confidence":60,"reason":"School group context, reassuring tone"}
+{"c":"C22","verdict":"author","confidence":78,"reason":"Asks overnighted official letter versions, typical phrasing"}
+{"c":"C23","verdict":"author","confidence":90,"reason":"Sacramento lobbying detail, Hedy, CLECA, cell phone"}
+{"c":"C24","verdict":"author","confidence":65,"reason":"Appended name line like forwarded examples, plausible"}
+{"c":"C25","verdict":"not_author","confidence":55,"reason":"Generic thanks echoing vineyard theme"}
+{"c":"C26","verdict":"author","confidence":78,"reason":"Typical FYI distribution note with Rick and Treasurer"}
+{"c":"C27","verdict":"author","confidence":75,"reason":"DWR meeting scheduling, short, typical"}
+{"c":"C28","verdict":"author","confidence":75,"reason":"School case answer, Thoughts? sign-off"}
+{"c":"C29","verdict":"not_author","confidence":60,"reason":"Generic reassurance, vague Eggers reference"}
+{"c":"C30","verdict":"author","confidence":65,"reason":"Plausible short thanks with sign-off"}
+{"c":"C31","verdict":"author","confidence":55,"reason":"Edison hedging comment plausible but brief"}
+{"c":"C32","verdict":"author","confidence":82,"reason":"Detailed PX study knowledge, natural register"}
+{"c":"C33","verdict":"author","confidence":75,"reason":"Brief friendly, call me, sign-off"}
+{"c":"C34","verdict":"author","confidence":68,"reason":"PG&E open season detail, give a holler"}
+{"c":"C35","verdict":"author","confidence":88,"reason":"Lowercase, B2B conference, quoted header, authentic"}
+{"c":"C36","verdict":"author","confidence":65,"reason":"Short agenda request, plausible"}
+{"c":"C37","verdict":"author","confidence":82,"reason":"Contempt action call with Sanders, terse style"}
+{"c":"C38","verdict":"author","confidence":88,"reason":"Lowercase MBA group, profanity, personal"}
+{"c":"C39","verdict":"not_author","confidence":72,"reason":"Awkward time zone phrase, Tribolet check, off"}

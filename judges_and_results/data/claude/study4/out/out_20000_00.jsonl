@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":70,"reason":"Generic, awkward phrasing; no specific context"}
+{"c":"C2","verdict":"author","confidence":75,"reason":"Casual tone, typo 'succint', plausible panel reference"}
+{"c":"C3","verdict":"not_author","confidence":70,"reason":"Fabricated-sounding legislative procedure claim, generic"}
+{"c":"C4","verdict":"not_author","confidence":60,"reason":"Generic draft praise, vague Riordan call"}
+{"c":"C5","verdict":"author","confidence":85,"reason":"Triple-dash style, accurate Brown/Bryson/Davis history, typo"}
+{"c":"C6","verdict":"not_author","confidence":55,"reason":"Vineyard fits but phrasing generic and effusive"}
+{"c":"C7","verdict":"author","confidence":80,"reason":"Short 'Thanks a bunch' request, standard sign-off"}
+{"c":"C8","verdict":"author","confidence":92,"reason":"'sez', dashes, detailed DWR numbers, Alan Comnes reference"}
+{"c":"C9","verdict":"author","confidence":85,"reason":"Specific Edison bailout detail, FYI style"}
+{"c":"C10","verdict":"author","confidence":60,"reason":"Short courteous request, 'Thanks a million'"}
+{"c":"C11","verdict":"author","confidence":70,"reason":"Terse 'Agree.' followed by pointed question"}
+{"c":"C12","verdict":"author","confidence":90,"reason":"Sardonic humor about IOUs and DWR creditworthiness"}
+{"c":"C13","verdict":"author","confidence":80,"reason":"Casual self-deprecating wine remark with double dash"}
+{"c":"C14","verdict":"author","confidence":88,"reason":"Detailed gas core/noncore knowledge, typos"}
+{"c":"C15","verdict":"author","confidence":55,"reason":"Plausible regulatory news update, welcome note"}
+{"c":"C16","verdict":"not_author","confidence":60,"reason":"Generic statement, formulaic closing"}
+{"c":"C17","verdict":"author","confidence":92,"reason":"Exclamation-heavy lowercase sleeping arrangements matches known email"}
+{"c":"C18","verdict":"author","confidence":70,"reason":"Terse follow-up note, typical sign-off"}
+{"c":"C19","verdict":"not_author","confidence":80,"reason":"Fabricated Hertzberg quote, generic dramatic framing"}
+{"c":"C20","verdict":"not_author","confidence":85,"reason":"Implausible Skilling meeting with Governor, bland content"}
+{"c":"C21","verdict":"author","confidence":70,"reason":"Brief scheduling note with Houston time reference"}
+{"c":"C22","verdict":"author","confidence":80,"reason":"Lowercase terse scheduling reply"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Natural voice, 'lo and behold', 'give a holler'"}
+{"c":"C24","verdict":"not_author","confidence":70,"reason":"Generic meeting coordination, vague, unlike his style"}
+{"c":"C25","verdict":"author","confidence":90,"reason":"School project details, typos, informal asides"}
+{"c":"C26","verdict":"not_author","confidence":70,"reason":"Repetitive redundant travel request, assistant-like"}
+{"c":"C27","verdict":"not_author","confidence":75,"reason":"Emissions regulators odd, generic congratulations"}
+{"c":"C28","verdict":"not_author","confidence":95,"reason":"Repetitive generated prose, wrong PUC/bond facts"}
+{"c":"C29","verdict":"author","confidence":65,"reason":"Plausible IT thanks, standard sign-off"}
+{"c":"C30","verdict":"author","confidence":90,"reason":"Specific Wood/QF/PG&E advice letter detail, parentheticals"}
+{"c":"C31","verdict":"not_author","confidence":60,"reason":"Contrived hypothetical dialogue, EMA reference odd"}
+{"c":"C32","verdict":"author","confidence":90,"reason":"Detailed insider update, numbered points, ESP/Chamber specifics"}
+{"c":"C33","verdict":"author","confidence":65,"reason":"Casual wording, awkward 'piece of my piece'"}
+{"c":"C34","verdict":"author","confidence":80,"reason":"Request for official letters, 'Greatly appreciated'"}
+{"c":"C35","verdict":"author","confidence":90,"reason":"Lowercase, B2B context, forwarded header remnant"}
+{"c":"C36","verdict":"author","confidence":65,"reason":"Offer to attend, WSJ tip, EES signature"}
+{"c":"C37","verdict":"author","confidence":75,"reason":"Annie, game, wine and cards personal logistics"}
+{"c":"C38","verdict":"author","confidence":80,"reason":"Short instruction referencing Ms. Mara"}
+{"c":"C39","verdict":"author","confidence":90,"reason":"Lowercase profanity, MBA group conflict"}
+{"c":"C40","verdict":"author","confidence":90,"reason":"Detailed PG&E standby tariff and UC knowledge"}

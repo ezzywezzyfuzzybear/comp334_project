@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":85,"reason":"Casual lowercase, MBA group reference, matches personal style"}
+{"c":"C2","verdict":"author","confidence":85,"reason":"Lowercase casual B2B talk with forwarded header, typical pattern"}
+{"c":"C3","verdict":"not_author","confidence":98,"reason":"Chatbot template with placeholders"}
+{"c":"C4","verdict":"author","confidence":93,"reason":"Detailed California hearings analysis, authentic voice and content"}
+{"c":"C5","verdict":"not_author","confidence":98,"reason":"Chatbot template with placeholders"}
+{"c":"C6","verdict":"author","confidence":65,"reason":"Short, polite, Best Jeff sign-off, plausible"}
+{"c":"C7","verdict":"not_author","confidence":98,"reason":"Template email with [Your Name] placeholder"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Lowercase abbreviated chk out, B2B news, matches style"}
+{"c":"C9","verdict":"not_author","confidence":98,"reason":"Generic template with placeholders"}
+{"c":"C10","verdict":"author","confidence":92,"reason":"Squaw trip, Scott/Cameron, personal humor, authentic"}
+{"c":"C11","verdict":"not_author","confidence":98,"reason":"Template with placeholder signature"}
+{"c":"C12","verdict":"author","confidence":70,"reason":"Short lowercase scheduling note, plausible"}
+{"c":"C13","verdict":"author","confidence":85,"reason":"Travel booking request, Muchos gracias, 5th Avenue hotel"}
+{"c":"C14","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C15","verdict":"not_author","confidence":98,"reason":"Generic template with placeholders"}
+{"c":"C16","verdict":"not_author","confidence":60,"reason":"Odd Enron Energy Services signature, no Best Jeff"}
+{"c":"C17","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C18","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C19","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C20","verdict":"author","confidence":75,"reason":"Yank my chain joke, quirky dated tag, plausible"}
+{"c":"C21","verdict":"author","confidence":88,"reason":"California politics knowledge, Best Jeff, natural voice"}
+{"c":"C22","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C23","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C24","verdict":"author","confidence":88,"reason":"o lord, casual personal weekend note, authentic"}
+{"c":"C25","verdict":"author","confidence":70,"reason":"Forwarded CPUC press notice, plausible for his role"}
+{"c":"C26","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Humorous group intro, Best Jeff, natural"}
+{"c":"C28","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C29","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C30","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C31","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C32","verdict":"author","confidence":60,"reason":"Short, Best Jeff, plausible though Sao Paolo unusual"}
+{"c":"C33","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C34","verdict":"author","confidence":80,"reason":"Short call scheduling, Houston time, Best Jeff"}
+{"c":"C35","verdict":"author","confidence":70,"reason":"Congratulatory quip with just holler, typical phrasing"}
+{"c":"C36","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C37","verdict":"author","confidence":92,"reason":"Exclamation-heavy house sleeping arrangements, matches example 201"}
+{"c":"C38","verdict":"author","confidence":90,"reason":"PX auction study detail, I'll poke around, Best Jeff"}
+{"c":"C39","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C40","verdict":"author","confidence":80,"reason":"Terse contempt action call note, Sanders reference"}

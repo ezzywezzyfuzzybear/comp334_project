@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":68,"reason":"Bracket placeholders unlike corpus anonymization; generic"}
+{"c":"C2","verdict":"author","confidence":72,"reason":"Baldwin tracking, weekly call, typical sign-off"}
+{"c":"C3","verdict":"not_author","confidence":55,"reason":"Polished, generic announcement; lacks specifics and quirks"}
+{"c":"C4","verdict":"author","confidence":66,"reason":"Casual thanks, bag, rowdy self-deprecation fits"}
+{"c":"C5","verdict":"author","confidence":80,"reason":"Sandi, Bev, Peace gossip chain; his voice"}
+{"c":"C6","verdict":"not_author","confidence":70,"reason":"Tidy explanatory exposition, too textbook-like"}
+{"c":"C7","verdict":"not_author","confidence":60,"reason":"Generic, smooth; no distinctive detail"}
+{"c":"C8","verdict":"not_author","confidence":58,"reason":"Generic request, polished phrasing"}
+{"c":"C9","verdict":"author","confidence":88,"reason":"Questar, 'fer and agin', electric mayhem; many questions"}
+{"c":"C10","verdict":"author","confidence":90,"reason":"Jimmie compiler, 'You're stuff' typo, class context"}
+{"c":"C11","verdict":"author","confidence":92,"reason":"La Folie, birthday, Johnny Cash, Houston meeting; rambling"}
+{"c":"C12","verdict":"not_author","confidence":58,"reason":"Generic, overly polite template"}
+{"c":"C13","verdict":"author","confidence":86,"reason":"Class case #3, Kim, cold, self-deprecating"}
+{"c":"C14","verdict":"author","confidence":62,"reason":"Lowercase casual short reply, sign-off fits"}
+{"c":"C15","verdict":"author","confidence":88,"reason":"TRUE BLUE CD, Cameron, caps emphasis"}
+{"c":"C16","verdict":"not_author","confidence":60,"reason":"Generic wine reply, smooth; lacks quirks"}
+{"c":"C17","verdict":"author","confidence":65,"reason":"FYI news link B2B; typical short forward"}
+{"c":"C18","verdict":"not_author","confidence":65,"reason":"Editorializing political tone atypical; polished"}
+{"c":"C19","verdict":"author","confidence":90,"reason":"Annie, dome, spades, lowercase"}
+{"c":"C20","verdict":"not_author","confidence":58,"reason":"Generic, asks for support; unspecific"}
+{"c":"C21","verdict":"author","confidence":85,"reason":"Sanders contempt call, CDT, terse"}
+{"c":"C22","verdict":"author","confidence":80,"reason":"Finance project case slogging, group responses"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Vine possibilities, warm thanks, All the best"}
+{"c":"C24","verdict":"not_author","confidence":55,"reason":"Generic thanks; nothing distinctive"}
+{"c":"C25","verdict":"author","confidence":86,"reason":"Detailed legislative procedure correction, SB18XX, Davis veto"}
+{"c":"C26","verdict":"author","confidence":58,"reason":"Farewell fits Enron layoff era, matches similar examples"}
+{"c":"C27","verdict":"author","confidence":75,"reason":"Fee negotiation, '$13.5' shorthand, direct tone"}
+{"c":"C28","verdict":"author","confidence":78,"reason":"Waiting list, typo 'made if off', casual"}
+{"c":"C29","verdict":"author","confidence":75,"reason":"Ken Lay slide request, terse"}
+{"c":"C30","verdict":"author","confidence":86,"reason":"Brown/Davis/Bryson history, 'out time' typo, dashes"}
+{"c":"C31","verdict":"author","confidence":88,"reason":"Lowercase, spades joke, splitting costs"}
+{"c":"C32","verdict":"author","confidence":65,"reason":"Diablo FYI tidbit, plausible"}
+{"c":"C33","verdict":"author","confidence":80,"reason":"Final on Sunday, teasing sign-off omitted; casual"}
+{"c":"C34","verdict":"author","confidence":68,"reason":"Calpine stock FYI, dot-com comparison plausible"}
+{"c":"C35","verdict":"not_author","confidence":58,"reason":"Generic DWR creditworthiness request, smooth"}
+{"c":"C36","verdict":"not_author","confidence":55,"reason":"Generic congratulation with forced joke"}
+{"c":"C37","verdict":"not_author","confidence":88,"reason":"Formatted bullet recipe, unlike his email style"}
+{"c":"C38","verdict":"not_author","confidence":62,"reason":"Generic MOU PX credit musing, polished"}
+{"c":"C39","verdict":"author","confidence":76,"reason":"Bloom call, wry humor about lawyers"}
+{"c":"C40","verdict":"not_author","confidence":78,"reason":"Encyclopedic gas market explanation, too formal"}

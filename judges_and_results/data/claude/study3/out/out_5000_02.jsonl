@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":85,"reason":"Terse FYI with Best, Jeff; contempt action matches his work"}
+{"c":"C2","verdict":"author","confidence":70,"reason":"Wry tone and signature fit; meeting report plausible"}
+{"c":"C3","verdict":"author","confidence":90,"reason":"Final exam, school context, Best Jeff"}
+{"c":"C4","verdict":"not_author","confidence":62,"reason":"Auction study panel report, no signature, unlike his topics"}
+{"c":"C5","verdict":"author","confidence":75,"reason":"FYI article forward with URL and Best, Jeff"}
+{"c":"C6","verdict":"author","confidence":80,"reason":"Short congratulation, regulatory joke, signature"}
+{"c":"C7","verdict":"author","confidence":90,"reason":"Travel booking Portland, 5th Avenue hotel, Muchos gracias"}
+{"c":"C8","verdict":"author","confidence":75,"reason":"Questions about generators, customer groups, bill"}
+{"c":"C9","verdict":"not_author","confidence":65,"reason":"Third-person Joseph, project write-up, numbered list off-style"}
+{"c":"C10","verdict":"not_author","confidence":75,"reason":"Courthouse meeting list, structured, implausible formatting for him"}
+{"c":"C11","verdict":"author","confidence":92,"reason":"Greetings opening, Feinstein price cap, Best Jeff"}
+{"c":"C12","verdict":"author","confidence":60,"reason":"Short conversational reply, plausible"}
+{"c":"C13","verdict":"author","confidence":85,"reason":"Spreading the word, standard signature"}
+{"c":"C14","verdict":"author","confidence":90,"reason":"Job offer decline, voice and phrasing match"}
+{"c":"C15","verdict":"author","confidence":90,"reason":"Dome house logistics, casual humor, signature"}
+{"c":"C16","verdict":"author","confidence":95,"reason":"Detailed California DA/Angelides analysis, his style"}
+{"c":"C17","verdict":"author","confidence":95,"reason":"Quick and dirty analysis, sez, apologies, signature"}
+{"c":"C18","verdict":"author","confidence":80,"reason":"PUC advice letter coordination, direct tone"}
+{"c":"C19","verdict":"author","confidence":85,"reason":"Standby tariff cogen explanation, his expertise"}
+{"c":"C20","verdict":"author","confidence":85,"reason":"Waiting list humor, school, signature"}
+{"c":"C21","verdict":"author","confidence":65,"reason":"DWR meeting scheduling plausible, no signature"}
+{"c":"C22","verdict":"author","confidence":97,"reason":"Johnny Cash, La Folie, birthday, Houston meeting, voice"}
+{"c":"C23","verdict":"author","confidence":90,"reason":"California gas core/noncore explanation, his expertise"}
+{"c":"C24","verdict":"author","confidence":90,"reason":"Thanks so much, refund query, signature"}
+{"c":"C25","verdict":"author","confidence":90,"reason":"Davis/Brown/Bryson history, em-dashes, signature"}
+{"c":"C26","verdict":"author","confidence":65,"reason":"Casual short reply, plausible"}
+{"c":"C27","verdict":"author","confidence":90,"reason":"Legal fee dispute, first person firm tone, signature"}
+{"c":"C28","verdict":"author","confidence":75,"reason":"Lowercase scheduling note matches informal emails"}
+{"c":"C29","verdict":"author","confidence":90,"reason":"ENA going bonkers, DWR deals, colloquial"}
+{"c":"C30","verdict":"author","confidence":70,"reason":"Terse market comment, plausible"}
+{"c":"C31","verdict":"author","confidence":90,"reason":"Vine possibilities, All the best, Jeff"}
+{"c":"C32","verdict":"author","confidence":80,"reason":"Terse numbered questions, official versions"}
+{"c":"C33","verdict":"author","confidence":85,"reason":"Lowercase, split costs, spades game"}
+{"c":"C34","verdict":"author","confidence":85,"reason":"MBA group meeting conflict"}
+{"c":"C35","verdict":"author","confidence":90,"reason":"Team school work Sunday, signature"}
+{"c":"C36","verdict":"not_author","confidence":55,"reason":"Sao Paolo contact request, no strong signature cues"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"Rough draft, post on board, signature"}
+{"c":"C38","verdict":"not_author","confidence":60,"reason":"Workspace view restore, IT-ish, exclamation unlike him"}
+{"c":"C39","verdict":"author","confidence":92,"reason":"TRUE BLUE CD, Cameron's CEO, signature"}

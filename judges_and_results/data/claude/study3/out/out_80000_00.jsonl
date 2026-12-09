@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":90,"reason":"PX/regulatory detail, signature, Jeff's phrasing"}
+{"c":"C2","verdict":"author","confidence":85,"reason":"MBA group, play, Best Jeff signature"}
+{"c":"C3","verdict":"author","confidence":70,"reason":"Short, Best Jeff sign-off, plausible contact reference"}
+{"c":"C4","verdict":"author","confidence":85,"reason":"DWR meeting scheduling, typical short note"}
+{"c":"C5","verdict":"author","confidence":93,"reason":"Detailed regulatory questions, informal asides, typical closing"}
+{"c":"C6","verdict":"not_author","confidence":90,"reason":"Generic fabricated tariff explanation, inaccurate, unlike Jeff"}
+{"c":"C7","verdict":"not_author","confidence":70,"reason":"Implausible fabricated-sounding content about Chamber campaign"}
+{"c":"C8","verdict":"author","confidence":88,"reason":"Sardonic tone about IOUs and DWR creditworthiness"}
+{"c":"C9","verdict":"not_author","confidence":75,"reason":"Quotes Jeff in third person, no signature"}
+{"c":"C10","verdict":"author","confidence":80,"reason":"Finance school project, Kim, apologetic tone"}
+{"c":"C11","verdict":"author","confidence":75,"reason":"Plausible work request, standard sign-off"}
+{"c":"C12","verdict":"author","confidence":85,"reason":"Case question answer, typical brief note"}
+{"c":"C13","verdict":"author","confidence":80,"reason":"Lowercase casual personal note, Napa"}
+{"c":"C14","verdict":"not_author","confidence":92,"reason":"Degenerate repetitive schedule list, machine-like"}
+{"c":"C15","verdict":"author","confidence":88,"reason":"Lowercase casual apology, Best Jeff"}
+{"c":"C16","verdict":"author","confidence":88,"reason":"Apologetic, school assignments, COB phrasing"}
+{"c":"C17","verdict":"author","confidence":62,"reason":"Recipe with real encoding artifacts; Jeff cooking interest"}
+{"c":"C18","verdict":"author","confidence":85,"reason":"Gas core/noncore detail, Greetings opener, signature"}
+{"c":"C19","verdict":"author","confidence":78,"reason":"Repeated thanks, refund request, standard closing"}
+{"c":"C20","verdict":"author","confidence":85,"reason":"Terse lowercase jeff sign-off, scheduling"}
+{"c":"C21","verdict":"author","confidence":88,"reason":"Short courteous, 'Greatly appreciated', Best Jeff"}
+{"c":"C22","verdict":"not_author","confidence":70,"reason":"No greeting or signature, tariff explanation unlike Jeff"}
+{"c":"C23","verdict":"author","confidence":90,"reason":"MBA project narrative, informal tone, signature"}
+{"c":"C24","verdict":"author","confidence":88,"reason":"FYI, MOU credit language, wry explanation"}
+{"c":"C25","verdict":"author","confidence":85,"reason":"Final on Sunday, playful jab, informal"}
+{"c":"C26","verdict":"author","confidence":72,"reason":"Business letter to Governor, plausible, slightly odd flow"}
+{"c":"C27","verdict":"author","confidence":82,"reason":"FYI political commentary, post-9/11 tone"}
+{"c":"C28","verdict":"author","confidence":82,"reason":"Gouging commentary, terse FYI"}
+{"c":"C29","verdict":"author","confidence":82,"reason":"Tech complaint, Best Jeff"}
+{"c":"C30","verdict":"author","confidence":90,"reason":"Attached updates to documents, typical"}
+{"c":"C31","verdict":"author","confidence":90,"reason":"Counselor joking, declaration, lowercase start"}
+{"c":"C32","verdict":"author","confidence":90,"reason":"Lowercase B2B conference, forwarded header"}
+{"c":"C33","verdict":"author","confidence":85,"reason":"Lowercase chk abbreviation, B2B news"}
+{"c":"C34","verdict":"author","confidence":85,"reason":"Edison hedging observation, regulatory insight"}
+{"c":"C35","verdict":"author","confidence":80,"reason":"La Folie dinner, personal note"}
+{"c":"C36","verdict":"author","confidence":88,"reason":"Houston time call scheduling, signature"}
+{"c":"C37","verdict":"author","confidence":80,"reason":"Congratulations, offers help with regulators"}
+{"c":"C38","verdict":"author","confidence":55,"reason":"Very short, generic, plausible personal reply"}
+{"c":"C39","verdict":"author","confidence":88,"reason":"Greetings numbered list, Baldwin follow-up"}
+{"c":"C40","verdict":"author","confidence":90,"reason":"Vine possibilities, All the best, Jeff"}

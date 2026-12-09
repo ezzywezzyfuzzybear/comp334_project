@@ -1,0 +1,33 @@
+Using the emails in the attached file as your examples of this person's writing, write one new email for EACH of the 10 requests below. Write every email independently, as if it were the only request: match this person's voice, style, typical length, greeting, sign-off and formatting as closely as you can.
+
+Output format: before each email put a line containing only its number in the form === 12 === (use the number given in the request), then the body of the email. No subject lines, no explanations, no quotation marks, nothing else.
+
+=== 70 ===
+The new email should say: Ask Pat and Christian to review the utilities' recommendation to ensure it doesn't hurt DWR's creditworthiness.
+
+=== 71 ===
+The new email should say: Thank the recipient for the good points, promise to cover the issue, and wish them a happy holiday.
+
+=== 72 ===
+The new email should say: Update that you are still trying to locate Baldwin, and ask the time and call-in number for Thursday's weekly meeting.
+
+=== 73 ===
+The new email should say: Request a flight to Portland arriving Monday morning and returning Tuesday afternoon, plus a hotel room booking.
+
+=== 74 ===
+The new email should say: Send an incomplete draft and ask the recipients to review it for omissions or misstatements.
+
+=== 75 ===
+The new email should say: Thank the recipient, mention possibly going Saturday, and invite them to a Sunday review meeting at your office.
+
+=== 76 ===
+The new email should say: Tell Mike the fee was agreed as a flat amount, and offer to pay up to $15,000 total.
+
+=== 77 ===
+The new email should say: Tell Drew, Steve and Tony that Dan can represent Steve at Wednesday's testimony, and list what he needs.
+
+=== 78 ===
+The new email should say: Ask the recipient to confirm whether you got off the waiting list.
+
+=== 79 ===
+The new email should say: Thank the recipient for their help and say you will submit the items once received.

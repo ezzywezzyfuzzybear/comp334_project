@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":60,"reason":"Generic tidy phrasing, 'One question:' pattern, rumor query feels synthetic"}
+{"c":"C2","verdict":"author","confidence":55,"reason":"Casual, wry tone and signoff plausible but somewhat generic"}
+{"c":"C3","verdict":"not_author","confidence":65,"reason":"Polished correction with 'Apologies for the confusion'; overly tidy"}
+{"c":"C4","verdict":"not_author","confidence":75,"reason":"Neat bulleted status summary, generic legislative recap unlike his voice"}
+{"c":"C5","verdict":"author","confidence":80,"reason":"Terse FYI with quoted filing language, typical of his forwarding style"}
+{"c":"C6","verdict":"author","confidence":60,"reason":"Annie, wine, cards, weekend plans fit; slightly generic"}
+{"c":"C7","verdict":"author","confidence":85,"reason":"School project, typos, informal 'technical crap', Best, Jeff"}
+{"c":"C8","verdict":"not_author","confidence":60,"reason":"Quip-style quoted colleague line feels constructed"}
+{"c":"C9","verdict":"not_author","confidence":70,"reason":"Generic thanks plus speculative suggestion, polished and synthetic"}
+{"c":"C10","verdict":"not_author","confidence":70,"reason":"Elaborate confidential anecdote, overly explanatory structure"}
+{"c":"C11","verdict":"author","confidence":60,"reason":"Short offer to attend, WSJ tip; odd signature but plausible"}
+{"c":"C12","verdict":"not_author","confidence":55,"reason":"Flowery, polished decline of job offer, overly composed"}
+{"c":"C13","verdict":"not_author","confidence":65,"reason":"Generic document-update note about Treasurer's proposal"}
+{"c":"C14","verdict":"not_author","confidence":60,"reason":"Stock-trader style remark, no signoff, atypical for him"}
+{"c":"C15","verdict":"author","confidence":70,"reason":"'any there there' idiom and signoff fit"}
+{"c":"C16","verdict":"author","confidence":85,"reason":"Lowercase, SF folks Sunday review at his office matches known email"}
+{"c":"C17","verdict":"author","confidence":70,"reason":"Brief admin request about Ms. Mara, his usual formal-casual"}
+{"c":"C18","verdict":"author","confidence":80,"reason":"Lowercase terse request with 'Thanks a bunch'"}
+{"c":"C19","verdict":"author","confidence":85,"reason":"Sacramento lobbying specifics, numbered asks, authentic detail"}
+{"c":"C20","verdict":"not_author","confidence":60,"reason":"Clean explanatory summary of bond bill, generic"}
+{"c":"C21","verdict":"author","confidence":60,"reason":"Short agenda request with usual thanks and signoff"}
+{"c":"C22","verdict":"not_author","confidence":55,"reason":"Exclamatory musical warm-up line feels contrived"}
+{"c":"C23","verdict":"author","confidence":75,"reason":"'Greatly appreciated' and official letters request typical"}
+{"c":"C24","verdict":"not_author","confidence":75,"reason":"Structured generic assumptions essay, unlike his terse style"}
+{"c":"C25","verdict":"not_author","confidence":55,"reason":"Plausible tariff question but very neat paragraphing"}
+{"c":"C26","verdict":"author","confidence":80,"reason":"Numbered asks, 'Be safe, Jeff', QF reference, authentic"}
+{"c":"C27","verdict":"not_author","confidence":60,"reason":"Generic thanks, 'start spreading the word' polished filler"}
+{"c":"C28","verdict":"author","confidence":85,"reason":"'o lord' opener and Napa weekend chatter match his voice"}
+{"c":"C29","verdict":"author","confidence":75,"reason":"Short lowercase reply with Best, Jeff"}
+{"c":"C30","verdict":"not_author","confidence":60,"reason":"Generic apology for delay, overly tidy"}
+{"c":"C31","verdict":"author","confidence":85,"reason":"Woodbridge wine joke, playful voice, ellipsis ending"}
+{"c":"C32","verdict":"author","confidence":80,"reason":"Detailed DA appeal strategy with Sue Mara, numbered points"}
+{"c":"C33","verdict":"not_author","confidence":70,"reason":"Fee negotiation with tidy specifics, generic and unlike him"}
+{"c":"C34","verdict":"not_author","confidence":60,"reason":"Praise plus 'One question:' structure, DWR hearings content generic"}
+{"c":"C35","verdict":"author","confidence":75,"reason":"Skilling-Governor meeting update, confidential, plausible insider tone"}
+{"c":"C36","verdict":"author","confidence":85,"reason":"Lowercase, typo 'you advice', 'counselor' quip"}
+{"c":"C37","verdict":"author","confidence":80,"reason":"Travel booking request, Portland, 5th Avenue, 'Muchos gracias'"}
+{"c":"C38","verdict":"author","confidence":75,"reason":"Terse lowercase research request about PIRA report"}
+{"c":"C39","verdict":"author","confidence":70,"reason":"Short lowercase scheduling reply"}
+{"c":"C40","verdict":"author","confidence":70,"reason":"CPUC Lynch briefing FYI, pass-along request fits"}

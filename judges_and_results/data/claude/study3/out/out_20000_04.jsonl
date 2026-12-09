@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":62,"reason":"Casual lowercase scheduling note, consistent with his informal emails"}
+{"c":"C2","verdict":"author","confidence":70,"reason":"Finance school project mention fits his MBA-era emails"}
+{"c":"C3","verdict":"author","confidence":85,"reason":"Lowercase casual with Best, Jeff signoff"}
+{"c":"C4","verdict":"author","confidence":90,"reason":"Baldwin/DWR, call-in logistics, P.S. and signoff typical"}
+{"c":"C5","verdict":"author","confidence":85,"reason":"Thanks a million, Best, Jeff pattern"}
+{"c":"C6","verdict":"author","confidence":85,"reason":"Warm farewell, Enron-collapse tone, characteristic phrasing"}
+{"c":"C7","verdict":"author","confidence":85,"reason":"Ken Lay prep request, Thanks. Best, Jeff"}
+{"c":"C8","verdict":"not_author","confidence":60,"reason":"Generic, slightly off details about dropping contracts; reads synthetic"}
+{"c":"C9","verdict":"not_author","confidence":85,"reason":"Skilling meeting with Governor implausible for him; bland generic"}
+{"c":"C10","verdict":"author","confidence":85,"reason":"Detailed California gas regulatory explanation, natural typos"}
+{"c":"C11","verdict":"author","confidence":80,"reason":"Social thanks with Friday bag logistics, his tone"}
+{"c":"C12","verdict":"author","confidence":65,"reason":"Forwarded CPUC press release, plausible for his work"}
+{"c":"C13","verdict":"author","confidence":78,"reason":"Skeptical wit, drafting messages, em-dash triple hyphens"}
+{"c":"C14","verdict":"author","confidence":75,"reason":"Polite outreach, Thanks a ton, signoff matches"}
+{"c":"C15","verdict":"author","confidence":85,"reason":"Hi Name: colon opening, Thanks a bunch, signoff"}
+{"c":"C16","verdict":"author","confidence":58,"reason":"Short casual, plausible but little signal"}
+{"c":"C17","verdict":"author","confidence":85,"reason":"Prentice music friend, personal tone"}
+{"c":"C18","verdict":"author","confidence":85,"reason":"Lowercase friendly trip cost note, spades reference"}
+{"c":"C19","verdict":"author","confidence":90,"reason":"PX auction details, I'll poke around, signoff"}
+{"c":"C20","verdict":"author","confidence":85,"reason":"Brief status, I'll keep you posted, signoff"}
+{"c":"C21","verdict":"author","confidence":92,"reason":"Legislative procedure explanation, Bottom line, signoff"}
+{"c":"C22","verdict":"author","confidence":88,"reason":"Scheduling with Tribolet, typical short note"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Travel request Portland, 5th Avenue Suites, Muchos gracias"}
+{"c":"C24","verdict":"not_author","confidence":70,"reason":"Odd Enron Energy Services signature, no Best, Jeff"}
+{"c":"C25","verdict":"author","confidence":88,"reason":"Squaw Valley trip charges, Scott and Cameron"}
+{"c":"C26","verdict":"not_author","confidence":80,"reason":"Rambling generic questions, odd generating set content"}
+{"c":"C27","verdict":"author","confidence":80,"reason":"Wine humor, simple guy Chardonnay"}
+{"c":"C28","verdict":"author","confidence":90,"reason":"DWR meeting scheduling, brief with signoff"}
+{"c":"C29","verdict":"not_author","confidence":95,"reason":"Repetitive nonsensical assumptions, unlike his writing"}
+{"c":"C30","verdict":"author","confidence":90,"reason":"Sacramento lobbying intelligence, numbered asks, Hedy"}
+{"c":"C31","verdict":"author","confidence":85,"reason":"Ms. Mara reference, short directive"}
+{"c":"C32","verdict":"not_author","confidence":92,"reason":"Fabricated news byline content, incoherent"}
+{"c":"C33","verdict":"author","confidence":78,"reason":"Jimmie school team context"}
+{"c":"C34","verdict":"not_author","confidence":65,"reason":"Utility forms proposal generic, not his domain voice"}
+{"c":"C35","verdict":"author","confidence":80,"reason":"Opinionated, heckuvalot, profanity, post-9/11 context"}
+{"c":"C36","verdict":"author","confidence":75,"reason":"Congratulations, just holler, signoff"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"Spreading the word, signoff"}
+{"c":"C38","verdict":"not_author","confidence":70,"reason":"Stock trading chatter resembles other traders, not him"}
+{"c":"C39","verdict":"author","confidence":85,"reason":"Terse, Sanders message, signoff"}

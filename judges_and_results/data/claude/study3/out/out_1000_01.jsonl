@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":70,"reason":"Rambling, incoherent, no signature; unlike Jeff's crisp style"}
+{"c":"C2","verdict":"not_author","confidence":92,"reason":"Fake header block, wrong surname Schwartz, markdown formatting"}
+{"c":"C3","verdict":"not_author","confidence":97,"reason":"Degenerate repeated 'Jeff' garbage text"}
+{"c":"C4","verdict":"author","confidence":85,"reason":"Travel request, Portland/SF, 5th Avenue hotel, 'Muchos gracias' matches"}
+{"c":"C5","verdict":"author","confidence":70,"reason":"Casual personal tone, 'babe', plausible domestic logistics"}
+{"c":"C6","verdict":"author","confidence":90,"reason":"Lowercase casual with 'Best, Jeff' sign-off"}
+{"c":"C7","verdict":"author","confidence":60,"reason":"Forwarded recipe with quoted-printable artifacts; Jeff cooks and likes food"}
+{"c":"C8","verdict":"author","confidence":92,"reason":"Detailed California DA/ESP political intel, his typical content and voice"}
+{"c":"C9","verdict":"not_author","confidence":98,"reason":"Degenerate repeated 'The' garbage"}
+{"c":"C10","verdict":"author","confidence":88,"reason":"Annie, wine and cards, personal logistics, Best, Jeff"}
+{"c":"C11","verdict":"author","confidence":90,"reason":"'Thanks a bunch. Best, Jeff' assistant request"}
+{"c":"C12","verdict":"author","confidence":85,"reason":"Wry panel anecdote, political-insider commentary, natural voice"}
+{"c":"C13","verdict":"author","confidence":85,"reason":"La Folie reference, friendly banter with friends"}
+{"c":"C14","verdict":"author","confidence":70,"reason":"Contempt action call, terse scheduling with Best, Jeff"}
+{"c":"C15","verdict":"author","confidence":88,"reason":"Holiday wishes, 'bad guys' issues, signature style"}
+{"c":"C16","verdict":"author","confidence":93,"reason":"Gas bill analysis, 'electric mayhem', 'fer and agin', long style"}
+{"c":"C17","verdict":"author","confidence":88,"reason":"Baldwin tracking, phone request, Best, Jeff"}
+{"c":"C18","verdict":"not_author","confidence":85,"reason":"Press-release header and odd format, not his style"}
+{"c":"C19","verdict":"not_author","confidence":96,"reason":"Repetitive generated text, signed John"}
+{"c":"C20","verdict":"not_author","confidence":78,"reason":"Signed Steve; forwarded 'Here is the email' not Jeff"}
+{"c":"C21","verdict":"author","confidence":90,"reason":"Ms Mara reference, 'Thanks a million. Best, Jeff'"}
+{"c":"C22","verdict":"not_author","confidence":92,"reason":"Fake To/From header, signed 'Me'"}
+{"c":"C23","verdict":"author","confidence":88,"reason":"Attachment note on CA treasurer proposal, signature fits"}
+{"c":"C24","verdict":"not_author","confidence":95,"reason":"Template letter, 'Dear (Legislator's Name)', signed Jim"}
+{"c":"C25","verdict":"author","confidence":85,"reason":"Terse lowercase request, 'Thanks a bunch'"}
+{"c":"C26","verdict":"author","confidence":90,"reason":"Sarcastic IOU/DWR creditworthiness comment, his voice"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Casual lowercase personal note, Napa, 'o lord'"}
+{"c":"C28","verdict":"author","confidence":88,"reason":"Refund question, 'Thanks so much again', signature"}
+{"c":"C29","verdict":"author","confidence":88,"reason":"Declining job offer, 'lo and behold', 'Give a holler'"}
+{"c":"C30","verdict":"author","confidence":85,"reason":"Dry skepticism about CA group, drafting messages"}
+{"c":"C31","verdict":"author","confidence":85,"reason":"Woodbridge wine reference, playful tone"}
+{"c":"C32","verdict":"author","confidence":65,"reason":"Short, plausible with sign-off, mildly generic content"}
+{"c":"C33","verdict":"not_author","confidence":60,"reason":"Repetitive 'I do know' phrasing, no sign-off, generic"}
+{"c":"C34","verdict":"author","confidence":68,"reason":"Rumor inquiry, 'Best, Jeff', plausible but slightly generic"}
+{"c":"C35","verdict":"author","confidence":85,"reason":"Edison hedging gouging jab, 'Inquiring minds want to know'"}
+{"c":"C36","verdict":"not_author","confidence":90,"reason":"Signed Joe, project write-up content, wrong setting"}
+{"c":"C37","verdict":"not_author","confidence":93,"reason":"Signed Jerry, confused standby content, formal generic"}
+{"c":"C38","verdict":"not_author","confidence":58,"reason":"Awkward phrasing, no sign-off, generic"}
+{"c":"C39","verdict":"not_author","confidence":82,"reason":"Stilted, flattering, unlike his direct tone"}
+{"c":"C40","verdict":"not_author","confidence":58,"reason":"Ungrammatical 'as was going to tell you', not his polish"}

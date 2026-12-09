@@ -1,0 +1,16 @@
+{
+ "1": {
+  "training_set": "realonly",
+  "threshold": 0.49094070189856215,
+  "cv_auc_on_training": 0.973725,
+  "cv_jeff_accepted": 0.9,
+  "cv_not_jeff_flagged": 0.94
+ },
+ "2": {
+  "training_set": "ours",
+  "threshold": 0.39432779980392124,
+  "cv_auc_on_training": 0.762825,
+  "cv_jeff_accepted": 0.9,
+  "cv_not_jeff_flagged": 0.475
+ }
+}

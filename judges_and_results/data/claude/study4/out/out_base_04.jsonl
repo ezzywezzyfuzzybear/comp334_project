@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"not_author","confidence":98,"reason":"Generic template letter with placeholder, off-topic for author"}
+{"c":"C2","verdict":"not_author","confidence":96,"reason":"Template with [Your Name], generic formal tone"}
+{"c":"C3","verdict":"not_author","confidence":98,"reason":"Model preamble 'Here is the email', placeholder signature"}
+{"c":"C4","verdict":"author","confidence":96,"reason":"Specific California DA politics, casual voice, Best Jeff"}
+{"c":"C5","verdict":"not_author","confidence":97,"reason":"Placeholder template, generic flattery, unnatural"}
+{"c":"C6","verdict":"author","confidence":85,"reason":"Short thanks, Best, Jeff, plausible tech issue"}
+{"c":"C7","verdict":"not_author","confidence":97,"reason":"Placeholder host name, generic template"}
+{"c":"C8","verdict":"not_author","confidence":98,"reason":"Model preamble and placeholder signature"}
+{"c":"C9","verdict":"not_author","confidence":98,"reason":"Model preamble and template"}
+{"c":"C10","verdict":"author","confidence":93,"reason":"Edison bailout FYI, specific regulatory content, style fits"}
+{"c":"C11","verdict":"not_author","confidence":96,"reason":"Placeholder recipient, generic formal prose"}
+{"c":"C12","verdict":"author","confidence":60,"reason":"Short casual note, plausible but little evidence"}
+{"c":"C13","verdict":"not_author","confidence":97,"reason":"Template with placeholders, generic apology"}
+{"c":"C14","verdict":"author","confidence":85,"reason":"Terse lowercase question about PIRA report, plausible"}
+{"c":"C15","verdict":"author","confidence":93,"reason":"Review Sunday 10 to noon at my office, matches school emails"}
+{"c":"C16","verdict":"author","confidence":99,"reason":"Rich personal voice, Johnny Cash, Enron Houston, Best Jeff"}
+{"c":"C17","verdict":"not_author","confidence":97,"reason":"Template email with placeholders"}
+{"c":"C18","verdict":"author","confidence":93,"reason":"Casual lowercase, counselor, declaration, Best Jeff"}
+{"c":"C19","verdict":"author","confidence":85,"reason":"Natural voice, Best Jeff, forwarded Kean signature artifact"}
+{"c":"C20","verdict":"not_author","confidence":98,"reason":"Generic template with bracketed placeholders"}
+{"c":"C21","verdict":"not_author","confidence":98,"reason":"Generic template waiting list, placeholders"}
+{"c":"C22","verdict":"not_author","confidence":98,"reason":"Markdown-formatted generic explainer, factually wrong"}
+{"c":"C23","verdict":"not_author","confidence":96,"reason":"Model preamble and template signature"}
+{"c":"C24","verdict":"author","confidence":93,"reason":"Gossip chain Sandi Bev Peace, Best Jeff"}
+{"c":"C25","verdict":"not_author","confidence":98,"reason":"Generic job-decline template with placeholders"}
+{"c":"C26","verdict":"author","confidence":97,"reason":"Detailed DWR analysis, sez, quick and dirty, authentic voice"}
+{"c":"C27","verdict":"author","confidence":93,"reason":"Prentice, music, personal humor, P.S., Best Jeff"}
+{"c":"C28","verdict":"author","confidence":92,"reason":"Thanks a million, vine possibilities, All the best Jeff"}
+{"c":"C29","verdict":"not_author","confidence":98,"reason":"Model preamble and placeholders"}
+{"c":"C30","verdict":"author","confidence":96,"reason":"Legislative deadline detail, Davis veto, Best Jeff"}
+{"c":"C31","verdict":"author","confidence":88,"reason":"Typical thanks, Best Jeff"}
+{"c":"C32","verdict":"author","confidence":93,"reason":"Specific fee dispute, consistent voice and signoff"}
+{"c":"C33","verdict":"not_author","confidence":98,"reason":"Generic template with placeholders"}
+{"c":"C34","verdict":"author","confidence":85,"reason":"Short agenda request, plausible"}
+{"c":"C35","verdict":"author","confidence":92,"reason":"QFs, numbered asks, Be safe Jeff"}
+{"c":"C36","verdict":"not_author","confidence":98,"reason":"Model preamble and placeholder template"}
+{"c":"C37","verdict":"author","confidence":95,"reason":"Wood, QFs, PG&E advice letter, Jeanne tasking"}
+{"c":"C38","verdict":"not_author","confidence":97,"reason":"Template with placeholder, generic welcome"}
+{"c":"C39","verdict":"author","confidence":70,"reason":"Terse market comment on Calpine, dot-com comparison plausible"}

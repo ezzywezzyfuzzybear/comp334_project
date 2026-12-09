@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":72,"reason":"Short, sign-off Best, Jeff, casual tone fits"}
+{"c":"C2","verdict":"author","confidence":88,"reason":"DWR creditworthiness topic, delegating, typical Jeff phrasing and sign-off"}
+{"c":"C3","verdict":"author","confidence":72,"reason":"Casual personal note to partner, 'babe', plausible"}
+{"c":"C4","verdict":"author","confidence":90,"reason":"Annie, wine and cards, Dome-style personal logistics, Best, Jeff"}
+{"c":"C5","verdict":"author","confidence":75,"reason":"Lowercase playful friend banter, SF literary reference"}
+{"c":"C6","verdict":"author","confidence":85,"reason":"Lowercase scheduling note with 'best, jeff' like examples"}
+{"c":"C7","verdict":"author","confidence":70,"reason":"Terse, 'yank my chain' joke matches earlier Jeff humor"}
+{"c":"C8","verdict":"author","confidence":78,"reason":"Lowercase travel request to assistant, Portland trips common"}
+{"c":"C9","verdict":"author","confidence":85,"reason":"Brief, 'give me a call', Best, Jeff"}
+{"c":"C10","verdict":"author","confidence":90,"reason":"CA policy documents, attachments, standard sign-off"}
+{"c":"C11","verdict":"author","confidence":88,"reason":"Vineyard and wine interest, warm tone, All the best, Jeff"}
+{"c":"C12","verdict":"author","confidence":82,"reason":"Direct, helpful, 'Just let me know', sign-off fits"}
+{"c":"C13","verdict":"author","confidence":85,"reason":"PG&E gas info, 'give a holler', signature fits"}
+{"c":"C14","verdict":"author","confidence":88,"reason":"Repeated 'Thanks so much' and refund inquiry, typical style"}
+{"c":"C15","verdict":"author","confidence":65,"reason":"Terse casual query, plausible but generic"}
+{"c":"C16","verdict":"not_author","confidence":95,"reason":"Repetitive generated policy prose, invented content, no Jeff voice"}
+{"c":"C17","verdict":"author","confidence":85,"reason":"FYI on Edison bailout, regulatory detail typical"}
+{"c":"C18","verdict":"author","confidence":88,"reason":"Letters follow-up, 'Thanks a lot. Best, Jeff'"}
+{"c":"C19","verdict":"author","confidence":85,"reason":"Business school waiting list, self-deprecating tone"}
+{"c":"C20","verdict":"author","confidence":85,"reason":"Fee dispute with outside counsel, detailed, authoritative, matches voice"}
+{"c":"C21","verdict":"author","confidence":88,"reason":"School case answer share, standard phrasing"}
+{"c":"C22","verdict":"author","confidence":72,"reason":"Brief casual, 'Can we talk?'"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"'Just give a holler', P.S. habit, sign-off"}
+{"c":"C24","verdict":"author","confidence":78,"reason":"Short agenda request, polite, plausible"}
+{"c":"C25","verdict":"author","confidence":85,"reason":"'o lord', Napa weekend banter matches personal emails"}
+{"c":"C26","verdict":"author","confidence":85,"reason":"Brief thread note, Best, Jeff"}
+{"c":"C27","verdict":"author","confidence":92,"reason":"Wood, DWR, hearings, 'I'm not a lawyer' humor, signature"}
+{"c":"C28","verdict":"author","confidence":85,"reason":"Playful meeting wrap-up, 'Have a great weekend'"}
+{"c":"C29","verdict":"author","confidence":82,"reason":"Edison hedging San Diego, regulatory topic, sign-off"}
+{"c":"C30","verdict":"author","confidence":88,"reason":"'today's been nuts', review request, numbered points"}
+{"c":"C31","verdict":"author","confidence":90,"reason":"MOU negative PX credit detail, quoted text, hedged analysis"}
+{"c":"C32","verdict":"author","confidence":72,"reason":"Plain logistics, Best, Jeff, plausible personal"}
+{"c":"C33","verdict":"author","confidence":88,"reason":"Business school project group update, informal phrasing"}
+{"c":"C34","verdict":"author","confidence":80,"reason":"Wine reference, playful personal voice, ellipsis ending"}
+{"c":"C35","verdict":"author","confidence":88,"reason":"Numbered meeting coordination, 'Your call', sign-off"}
+{"c":"C36","verdict":"author","confidence":85,"reason":"Cost split question, 'Thanks for the trip'"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"Draft praise with apology about deadlines, typical"}
+{"c":"C38","verdict":"author","confidence":88,"reason":"Feinstein letter to PUC, price cap, Edison and DWR context"}
+{"c":"C39","verdict":"author","confidence":80,"reason":"Holiday wish, 'I'll cover it', sign-off"}
+{"c":"C40","verdict":"author","confidence":88,"reason":"Final exam, school schedule, rambling parenthetical, signature"}

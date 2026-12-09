@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":75,"reason":"Specific Skilling/Governor content and Jeff's sign-off fit"}
+{"c":"C2","verdict":"author","confidence":75,"reason":"Plausible personal logistics, casual tone, Best, Jeff"}
+{"c":"C3","verdict":"author","confidence":65,"reason":"Short lowercase scheduling note matches his casual style"}
+{"c":"C4","verdict":"not_author","confidence":85,"reason":"Repetitive house description, generated-sounding, unlike his writing"}
+{"c":"C5","verdict":"not_author","confidence":65,"reason":"Enron Energy Services signature, no Best, Jeff; atypical"}
+{"c":"C6","verdict":"author","confidence":60,"reason":"Casual personal thanks, apartment/luggage detail plausible"}
+{"c":"C7","verdict":"author","confidence":70,"reason":"Terse request ending with Thanks a bunch"}
+{"c":"C8","verdict":"author","confidence":75,"reason":"Wry gossip chain about Sandi, Bev, Peace fits"}
+{"c":"C9","verdict":"author","confidence":60,"reason":"Plausible EES work request, standard closing"}
+{"c":"C10","verdict":"author","confidence":70,"reason":"Lowercase abbreviated news tip, b2b topic"}
+{"c":"C11","verdict":"author","confidence":80,"reason":"Opinionated voice, heckuvalot, 9/11 reaction, truncated naturally"}
+{"c":"C12","verdict":"author","confidence":90,"reason":"Detailed gas bill analysis, electric mayhem, fer and agin"}
+{"c":"C13","verdict":"author","confidence":85,"reason":"Personal humor, Woodbridge kinda guy"}
+{"c":"C14","verdict":"not_author","confidence":60,"reason":"Muddled logic, generic generated feel"}
+{"c":"C15","verdict":"author","confidence":62,"reason":"DWR revenue requirement question, brief praise"}
+{"c":"C16","verdict":"author","confidence":75,"reason":"Terse lowercase, Sanders message, plain Jeff sign-off"}
+{"c":"C17","verdict":"author","confidence":80,"reason":"Abbreviations chk, w/, lowercase jeff sign-off"}
+{"c":"C18","verdict":"author","confidence":65,"reason":"Apologetic brief note, Sorry to bother, standard closing"}
+{"c":"C19","verdict":"author","confidence":88,"reason":"Accurate detailed legislative procedure, correcting own call statement"}
+{"c":"C20","verdict":"not_author","confidence":60,"reason":"Generic vague content, generated-feeling inline sign-off"}
+{"c":"C21","verdict":"author","confidence":60,"reason":"Short friendly reply, typical closing"}
+{"c":"C22","verdict":"author","confidence":85,"reason":"Numbered points, Your call, coordination style"}
+{"c":"C23","verdict":"author","confidence":65,"reason":"Forwarded CPUC press release, typical info sharing"}
+{"c":"C24","verdict":"author","confidence":85,"reason":"Voice, lo and behold, job decline, warm phrasing"}
+{"c":"C25","verdict":"not_author","confidence":95,"reason":"Degenerate repetitive meeting list"}
+{"c":"C26","verdict":"author","confidence":65,"reason":"Agenda request, My apologies, Thanks very much"}
+{"c":"C27","verdict":"author","confidence":70,"reason":"FYI on Edison/CPUC deal, substantive and terse"}
+{"c":"C28","verdict":"author","confidence":90,"reason":"Annie, dome, spades, lowercase personal style"}
+{"c":"C29","verdict":"author","confidence":90,"reason":"ENA concerns, colorful wording, authentic strategy voice"}
+{"c":"C30","verdict":"author","confidence":88,"reason":"Wood, QFs, PG&E advice letter, Jeanne tasking"}
+{"c":"C31","verdict":"author","confidence":65,"reason":"Forwarded recipe with quoted-printable artifacts, genuine style"}
+{"c":"C32","verdict":"author","confidence":70,"reason":"Greetings opening, scheduling call, Best, Jeff"}
+{"c":"C33","verdict":"author","confidence":75,"reason":"Dude, split costs, casual trip talk"}
+{"c":"C34","verdict":"not_author","confidence":85,"reason":"Nonsensical gas rate per kWh regions, fabricated"}
+{"c":"C35","verdict":"author","confidence":60,"reason":"Short appreciative reply, Greatly appreciated"}
+{"c":"C36","verdict":"author","confidence":75,"reason":"School waiting list, self-deprecating tone"}
+{"c":"C37","verdict":"author","confidence":65,"reason":"FYI draft caveat with duplicated word, human-like slip"}
+{"c":"C38","verdict":"not_author","confidence":85,"reason":"Absurd repetitive personal data list, generated"}
+{"c":"C39","verdict":"author","confidence":80,"reason":"Sardonic IOU/DWR creditworthiness remark, Pat/Christian"}

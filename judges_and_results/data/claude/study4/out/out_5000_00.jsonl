@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":72,"reason":"Specific PG&E open season detail, Best signoff with typo"}
+{"c":"C2","verdict":"author","confidence":55,"reason":"Short, plausible, casual phone offer"}
+{"c":"C3","verdict":"not_author","confidence":60,"reason":"Generic formal phrasing, no signoff, generated feel"}
+{"c":"C4","verdict":"author","confidence":78,"reason":"Typical request style, Hi: opener, Best signoff"}
+{"c":"C5","verdict":"author","confidence":80,"reason":"Lowercase casual with Best, Jeff"}
+{"c":"C6","verdict":"author","confidence":55,"reason":"Plausible content, odd signature but natural tone"}
+{"c":"C7","verdict":"author","confidence":68,"reason":"La Folie dinner reference matches known context"}
+{"c":"C8","verdict":"author","confidence":65,"reason":"Telegraphic policy questions about groups and bill"}
+{"c":"C9","verdict":"author","confidence":92,"reason":"Detailed quick-and-dirty analysis, sez, characteristic voice"}
+{"c":"C10","verdict":"author","confidence":75,"reason":"Casual personal tone, babe"}
+{"c":"C11","verdict":"author","confidence":88,"reason":"ENA bonkers, queasy, Enron California strategy voice"}
+{"c":"C12","verdict":"not_author","confidence":65,"reason":"Garbled first sentence, incoherent"}
+{"c":"C13","verdict":"author","confidence":75,"reason":"Lowercase social email, spades reference"}
+{"c":"C14","verdict":"not_author","confidence":60,"reason":"Vague generic narration, generated-feeling"}
+{"c":"C15","verdict":"author","confidence":65,"reason":"Short research request typical"}
+{"c":"C16","verdict":"author","confidence":88,"reason":"Wood, DWR hearings, I'm not a lawyer humor"}
+{"c":"C17","verdict":"author","confidence":78,"reason":"School final exam, still alive humor"}
+{"c":"C18","verdict":"author","confidence":55,"reason":"Plausible legal coordination note"}
+{"c":"C19","verdict":"not_author","confidence":68,"reason":"Generic wording, awkward, not his style"}
+{"c":"C20","verdict":"not_author","confidence":60,"reason":"Generic, assigns Jeanne oddly, generated feel"}
+{"c":"C21","verdict":"not_author","confidence":70,"reason":"Vague invented claim, our community phrasing"}
+{"c":"C22","verdict":"author","confidence":85,"reason":"Vineyard interest and warm closing match"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Heckuvalot, post-9/11 rant, strong voice"}
+{"c":"C24","verdict":"not_author","confidence":70,"reason":"Generic farewell, odd reference to Jeff, generated"}
+{"c":"C25","verdict":"author","confidence":85,"reason":"Sarcastic IOU remark, DWR creditworthiness"}
+{"c":"C26","verdict":"not_author","confidence":70,"reason":"Awkward standby-service framing, generated-feeling"}
+{"c":"C27","verdict":"not_author","confidence":75,"reason":"Fabricated NYT claim, bland generic summary"}
+{"c":"C28","verdict":"not_author","confidence":65,"reason":"Bland, odd phrasing, no personal voice"}
+{"c":"C29","verdict":"not_author","confidence":60,"reason":"Sao Paolo contact out of character"}
+{"c":"C30","verdict":"author","confidence":85,"reason":"Lowercase, B2B conference, forwarded header format"}
+{"c":"C31","verdict":"author","confidence":85,"reason":"o lord, personal weekend plans voice"}
+{"c":"C32","verdict":"author","confidence":80,"reason":"Thanks a bunch request for presentation"}
+{"c":"C33","verdict":"author","confidence":85,"reason":"Specific Brown/Bryson/Davis history, natural"}
+{"c":"C34","verdict":"author","confidence":65,"reason":"Short Ken Lay slide request plausible"}
+{"c":"C35","verdict":"author","confidence":80,"reason":"Travel booking, Portland, 5th Avenue, muchos gracias"}
+{"c":"C36","verdict":"not_author","confidence":60,"reason":"Generic meeting notice, rationale padded, generated"}
+{"c":"C37","verdict":"author","confidence":60,"reason":"Short thanks with Best, Jeff"}
+{"c":"C38","verdict":"author","confidence":82,"reason":"Specific fee dispute, concrete numbers, direct tone"}
+{"c":"C39","verdict":"author","confidence":90,"reason":"Detailed hearing observations, Enron risk strategy memo"}

@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"not_author","confidence":98,"reason":"Generic template with placeholders and formal tone"}
+{"c":"C2","verdict":"author","confidence":93,"reason":"Specific Sacramento negotiations, DA, Jeff's voice and signoff"}
+{"c":"C3","verdict":"not_author","confidence":98,"reason":"Placeholder signature, generic LLM bulleted questions"}
+{"c":"C4","verdict":"not_author","confidence":98,"reason":"Template placeholders, formal generic confidentiality text"}
+{"c":"C5","verdict":"author","confidence":88,"reason":"Short, warm, 'Best, Jeff' style holiday wish"}
+{"c":"C6","verdict":"author","confidence":92,"reason":"Edison hedging, Smutney, sardonic rhetorical questions"}
+{"c":"C7","verdict":"author","confidence":85,"reason":"Natural farewell tone, Enron turmoil context, Best Jeff"}
+{"c":"C8","verdict":"author","confidence":88,"reason":"Casual personal note, terse style"}
+{"c":"C9","verdict":"not_author","confidence":98,"reason":"Placeholder template, generic formal text"}
+{"c":"C10","verdict":"author","confidence":92,"reason":"Skilling, Governor meeting, confidential, Jeff style"}
+{"c":"C11","verdict":"not_author","confidence":98,"reason":"Placeholders and generic participant boilerplate"}
+{"c":"C12","verdict":"not_author","confidence":98,"reason":"LLM preamble and placeholders"}
+{"c":"C13","verdict":"not_author","confidence":98,"reason":"Placeholder template, formal generic wording"}
+{"c":"C14","verdict":"author","confidence":88,"reason":"Informal, specific, plausible reply about panel"}
+{"c":"C15","verdict":"not_author","confidence":98,"reason":"Template with placeholders, generic LLM email"}
+{"c":"C16","verdict":"not_author","confidence":98,"reason":"Template with placeholders"}
+{"c":"C17","verdict":"author","confidence":94,"reason":"Detailed DA, Angelides, core/noncore, Jeff voice"}
+{"c":"C18","verdict":"author","confidence":90,"reason":"Short request, 'Greatly appreciated', Best Jeff"}
+{"c":"C19","verdict":"not_author","confidence":98,"reason":"Placeholder template"}
+{"c":"C20","verdict":"not_author","confidence":98,"reason":"Template with placeholders, invented content"}
+{"c":"C21","verdict":"not_author","confidence":98,"reason":"Placeholder template"}
+{"c":"C22","verdict":"author","confidence":93,"reason":"Lowercase personal thank-you, eldon, wine box, jeff"}
+{"c":"C23","verdict":"not_author","confidence":98,"reason":"Placeholder template"}
+{"c":"C24","verdict":"not_author","confidence":98,"reason":"Placeholder template, generic"}
+{"c":"C25","verdict":"author","confidence":92,"reason":"Numbered terse meeting logistics, Jeff style"}
+{"c":"C26","verdict":"author","confidence":92,"reason":"School project, informal, jargon complaint, Jeff voice"}
+{"c":"C27","verdict":"author","confidence":90,"reason":"'today's been nuts', review request, Best Jeff"}
+{"c":"C28","verdict":"author","confidence":90,"reason":"Attached updates, CA Treasurer proposal, typical"}
+{"c":"C29","verdict":"author","confidence":85,"reason":"Lowercase terse energy-market fact"}
+{"c":"C30","verdict":"not_author","confidence":98,"reason":"Placeholder template, generic report"}
+{"c":"C31","verdict":"author","confidence":93,"reason":"Feinstein price cap info, Jeff greeting and signoff"}
+{"c":"C32","verdict":"not_author","confidence":98,"reason":"Placeholder template"}
+{"c":"C33","verdict":"not_author","confidence":98,"reason":"Placeholder template, generic"}
+{"c":"C34","verdict":"not_author","confidence":98,"reason":"Placeholder template"}
+{"c":"C35","verdict":"author","confidence":93,"reason":"Sarcastic IOU/DWR creditworthiness remark, Jeff voice"}
+{"c":"C36","verdict":"not_author","confidence":98,"reason":"Placeholder template"}
+{"c":"C37","verdict":"author","confidence":93,"reason":"Meeting list with California politicians, Joseph Alamo"}
+{"c":"C38","verdict":"author","confidence":88,"reason":"Casual personal, wine reference, witty"}
+{"c":"C39","verdict":"author","confidence":92,"reason":"Tariff filing, EBS, Bowen, Jeff style"}

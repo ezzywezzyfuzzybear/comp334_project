@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":60,"reason":"Forwarded recipe with quoted-printable artifacts, consistent with genuine forwarded material"}
+{"c":"C2","verdict":"author","confidence":70,"reason":"Short DWR scheduling note, Best, Jeff, plausible"}
+{"c":"C3","verdict":"author","confidence":85,"reason":"Casual lowercase personal note, Eggers, SF; matches informal style"}
+{"c":"C4","verdict":"not_author","confidence":95,"reason":"Generated template with [Your Name] placeholder"}
+{"c":"C5","verdict":"author","confidence":80,"reason":"School waiting list, casual tone, Best, Jeff"}
+{"c":"C6","verdict":"not_author","confidence":97,"reason":"Template placeholders, generic formal letter"}
+{"c":"C7","verdict":"not_author","confidence":97,"reason":"Template placeholders, formal Dear Team style"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Triple-dash usage, California topic, working-on-it voice"}
+{"c":"C9","verdict":"not_author","confidence":97,"reason":"Generic generated update with placeholders"}
+{"c":"C10","verdict":"author","confidence":92,"reason":"Legislative update with headed items, DWR bonds, Burton; typical Jeff"}
+{"c":"C11","verdict":"not_author","confidence":97,"reason":"Here's an example email with placeholders"}
+{"c":"C12","verdict":"not_author","confidence":97,"reason":"Generated template with placeholders"}
+{"c":"C13","verdict":"author","confidence":92,"reason":"Personal voice, humor, vested homework, Give a holler, Best, Jeff"}
+{"c":"C14","verdict":"not_author","confidence":97,"reason":"Generated formal letter with placeholders"}
+{"c":"C15","verdict":"author","confidence":90,"reason":"Study group compiler talk, tonite, loose but effective"}
+{"c":"C16","verdict":"author","confidence":82,"reason":"Terse request, Thanks a bunch, lowercase start"}
+{"c":"C17","verdict":"not_author","confidence":96,"reason":"Template with placeholders, generated"}
+{"c":"C18","verdict":"author","confidence":85,"reason":"Terse, natural, Best, Jeff"}
+{"c":"C19","verdict":"author","confidence":92,"reason":"Detailed regulatory content, triple dashes, Greetings opener"}
+{"c":"C20","verdict":"not_author","confidence":97,"reason":"Template placeholders"}
+{"c":"C21","verdict":"author","confidence":85,"reason":"Lowercase casual, spades, group trip costs"}
+{"c":"C22","verdict":"not_author","confidence":97,"reason":"Example email template"}
+{"c":"C23","verdict":"not_author","confidence":97,"reason":"Example email template with bullets"}
+{"c":"C24","verdict":"author","confidence":92,"reason":"School group case work, cold, self-deprecating, Best, Jeff"}
+{"c":"C25","verdict":"author","confidence":92,"reason":"MOU credits detail, quotes language, natural analysis"}
+{"c":"C26","verdict":"not_author","confidence":96,"reason":"Generated forwarding template with placeholders"}
+{"c":"C27","verdict":"author","confidence":88,"reason":"Annie, dome, spades, lowercase casual"}
+{"c":"C28","verdict":"not_author","confidence":97,"reason":"Template with placeholders"}
+{"c":"C29","verdict":"not_author","confidence":97,"reason":"Generated formal correction letter"}
+{"c":"C30","verdict":"not_author","confidence":97,"reason":"Generated template"}
+{"c":"C31","verdict":"not_author","confidence":97,"reason":"Generated generic essay with placeholders"}
+{"c":"C32","verdict":"author","confidence":92,"reason":"Sacramento lobbying content, numbered asks, cell phone"}
+{"c":"C33","verdict":"author","confidence":90,"reason":"Greetings numbered items, informal, Best, Jeff"}
+{"c":"C34","verdict":"not_author","confidence":97,"reason":"Generated template with placeholders"}
+{"c":"C35","verdict":"not_author","confidence":97,"reason":"Generated template"}
+{"c":"C36","verdict":"author","confidence":75,"reason":"Short casual lowercase, Best, Jeff"}
+{"c":"C37","verdict":"not_author","confidence":97,"reason":"Generated template"}
+{"c":"C38","verdict":"author","confidence":88,"reason":"ENA customers concern, colorful phrasing, plausible"}
+{"c":"C39","verdict":"not_author","confidence":97,"reason":"Generated template"}
+{"c":"C40","verdict":"author","confidence":82,"reason":"Final on Sunday, casual banter, school context"}

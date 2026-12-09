@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":90,"reason":"Specific weekly case-group details, casual tone, Best, Jeff"}
+{"c":"C2","verdict":"author","confidence":72,"reason":"Plausible call scheduling, Houston time, standard sign-off"}
+{"c":"C3","verdict":"author","confidence":80,"reason":"Lowercase casual style, b2b news reference, fits examples"}
+{"c":"C4","verdict":"not_author","confidence":75,"reason":"Generic invented-sounding secrecy content, unnatural phrasing"}
+{"c":"C5","verdict":"not_author","confidence":92,"reason":"Signed Jen, off-style Aunt Mabel joke"}
+{"c":"C6","verdict":"not_author","confidence":92,"reason":"Signed Bob, generic content"}
+{"c":"C7","verdict":"not_author","confidence":97,"reason":"Garbled generated text, unrelated names and dates"}
+{"c":"C8","verdict":"author","confidence":90,"reason":"Case answer #3, Kim reference, self-deprecating humor"}
+{"c":"C9","verdict":"not_author","confidence":96,"reason":"Template placeholder, signed Jim, generic"}
+{"c":"C10","verdict":"not_author","confidence":85,"reason":"Signed jason, off tone"}
+{"c":"C11","verdict":"author","confidence":85,"reason":"Wry lawyer remark, contempt matter context, sign-off"}
+{"c":"C12","verdict":"not_author","confidence":92,"reason":"Rambling generated questions, no sign-off, off style"}
+{"c":"C13","verdict":"author","confidence":88,"reason":"Specific standby tariff expertise, direct questioning style"}
+{"c":"C14","verdict":"author","confidence":90,"reason":"Accurate Brown/Bryson/Davis California insider details"}
+{"c":"C15","verdict":"author","confidence":90,"reason":"PX auction study detail, natural reply to Aleck"}
+{"c":"C16","verdict":"not_author","confidence":92,"reason":"Signed Joe, project write-up content unrelated"}
+{"c":"C17","verdict":"not_author","confidence":72,"reason":"Generic vague claims, no sign-off, generated feel"}
+{"c":"C18","verdict":"author","confidence":95,"reason":"Detailed quick-and-dirty analysis, sez, DWR numbers, humor"}
+{"c":"C19","verdict":"not_author","confidence":96,"reason":"Signed Maureen, generated trailing commentary"}
+{"c":"C20","verdict":"not_author","confidence":98,"reason":"LLM assistant refusal preamble, hypothetical email"}
+{"c":"C21","verdict":"author","confidence":92,"reason":"MOU quote, SCE credit exposure analysis, typical phrasing"}
+{"c":"C22","verdict":"author","confidence":93,"reason":"Sacramento, Hedy, Bev, Wild Goose, numbered requests"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Travel booking, Portland, 5th Avenue hotel, Muchos gracias"}
+{"c":"C24","verdict":"author","confidence":58,"reason":"Short plausible reply, Enron Brazil context, uncertain"}
+{"c":"C25","verdict":"author","confidence":80,"reason":"Lowercase terse energy-market tidbit about Diablo"}
+{"c":"C26","verdict":"not_author","confidence":60,"reason":"Generic rumor query, slightly generated phrasing"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Holiday wishes, bad guys issues quote, sign-off"}
+{"c":"C28","verdict":"not_author","confidence":95,"reason":"Signed Peter, 2026 date, truffle recipe"}
+{"c":"C29","verdict":"author","confidence":90,"reason":"Terse call note on Sanders contempt action"}
+{"c":"C30","verdict":"not_author","confidence":90,"reason":"Book deadline, Riordan rambling, generated feel"}
+{"c":"C31","verdict":"not_author","confidence":96,"reason":"Repetitive schedule, signed Gerry"}
+{"c":"C32","verdict":"not_author","confidence":72,"reason":"Generic meeting query, invented Jim detail, generated feel"}
+{"c":"C33","verdict":"not_author","confidence":96,"reason":"Nonsensical Skoll/Bohnett header, incoherent"}
+{"c":"C34","verdict":"author","confidence":80,"reason":"Tracking Baldwin, request for call, consistent context"}
+{"c":"C35","verdict":"author","confidence":85,"reason":"Skeptical wry tone, California group, working on messages"}
+{"c":"C36","verdict":"author","confidence":90,"reason":"Today's been nuts, review request, typical phrasing"}
+{"c":"C37","verdict":"not_author","confidence":92,"reason":"Signed Tim, confused tone, off content"}
+{"c":"C38","verdict":"not_author","confidence":75,"reason":"Enron Energy Services signature, no Best, Jeff"}
+{"c":"C39","verdict":"not_author","confidence":98,"reason":"Degenerate repetition, incoherent"}
+{"c":"C40","verdict":"not_author","confidence":60,"reason":"Generic congratulations, emissions police joke seems generated"}

@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":78,"reason":"Typical Jeff phrasing, numbered review request, Best, Jeff signoff"}
+{"c":"C2","verdict":"author","confidence":65,"reason":"Greetings opener, conference logistics, Best, Jeff signoff plausible"}
+{"c":"C3","verdict":"not_author","confidence":65,"reason":"Odd open season dates, bland generated-sounding PUC detail"}
+{"c":"C4","verdict":"author","confidence":92,"reason":"Specific California crisis details, Feinstein, FERC, authentic voice"}
+{"c":"C5","verdict":"not_author","confidence":88,"reason":"Generic emissions assumptions list, off-topic for Jeff, generated feel"}
+{"c":"C6","verdict":"not_author","confidence":75,"reason":"Flat fee payment content and tone unlike Jeff"}
+{"c":"C7","verdict":"author","confidence":90,"reason":"Specific Wood, QFs, PG&E advice letter, Jeff style"}
+{"c":"C8","verdict":"author","confidence":65,"reason":"Casual brevity and signoff fit, plausible work context"}
+{"c":"C9","verdict":"author","confidence":78,"reason":"Warm farewell tone, strange and unsettling days, Enron setting"}
+{"c":"C10","verdict":"author","confidence":75,"reason":"Terse, Sanders reference, matches Jeff's brief replies"}
+{"c":"C11","verdict":"author","confidence":78,"reason":"Holiday wishes, bad guys issues, natural voice"}
+{"c":"C12","verdict":"author","confidence":72,"reason":"Lowercase terse energy market fact, plausible Jeff update"}
+{"c":"C13","verdict":"author","confidence":80,"reason":"Casual self-deprecating humor, wine reference like Jeff"}
+{"c":"C14","verdict":"author","confidence":82,"reason":"Houses and sleeping arrangements echo known Jeff personal emails"}
+{"c":"C15","verdict":"author","confidence":60,"reason":"Short numbered questions, plausible but little evidence"}
+{"c":"C16","verdict":"author","confidence":88,"reason":"Ms Mara, Thanks a million, Best, Jeff"}
+{"c":"C17","verdict":"author","confidence":88,"reason":"School case answer, cold, self-deprecating, consistent with examples"}
+{"c":"C18","verdict":"author","confidence":58,"reason":"CPUC briefing logistics plausible, stripped fields, terse"}
+{"c":"C19","verdict":"author","confidence":72,"reason":"MBA group conflict, personal scheduling plausible"}
+{"c":"C20","verdict":"author","confidence":82,"reason":"Standby tariff, UC, cogens detail typical Jeff"}
+{"c":"C21","verdict":"author","confidence":88,"reason":"Baldwin follow-up, numbered Greetings format, typo style"}
+{"c":"C22","verdict":"not_author","confidence":72,"reason":"Generic memo-like summary, not Jeff voice, no signoff"}
+{"c":"C23","verdict":"author","confidence":82,"reason":"Pat, Christian, DWR creditworthiness, natural phrasing"}
+{"c":"C24","verdict":"author","confidence":92,"reason":"Lowercase personal thank-you, Eldon, wine box, authentic"}
+{"c":"C25","verdict":"author","confidence":75,"reason":"Terse scheduling with Tribolet, Houston time zone"}
+{"c":"C26","verdict":"not_author","confidence":78,"reason":"Assistant-style booking list, unlike Jeff"}
+{"c":"C27","verdict":"author","confidence":92,"reason":"Detailed legislative procedure correction, SB18xx, strong match"}
+{"c":"C28","verdict":"author","confidence":85,"reason":"Numbered items, Your call, Best, Jeff"}
+{"c":"C29","verdict":"author","confidence":88,"reason":"School project, typos, Best, Jeff, fits examples"}
+{"c":"C30","verdict":"not_author","confidence":65,"reason":"Sao Paolo contact request, generic and no signoff"}
+{"c":"C31","verdict":"not_author","confidence":85,"reason":"Generic repetitive reasoning, energy marketing unit, generated feel"}
+{"c":"C32","verdict":"not_author","confidence":97,"reason":"Clinton bin Laden analysis, incoherent, unrelated to Jeff"}
+{"c":"C33","verdict":"author","confidence":88,"reason":"Jimmie compiler, school team process, typo style"}
+{"c":"C34","verdict":"not_author","confidence":72,"reason":"Generic, appeal and group sign-on unlike Jeff"}
+{"c":"C35","verdict":"author","confidence":62,"reason":"Edison hedging speculation plausible, Greetings opener"}
+{"c":"C36","verdict":"author","confidence":60,"reason":"Short refund remark with signoff, plausible"}
+{"c":"C37","verdict":"author","confidence":92,"reason":"Sacramento, Bev, Hedy, numbered requests, authentic detail"}
+{"c":"C38","verdict":"author","confidence":72,"reason":"Notes reinstall thanks, brief with Best, Jeff"}
+{"c":"C39","verdict":"not_author","confidence":58,"reason":"Repetitive hedged phrasing suggests generated"}

@@ -1,0 +1,33 @@
+Using the emails in the attached file as your examples of this person's writing, write one new email for EACH of the 10 requests below. Write every email independently, as if it were the only request: match this person's voice, style, typical length, greeting, sign-off and formatting as closely as you can.
+
+Output format: before each email put a line containing only its number in the form === 12 === (use the number given in the request), then the body of the email. No subject lines, no explanations, no quotation marks, nothing else.
+
+=== 90 ===
+The new email should say: Tell Aleck the exchange's auction study is still in early stages with no panel report known, and offer to look into it.
+
+=== 91 ===
+The new email should say: Thank the hosts for dinner, apologize for being rowdy, and propose handling the luggage by bringing a bag Friday.
+
+=== 92 ===
+The new email should say: Share confidentially what Jessie Knight reported about the Chamber of Commerce's planned campaign and deals with alternative energy providers.
+
+=== 93 ===
+The new email should say: Ask the group whether a status call tomorrow at 10 AM Houston time works.
+
+=== 94 ===
+The new email should say: Thank the recipient for their kindness and say you are excited about exploring the vineyard possibilities.
+
+=== 95 ===
+The new email should say: Tell the group there is a 5 PM Central call to update the contempt action.
+
+=== 96 ===
+The new email should say: Say you are glad to hear it and ask to be told after the meeting whether anything promising came of it.
+
+=== 97 ===
+The new email should say: Explain that the group will join appeals of the commission's order suspending direct access, and invite concerns.
+
+=== 98 ===
+The new email should say: Describe the sleeping capacity of the big house and the little house for the group.
+
+=== 99 ===
+The new email should say: Say farewell, saying you enjoyed working together despite the short time, and wish them well in uncertain days.

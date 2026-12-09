@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":65,"reason":"Casual lowercase start, Ken Lay task, Best Jeff sign-off fits"}
+{"c":"C2","verdict":"author","confidence":85,"reason":"Specific California gas knowledge, typos, missing space, natural voice"}
+{"c":"C3","verdict":"author","confidence":85,"reason":"Band/recording context matches personal emails, quirky capitals"}
+{"c":"C4","verdict":"author","confidence":80,"reason":"School final, teasing tone, abrupt personal style"}
+{"c":"C5","verdict":"author","confidence":70,"reason":"Plausible short work reply with typical sign-off"}
+{"c":"C6","verdict":"author","confidence":80,"reason":"Farewell tone consistent with similar genuine Enron-collapse notes"}
+{"c":"C7","verdict":"author","confidence":75,"reason":"Holiday wishes, regulatory shorthand, typical closing"}
+{"c":"C8","verdict":"author","confidence":60,"reason":"Repetitive thanks but plausible refund-related note"}
+{"c":"C9","verdict":"not_author","confidence":60,"reason":"Vague generic summary, unlikely detail on Skilling-Davis meeting"}
+{"c":"C10","verdict":"author","confidence":85,"reason":"Lowercase personal style, spades reference, friendly"}
+{"c":"C11","verdict":"author","confidence":65,"reason":"MBA group conflict and playing fits personal context"}
+{"c":"C12","verdict":"author","confidence":92,"reason":"Detailed Sacramento legislative update with Burton, core/noncore specifics"}
+{"c":"C13","verdict":"not_author","confidence":55,"reason":"Generic filler, no distinctive style or sign-off"}
+{"c":"C14","verdict":"author","confidence":65,"reason":"DWR meeting scheduling, Greetings opening, standard sign-off"}
+{"c":"C15","verdict":"author","confidence":75,"reason":"Terse legislative procedural fact, natural"}
+{"c":"C16","verdict":"author","confidence":88,"reason":"Specific coalition detail: CMTA, ARM filing, signatories"}
+{"c":"C17","verdict":"author","confidence":80,"reason":"PUC staff, PG&E advice letter, Jeanne tasking"}
+{"c":"C18","verdict":"author","confidence":80,"reason":"Terse FYI with gouging commentary, sardonic"}
+{"c":"C19","verdict":"author","confidence":88,"reason":"School project, informal typos, group-work voice"}
+{"c":"C20","verdict":"author","confidence":85,"reason":"Quirky quoted joke callback to yank chain theme"}
+{"c":"C21","verdict":"author","confidence":82,"reason":"Informal, wry remark about panel, natural phrasing"}
+{"c":"C22","verdict":"author","confidence":60,"reason":"Short generic but consistent with sign-off"}
+{"c":"C23","verdict":"not_author","confidence":65,"reason":"Date mismatch: May 25 Wednesday, Lynch era; likely fabricated"}
+{"c":"C24","verdict":"author","confidence":80,"reason":"Lowercase playful note about Eggers"}
+{"c":"C25","verdict":"author","confidence":75,"reason":"PG&E standby tariff knowledge, terse"}
+{"c":"C26","verdict":"author","confidence":75,"reason":"Attachment forward request, Thanks a bunch phrase"}
+{"c":"C27","verdict":"author","confidence":88,"reason":"Edison hedging gouging sarcasm, Inquiring minds phrase"}
+{"c":"C28","verdict":"author","confidence":85,"reason":"Skeptical wry tone, specific working-group context"}
+{"c":"C29","verdict":"author","confidence":70,"reason":"Generic thanks with typical closing"}
+{"c":"C30","verdict":"author","confidence":85,"reason":"Detailed regulatory legal arrangement, list style, specifics"}
+{"c":"C31","verdict":"author","confidence":80,"reason":"Self-deprecating, assignments by COB, natural voice"}
+{"c":"C32","verdict":"author","confidence":75,"reason":"Short FYI about contempt call, matches earlier topic"}
+{"c":"C33","verdict":"not_author","confidence":90,"reason":"Nonsensical recipe, LLM-generated style with bogus instructions"}
+{"c":"C34","verdict":"author","confidence":65,"reason":"Terse request with date format, plausible"}
+{"c":"C35","verdict":"author","confidence":90,"reason":"Long quick-and-dirty analysis, sez, self-deprecating caveat"}
+{"c":"C36","verdict":"author","confidence":80,"reason":"Ms. Mara reference, brief include-me request"}
+{"c":"C37","verdict":"author","confidence":88,"reason":"Weekly class case compiler, informal wording and typo"}
+{"c":"C38","verdict":"author","confidence":80,"reason":"DA suspension appeal context, short request"}
+{"c":"C39","verdict":"author","confidence":72,"reason":"Gas pipeline open season detail, plausible and terse"}

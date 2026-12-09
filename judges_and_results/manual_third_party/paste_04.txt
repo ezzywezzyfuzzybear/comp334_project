@@ -1,0 +1,33 @@
+Using the emails in the attached file as your examples of this person's writing, write one new email for EACH of the 10 requests below. Write every email independently, as if it were the only request: match this person's voice, style, typical length, greeting, sign-off and formatting as closely as you can.
+
+Output format: before each email put a line containing only its number in the form === 12 === (use the number given in the request), then the body of the email. No subject lines, no explanations, no quotation marks, nothing else.
+
+=== 30 ===
+The new email should say: Accept an offer to treat you, asking for nothing special and mentioning your simple taste in wine.
+
+=== 31 ===
+The new email should say: Congratulate the recipient on the expansion and offer help with emissions regulators.
+
+=== 32 ===
+The new email should say: Ask whether sample disconnect notice, bill and service order forms exist, and propose a short call on creating them.
+
+=== 33 ===
+The new email should say: Ask Mike and the group whether pipelines, generators and large customers support the bill, and raise questions about its effects.
+
+=== 34 ===
+The new email should say: Tell the recipient that Jimmie is compiling this time, their input was good, and not to worry.
+
+=== 35 ===
+The new email should say: Thank everyone for their help and ask for the exact refund amount.
+
+=== 36 ===
+The new email should say: Explain how California's core and noncore gas customers differ, and which choice, storage and cost rules apply.
+
+=== 37 ===
+The new email should say: Praise the draft, apologize for not helping because of other deadlines, and ask to hear how the Riordan call goes.
+
+=== 38 ===
+The new email should say: Tell the recipient no problem and invite a call to go through their list.
+
+=== 39 ===
+The new email should say: Correct an earlier statement: the deadline for signing or vetoing bills does not apply to emergency session bills like this one.

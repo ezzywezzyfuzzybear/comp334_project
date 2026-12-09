@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":75,"reason":"Specific names, casual chain-of-rumor phrasing, Best Jeff"}
+{"c":"C2","verdict":"author","confidence":55,"reason":"Plausible but bland; fits short Jeff replies"}
+{"c":"C3","verdict":"author","confidence":85,"reason":"Specific California/FERC detail, natural voice and structure"}
+{"c":"C4","verdict":"author","confidence":85,"reason":"Personal, quirky, caps emphasis, Cameron context"}
+{"c":"C5","verdict":"author","confidence":85,"reason":"Specific PG&E detail, typo in signature, informal"}
+{"c":"C6","verdict":"not_author","confidence":60,"reason":"Polished generic tone, lacks Jeff's idiosyncrasies"}
+{"c":"C7","verdict":"author","confidence":55,"reason":"Plausible PUC task request, Jeanne, standard sign-off"}
+{"c":"C8","verdict":"author","confidence":80,"reason":"Terse, Ms Mara reference, thanks a million"}
+{"c":"C9","verdict":"author","confidence":75,"reason":"Short admin request, thanks a bunch"}
+{"c":"C10","verdict":"not_author","confidence":70,"reason":"Reuses La Folie detail with generic, tidy fabricated phrasing"}
+{"c":"C11","verdict":"author","confidence":80,"reason":"Terse lowercase with Kaufman quip, idiosyncratic"}
+{"c":"C12","verdict":"author","confidence":60,"reason":"Short scheduling note, Greetings all style"}
+{"c":"C13","verdict":"not_author","confidence":70,"reason":"Generic trip cost message, fabricated feel"}
+{"c":"C14","verdict":"author","confidence":80,"reason":"Specific Edison bailout detail, FYI style"}
+{"c":"C15","verdict":"not_author","confidence":60,"reason":"Tidy generic instruction, little specificity"}
+{"c":"C16","verdict":"not_author","confidence":65,"reason":"Structured generic analysis, model-like phrasing"}
+{"c":"C17","verdict":"author","confidence":90,"reason":"Idiosyncratic personal voice, P.S., specific names"}
+{"c":"C18","verdict":"author","confidence":85,"reason":"Travel booking, Portland, 5th Avenue, muchos gracias"}
+{"c":"C19","verdict":"author","confidence":70,"reason":"Dry tone, stranger things, plausible"}
+{"c":"C20","verdict":"not_author","confidence":60,"reason":"Generic filler, no specifics"}
+{"c":"C21","verdict":"author","confidence":85,"reason":"Lowercase casual, personal, natural"}
+{"c":"C22","verdict":"not_author","confidence":60,"reason":"Generic warmth with out-of-nowhere Eggers mention"}
+{"c":"C23","verdict":"not_author","confidence":55,"reason":"Generic tidy scheduling phrasing"}
+{"c":"C24","verdict":"author","confidence":85,"reason":"Lowercase, B2B, forwarded header, natural"}
+{"c":"C25","verdict":"not_author","confidence":65,"reason":"Polished generic business reasoning"}
+{"c":"C26","verdict":"not_author","confidence":60,"reason":"Generic scheduling reply"}
+{"c":"C27","verdict":"author","confidence":60,"reason":"Idiom 'any there there' fits his wit"}
+{"c":"C28","verdict":"not_author","confidence":70,"reason":"Vague generic legislative status summary"}
+{"c":"C29","verdict":"not_author","confidence":70,"reason":"Generic trip charge message, fabricated feel"}
+{"c":"C30","verdict":"author","confidence":85,"reason":"Witty opening, natural phrasing"}
+{"c":"C31","verdict":"not_author","confidence":70,"reason":"Generic praise and apology, model-like"}
+{"c":"C32","verdict":"not_author","confidence":80,"reason":"Contains bracketed placeholder text"}
+{"c":"C33","verdict":"not_author","confidence":60,"reason":"Generic plan with tidy closing"}
+{"c":"C34","verdict":"author","confidence":85,"reason":"Sarcastic, DWR creditworthiness, natural"}
+{"c":"C35","verdict":"author","confidence":85,"reason":"Class group context, loose phrasing, typo"}
+{"c":"C36","verdict":"author","confidence":85,"reason":"Specific Edison hedging detail, lowercase, rhetorical questions"}
+{"c":"C37","verdict":"author","confidence":80,"reason":"Casual, joking, final on Sunday"}
+{"c":"C38","verdict":"author","confidence":70,"reason":"Lowercase short, natural"}
+{"c":"C39","verdict":"not_author","confidence":65,"reason":"Tidy correction, generic apologies"}
+{"c":"C40","verdict":"author","confidence":90,"reason":"Deep legislative detail, voice, forwarded header"}

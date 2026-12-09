@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":88,"reason":"Terse legal/contempt update, Best, Jeff sign-off"}
+{"c":"C2","verdict":"author","confidence":90,"reason":"Direct access appeals, typical phrasing and signature"}
+{"c":"C3","verdict":"author","confidence":72,"reason":"Draft review request, Best, Jeff; slightly awkward wording"}
+{"c":"C4","verdict":"author","confidence":62,"reason":"Short skeptical question about a story, plausible"}
+{"c":"C5","verdict":"author","confidence":90,"reason":"Government affairs intel on Chamber, ESPs, rez customers, S.D."}
+{"c":"C6","verdict":"author","confidence":90,"reason":"California politics history, Bryson, Davis, Best, Jeff"}
+{"c":"C7","verdict":"author","confidence":88,"reason":"Dome, Annie, wine, spades, lowercase casual"}
+{"c":"C8","verdict":"author","confidence":92,"reason":"Ms Mara reference, Thanks a million, signature"}
+{"c":"C9","verdict":"not_author","confidence":72,"reason":"Pipeline open season facts, no signature, not his voice"}
+{"c":"C10","verdict":"author","confidence":78,"reason":"Conversational panel anecdote, 'Remind me', traction with people that matter"}
+{"c":"C11","verdict":"author","confidence":90,"reason":"MBA group compiler logistics, Best, Jeff"}
+{"c":"C12","verdict":"not_author","confidence":60,"reason":"Wrong name 'Dianne Lynch'; he knew Loretta Lynch"}
+{"c":"C13","verdict":"author","confidence":85,"reason":"School final, sarcastic casual tone"}
+{"c":"C14","verdict":"author","confidence":88,"reason":"Numbered list, legal testimony logistics, signature"}
+{"c":"C15","verdict":"author","confidence":88,"reason":"Short request for presentation, Best, Jeff"}
+{"c":"C16","verdict":"author","confidence":88,"reason":"Edison hedging gouging jab, 'Inquiring minds want to know'"}
+{"c":"C17","verdict":"author","confidence":85,"reason":"Farewell note matches earlier congratulation/farewell style"}
+{"c":"C18","verdict":"author","confidence":78,"reason":"Casual 'Dude', personal tone, literary aside"}
+{"c":"C19","verdict":"author","confidence":88,"reason":"Lowercase casual, MBA group, profanity"}
+{"c":"C20","verdict":"author","confidence":90,"reason":"Apologetic, assignments by COB, Best, Jeff"}
+{"c":"C21","verdict":"author","confidence":88,"reason":"ENA concerns, colorful phrasing, 'bring the house down'"}
+{"c":"C22","verdict":"author","confidence":85,"reason":"Lowercase call scheduling, Houston time, best, jeff"}
+{"c":"C23","verdict":"author","confidence":86,"reason":"Writing a piece for editors, wry tone, signature"}
+{"c":"C24","verdict":"author","confidence":88,"reason":"Meeting coordination with Alan, Best, Jeff"}
+{"c":"C25","verdict":"author","confidence":88,"reason":"Colon after name, presentation logistics, Thanks a lot"}
+{"c":"C26","verdict":"author","confidence":88,"reason":"Diablo capacity update, Best, Jeff"}
+{"c":"C27","verdict":"author","confidence":92,"reason":"Hearing observations, Wolak, Lynch, Wood, price gouging themes"}
+{"c":"C28","verdict":"author","confidence":65,"reason":"Short logistic reply, plausible but generic"}
+{"c":"C29","verdict":"author","confidence":92,"reason":"Legislative status summary, Burton, Hertzberg, core/noncore"}
+{"c":"C30","verdict":"author","confidence":88,"reason":"Finance project case, school group, apologetic"}
+{"c":"C31","verdict":"author","confidence":85,"reason":"Thanks a million, Best, Jeff, refund query"}
+{"c":"C32","verdict":"author","confidence":82,"reason":"Lowercase best, jeff, follow-up request"}
+{"c":"C33","verdict":"author","confidence":82,"reason":"Lowercase casual, office Sunday, Loretta"}
+{"c":"C34","verdict":"author","confidence":88,"reason":"Counselor, stinking declaration, parenthetical humor"}
+{"c":"C35","verdict":"author","confidence":72,"reason":"Lowercase question about PIRA report, plausible"}
+{"c":"C36","verdict":"author","confidence":90,"reason":"Colon address, Thanks very much, Best, Jeff"}
+{"c":"C37","verdict":"author","confidence":90,"reason":"Legislative procedure explanation, emergency session bills"}
+{"c":"C38","verdict":"author","confidence":90,"reason":"Wood QFs, PUC staff, Thanks very much, Jeff"}
+{"c":"C39","verdict":"author","confidence":93,"reason":"Detailed DA, Angelides, core/noncore analysis, signature"}
+{"c":"C40","verdict":"author","confidence":92,"reason":"Gas bill analysis, questions, Enron out in front, signature"}

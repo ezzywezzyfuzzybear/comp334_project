@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":95,"reason":"Generic template with [Your Name] placeholder, formal LLM style"}
+{"c":"C2","verdict":"author","confidence":97,"reason":"Personal voice, Johnny Cash, Enron Houston meeting, Best, Jeff signoff"}
+{"c":"C3","verdict":"not_author","confidence":95,"reason":"Placeholder signature, generic formal template"}
+{"c":"C4","verdict":"author","confidence":93,"reason":"Sarcastic IOU/DWR creditworthiness remark, Jeff's regulatory context and tone"}
+{"c":"C5","verdict":"not_author","confidence":97,"reason":"LLM-written with bracket placeholders and preamble"}
+{"c":"C6","verdict":"author","confidence":88,"reason":"Short casual tone, Best, Jeff signoff"}
+{"c":"C7","verdict":"author","confidence":60,"reason":"Forwarded recipe with encoding artifacts; Jeff is a foodie, uncertain"}
+{"c":"C8","verdict":"author","confidence":88,"reason":"Terse reply with Best, Jeff, plausible business contact"}
+{"c":"C9","verdict":"not_author","confidence":95,"reason":"LLM template with placeholder and generic phrasing"}
+{"c":"C10","verdict":"not_author","confidence":97,"reason":"Generic placeholders, fabricated analysis, formal LLM style"}
+{"c":"C11","verdict":"not_author","confidence":95,"reason":"Template letter with placeholder signature"}
+{"c":"C12","verdict":"author","confidence":93,"reason":"Natural voice, Best, Jeff, plausible job offer decline"}
+{"c":"C13","verdict":"author","confidence":95,"reason":"PUC, QFs, Wood, Jeanne; typical Jeff content and style"}
+{"c":"C14","verdict":"not_author","confidence":95,"reason":"Placeholder greeting, generic formal LLM prose"}
+{"c":"C15","verdict":"author","confidence":93,"reason":"Detailed California deregulation intel, ESPs, Jeff's reporting style"}
+{"c":"C16","verdict":"author","confidence":92,"reason":"Informal, California policy group, drafting messages"}
+{"c":"C17","verdict":"not_author","confidence":96,"reason":"Template with [Your Name] and generic wording"}
+{"c":"C18","verdict":"not_author","confidence":97,"reason":"Gushing generic LLM tone with placeholders"}
+{"c":"C19","verdict":"author","confidence":78,"reason":"Lowercase casual scheduling note matches Jeff's informal emails"}
+{"c":"C20","verdict":"author","confidence":95,"reason":"Sacramento lobbying, Hedy, CLECA, Best, Jeff"}
+{"c":"C21","verdict":"author","confidence":90,"reason":"Lowercase casual apology, Best, Jeff"}
+{"c":"C22","verdict":"not_author","confidence":96,"reason":"Placeholder, bulleted fabricated stats, LLM style"}
+{"c":"C23","verdict":"not_author","confidence":97,"reason":"Opens with 'Here's an example email', placeholders"}
+{"c":"C24","verdict":"author","confidence":93,"reason":"Skilling, Governor, confidentiality note, Best, Jeff"}
+{"c":"C25","verdict":"author","confidence":95,"reason":"Davis, Bryson, Brown political history, casual dashes, Jeff signoff"}
+{"c":"C26","verdict":"author","confidence":93,"reason":"Informal 'o lord' personal note about Napa weekend"}
+{"c":"C27","verdict":"not_author","confidence":96,"reason":"LLM preface and [Your Name] template"}
+{"c":"C28","verdict":"not_author","confidence":97,"reason":"Generic congratulatory template with placeholders"}
+{"c":"C29","verdict":"not_author","confidence":97,"reason":"Fabricated anecdote, placeholders, generic formal style"}
+{"c":"C30","verdict":"author","confidence":92,"reason":"Terse FYI on Edison bailout, matches Jeff's regulatory forwards"}
+{"c":"C31","verdict":"not_author","confidence":96,"reason":"Placeholder and stilted generic phrasing"}
+{"c":"C32","verdict":"not_author","confidence":97,"reason":"'Here's an example email' with insert placeholder"}
+{"c":"C33","verdict":"author","confidence":94,"reason":"Regulatory lawyer arrangements, SoCalGas, Best, Jeff"}
+{"c":"C34","verdict":"author","confidence":93,"reason":"Idiomatic 'any there there', Best, Jeff"}
+{"c":"C35","verdict":"not_author","confidence":96,"reason":"LLM preface, generic formal wording"}
+{"c":"C36","verdict":"not_author","confidence":96,"reason":"Placeholder, preachy generic prose"}
+{"c":"C37","verdict":"not_author","confidence":97,"reason":"Corporate press-release style with placeholders"}
+{"c":"C38","verdict":"author","confidence":88,"reason":"Terse request with 'Thanks a bunch', Jeff's phrase"}
+{"c":"C39","verdict":"author","confidence":94,"reason":"Legislative deadline correction, SB18, Davis veto, Best, Jeff"}
+{"c":"C40","verdict":"not_author","confidence":96,"reason":"LLM preface, generic template, placeholder signature"}

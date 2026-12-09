@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":58,"reason":"Odd 'fully vested' content, generic tone"}
+{"c":"C2","verdict":"not_author","confidence":62,"reason":"Awkward 'play some wine and cards', unnatural phrasing"}
+{"c":"C3","verdict":"author","confidence":65,"reason":"Typical short request, 'Thanks a bunch', Best, Jeff"}
+{"c":"C4","verdict":"author","confidence":80,"reason":"Detailed PG&E standby tariff knowledge, regulatory voice"}
+{"c":"C5","verdict":"author","confidence":95,"reason":"Personal, chatty, specific details, Johnny Cash, Enron Houston"}
+{"c":"C6","verdict":"author","confidence":85,"reason":"Lowercase casual, Sunday review at my office matches"}
+{"c":"C7","verdict":"author","confidence":70,"reason":"Casual personal tone, 'babe'"}
+{"c":"C8","verdict":"author","confidence":70,"reason":"Short work request, natural signature"}
+{"c":"C9","verdict":"author","confidence":70,"reason":"Casual practical advice, 'Just a thought'"}
+{"c":"C10","verdict":"author","confidence":55,"reason":"Plausible market commentary, unsigned, uncertain"}
+{"c":"C11","verdict":"author","confidence":75,"reason":"Natural Enron request, 'Thanks.' style"}
+{"c":"C12","verdict":"author","confidence":75,"reason":"Political commentary post-9/11, FYI opener"}
+{"c":"C13","verdict":"author","confidence":90,"reason":"Class case team email, Kim, cold, matches"}
+{"c":"C14","verdict":"author","confidence":70,"reason":"Short resend note, typical sign-off"}
+{"c":"C15","verdict":"author","confidence":85,"reason":"Vine possibilities, personal warmth, All the best"}
+{"c":"C16","verdict":"not_author","confidence":65,"reason":"Vague fabricated-sounding claims about Chamber contracts"}
+{"c":"C17","verdict":"author","confidence":70,"reason":"Polite repeated thanks, refund question"}
+{"c":"C18","verdict":"author","confidence":65,"reason":"Generic but plausible thanks and holiday wish"}
+{"c":"C19","verdict":"author","confidence":70,"reason":"Joking 'just holler' tone, regulatory humor"}
+{"c":"C20","verdict":"author","confidence":52,"reason":"Short, plausible but little evidence"}
+{"c":"C21","verdict":"author","confidence":90,"reason":"Specific MOU PX credit analysis, authentic detail"}
+{"c":"C22","verdict":"author","confidence":85,"reason":"Specific fee negotiation, authentic voice and structure"}
+{"c":"C23","verdict":"author","confidence":80,"reason":"Baldwin, weekly meeting call-in, matches"}
+{"c":"C24","verdict":"author","confidence":90,"reason":"Exclamation style, sleeping arrangements match example 201"}
+{"c":"C25","verdict":"author","confidence":70,"reason":"Energy news fragment, lowercase style"}
+{"c":"C26","verdict":"author","confidence":80,"reason":"Wine talk, casual voice"}
+{"c":"C27","verdict":"author","confidence":75,"reason":"Assistant request, Thanks a bunch"}
+{"c":"C28","verdict":"author","confidence":70,"reason":"DA negotiations update, plausible"}
+{"c":"C29","verdict":"not_author","confidence":55,"reason":"Flat, generic phrasing lacking Jeff's voice"}
+{"c":"C30","verdict":"not_author","confidence":80,"reason":"Generated-looking hallucinated bond legislation details, repetitive"}
+{"c":"C31","verdict":"author","confidence":80,"reason":"Class logistics, checking expectations, natural"}
+{"c":"C32","verdict":"not_author","confidence":90,"reason":"Repetitive generic report, hallucinated DWR claims"}
+{"c":"C33","verdict":"author","confidence":85,"reason":"Numbered asks, QFs, Michael, 'Be safe'"}
+{"c":"C34","verdict":"author","confidence":85,"reason":"Wry humor about lawyers, FYI opener"}
+{"c":"C35","verdict":"author","confidence":92,"reason":"Detailed hearings analysis, Wolak, Lynch, authentic structure"}
+{"c":"C36","verdict":"author","confidence":85,"reason":"'o lord' casual, Napa weekend"}
+{"c":"C37","verdict":"author","confidence":60,"reason":"Short farewell, plausible"}
+{"c":"C38","verdict":"author","confidence":88,"reason":"EBS tariff filing, Bowen & Co, authentic detail"}
+{"c":"C39","verdict":"author","confidence":85,"reason":"Specific Brown, Bryson, Davis history, dash style"}
+{"c":"C40","verdict":"author","confidence":65,"reason":"Short reply, plausible tone"}

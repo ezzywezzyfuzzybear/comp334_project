@@ -1,0 +1,164 @@
+{
+ "candidates": [
+  {
+   "label": "C1",
+   "text": "Here is a draft of the text I've been working on. I'm not very complete, so please let me know if there are any omissions. Also, I've made a few statements, but I want to make sure I haven't made any misstatements. Thanks for reviewing.\n\nBest, Jeff"
+  },
+  {
+   "label": "C2",
+   "text": "Thanks. Remind me to tell you the story of the time that I was on a panel with him. Yours is the most succint description of him that I've heard to date. Was curious whether his rant was getting any traction with people that matter. Sounds like it isn't."
+  },
+  {
+   "label": "C3",
+   "text": "Thanks for the email. You're right. The deadline for signing or vetoing bills does not apply to bills passed during an emergency session, like the ones we're talking about here. These bills are subject to the 30 day cooling off period that I mentioned earlier.\n\nBest, Jeff"
+  },
+  {
+   "label": "C4",
+   "text": "This is a great draft. Sorry I haven't been able to help out, I've been trying to meet my own deadlines.\n\nHow's the call with Riordan going?\n\nBest, Jeff"
+  },
+  {
+   "label": "C5",
+   "text": "I don't know about the roommate info, but I do know that they go back a very long way. Then Gov. Jerry Brown (now Mayor of Oakland) appointed Bryson to be the President of the California PUC. Way before out time---I think that it was in the early '80s. At the same time, Davis was Brown's chief of staff---so their relationship goes way back.\n\nBest, Jeff"
+  },
+  {
+   "label": "C6",
+   "text": "Thanks a million for the kindness. I'm super excited about exploring vineyard possibilities. You're a treasure.\n\nBest, Jeff"
+  },
+  {
+   "label": "C7",
+   "text": "Hi Maureen: Could you please make sure that Steve gets these? Thanks a bunch.\n\nBest, Jeff"
+  },
+  {
+   "label": "C8",
+   "text": "Here are the components as I see them:\n\n1999 numbers for C&I are fine; I'd do 10%, 15%, 20% reductions. Assume C&I takes its proportionate share of the DWR's net short (i.e., if C&I is 2/3 of load, then 2/3 of CDW purchases should go to C&I) You can use the average price used in the DWR presentation to Legislators to the $ amount. The copy I've got sez that the average price for the first 5 years is $79/MWH. That seems like the # we ought to use. Now the hard part. The state reportedly sez that they aren't buying the entire net short---only that part that they feel like covering. So how do we factor that in? Not sure that we can get detailed data (but check with Alan Comnes, who might be able to provide ISO real time prices (which is where the net short (of the net short) is being filled ISO---the ISO then sends that bill to PG&E. An easier way might be to use PG&E's numbers. In their bankruptcy announcement, PG&E sez that it's been costing them $300MM per month ($300MM * 0.67 * 0.10 =~$20MM). We could scale this number up to account for summer purchases. Alternatively, we could use ENA's forward curve.\n\nThis is very quick and dirty (apologies) and I may have gotten something very wrong. If I've got any fatal flaws in the thinking (which happens often), please point them out. And if you have any questions, don't hesitate.\n\nBest, Jeff"
+  },
+  {
+   "label": "C9",
+   "text": "FYI. In case you hadn't heard, the \" bailout\" that Edison struck with the California PUC would allow Edison to spend up to $250MM \"to hedge fuel cost risks associated with SCE's Utility Retained Generation and QF and interutility contracts.\""
+  },
+  {
+   "label": "C10",
+   "text": "Thanks very much for the help. Can you please tell me exactly how much I'll be getting refunded? Thanks a million.\n\nBest, Jeff"
+  },
+  {
+   "label": "C11",
+   "text": "Agree. Did the story get any confirmation from any other sources?"
+  },
+  {
+   "label": "C12",
+   "text": "Pat/Christian: I'm assuming that the IOUs wouldn't be dumb enough to recommend something that would have an adverse effect on DWR's creditworthiness, but wanted to make sure you had a chance to review--just in case they're not as smart as I assume. Thanks.\n\nJeff"
+  },
+  {
+   "label": "C13",
+   "text": "Thanks for the offer. You don't have to do anything. I'm a simple guy--I drink Chardonnay."
+  },
+  {
+   "label": "C14",
+   "text": "In California, all customers can choose--large and small. There are core (small customer) and noncore (industrial customers). Consumption volume differentiates the two. Noncore customes receive cheaper transporation rates.I'm not sure what sort of limitations you're specifically focused on. There are requirements regarding storage requirements (customers must have some storage) and requirements to pay a share of past \"stranded costs\" caused by the move to competition. And noncore customers on PG&E have more flexibility to buy in-state transportation than customers on SoCal have.\n\nIf there's anything else, let me know.\n\nBest, Jeff"
+  },
+  {
+   "label": "C15",
+   "text": "Linda: Welcome to the job. I'm sure you're aware of the letter that Senator Feinstein sent to the PUC today. It appears that she's considering legislation to cap the price at which California would buy power from the western market. It's a move that Edison and DWR have been pushing for a while now. We'll be very interested in seeing where it goes.\n\nBest, Jeff"
+  },
+  {
+   "label": "C16",
+   "text": "The group will be filing appeals of the PUC's order suspending direct access. If you have any concerns, please don't hesitate to drop them my way.\n\nBest, Jeff"
+  },
+  {
+   "label": "C17",
+   "text": "oh!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! In the \"big\" house, sleeps 10---3 kings and 2 twins!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! In the \"little\" house, sleeps 6--2 queens and 1 trundle!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nanything else!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+  },
+  {
+   "label": "C18",
+   "text": "I've had a call to Bloom. He's going to get back to me. I'll keep you posted.\n\nBest, Jeff"
+  },
+  {
+   "label": "C19",
+   "text": "I was watching the hearings in the past 24 hours, and I can say that there is increasing pressure to blame someone, anyone, for the price gouging. The calls for a \"witch hunt\" were getting more and more shrill. It was especially interesting to hear Rep. Hertzberg say that the PUC \"should be looking to the electric utility industry, particularly Enron, to provide the information needed to determine the cause of the price increases.\"\n\nIn light of the growing pressure to blame Enron, I would suggest that we assess our exposure and get a handle on how we're being viewed. If we're going to be the target of blame, we want to be prepared to talk to them.\n\nBest, Jeff"
+  },
+  {
+   "label": "C20",
+   "text": "Skilling and I had a great meeting with the Governor yesterday. We discussed all the various issues, and all seemed to be well. I'll let you know more when I get back to Houston.\n\nBest, Jeff"
+  },
+  {
+   "label": "C21",
+   "text": "Can we have a call tomorrow to discuss status, etc.? 10 AM Houston time work for folks?\n\nBest, Jeff"
+  },
+  {
+   "label": "C22",
+   "text": "thursday or friday works best for me, but i might be able to make wednesday, too."
+  },
+  {
+   "label": "C23",
+   "text": "My apologies. I took a vacation that I was in much need of, and as you know, it's more hectic trying to take off on vacation than it is coping with the day-to-day mess. And I came back to utter chaos.\n\nRegarding my homework assignment, I checked my records and, lo and behold, I am completely vested.\n\nThat said, I also thought long and hard about making a switch and came to the conclusion that the switch would need to be a significant one in order to make leaving a compelling proposition. Of course, it goes without saying that working with you is about as compelling as it gets, but when I stack up the other pieces of the puzzle, they seem somewhat less compelling than the opportunity to work with you. It is so enticing. But it is with extreme regret that I am inclined to decline your gracious offer.\n\nWould be happy to discuss it further, and you know without me saying that I am honored that you considered me and greatly appreciative. Give a holler when you find a minute.\n\nBest, Jeff"
+  },
+  {
+   "label": "C24",
+   "text": "Thanks Rosalee for arranging these meetings. Below is the list of proposed officials, dates, and locations for May 3rd and 4th. Could we review these and discuss further before the annual meeting? Thanks for your help in coordinating these meetings.\n\nBest, Jeff"
+  },
+  {
+   "label": "C25",
+   "text": "Joseph:\n\nGood news! Wallace decided last night that we don't have to do a write-up for project after all. All we have to do is turn in the presentation and the spreadsheet. I've written her an email, telling her that we followed directions closely on the presentation (i.e., very simply, no jargon, spreadsheets, lots of technical crap, etc.) and wanted to make sure that that would acceptably when we turn it in, or if she expected some \"beefing up.\"\n\nI plant to spend a little time with my slides and the spreadsheet (though not much!), just to make a bit better. I'll let you know how she responds.\n\nGreat job by all.\n\nBest, Jeff"
+  },
+  {
+   "label": "C26",
+   "text": "can you book a flight to portland arriving monday morning and return on tuesday afternoon? and also book a hotel room for me in portland? i need to be there on monday morning and would like to be back on tuesday afternoon. i'll need to travel to and from portland. thanks a lot.\n\nbest, Jeff"
+  },
+  {
+   "label": "C27",
+   "text": "Congratulations. You've done a great job. I'm glad to see you've taken the leap. If you need anything with California's emissions regulators, just let me know.\n\nBest, Jeff"
+  },
+  {
+   "label": "C28",
+   "text": "The bill (introduced to the Senate yesterday) de-links the PUC bonds from the DWR contracts. The bill proposes that all bonds issued by the PUC can be de-linked from DWR contracts. The bill would then allow the PUC to issue bonds to pay off DWR contracts prior to the bonds' maturity. However, the bill would not change the PUC's obligation to repay the bonds that have not been de-linked to DWR contracts.\n\nThis bill is important to the PUC and DWR as it would prevent the DWR from severely damaging the state's credit in 2001. The bill is also important to the PUC as it would prevent the DWR from taking steps that would put the PUC's ratepayers at risk. The bill is important to the utilities as it would prevent the DWR from taking steps that would increase the cost of electricity to California's ratepayers.\n\nHowever, the bill is now in need of Republican votes, as Democrats, including Governor Gray Davis, have expressed opposition to the bill. The PUC and the DWR believe that they can work with Republicans to find a solution that does not require the PUC to repay the bonds that have been de-linked from DWR contracts.\n\nThe bill is a compromise that addresses the major concerns of the PUC, DWR and utilities. The bill is the result of a compromise worked out between the PUC, DWR and utilities. The bill is expected to be introduced to the Senate and the Assembly and will be debated and considered by the Legislature in the coming weeks.\n\nThe PUC and DWR are confident that the bill can pass and that the Legislature will work with us to find a solution that does not require the PUC to repay the bonds that have been de-linked from DWR contracts. We will work with Republicans to find a solution that works for everyone.\n\nThe PUC and DWR will work with the Legislature to find a solution that protects the state's credit and does not put the state's ratepayers at risk."
+  },
+  {
+   "label": "C29",
+   "text": "Thanks very much. Now I just need to get the workspace view I had before you had to re-install notes.\n\nBest, Jeff"
+  },
+  {
+   "label": "C30",
+   "text": "Not the retained assets case---Wood wants to cap prices to QFs. Jeanne, could you try to get any information you can from PUC staff on how they intend to handle PG&E's advice letter re: \"we've stopped selling power from out retained assets into the PX?\" (I'm assuming that the PUC would be sympathetic, since it should immediately lower the utility's bill for power?)\n\nThanks very much, Jeff"
+  },
+  {
+   "label": "C31",
+   "text": "I love the idea. However, the EMA will freak out because if they sell deals to their big customers that are undercut by this deal, the customers will be like, \"Hey, why did we sign this?\" and the EMA will be like, \"We don't know.\""
+  },
+  {
+   "label": "C32",
+   "text": "Please keep the following confidential.\n\nJessie Knight called. Here's the latest.\n\nSeems the Chamber of Commerce is going to launch a campaign with the following messages: 1) Deregulation must go forward, not back. 2) The transition will continue to be a bit bumpy. 3) The best option businesses and families have is to switch to an alternative service provider.\n\nThe Chamber has cut deals with ESPs (I didn't get all the details, but sounds like an exclusive) according to which the Chamber will aggregate customers and deliver them to the ESPs. I believe that The New Power Company will be one of those ESPs.\n\nRay McNally's sister, who is one of our very satisfied rez customers in S.D., will appear at the press conference with the Chamber to announce the program. They are attempting to launch the program and have the press conference this week.\n\nThe Chamber is also launching a program to educate S.D. politicians and business leaders on the benefits of retail choice and how to benefit from it.\n\nThe Chamber is still looking for a business customer to appear with them at the press conference."
+  },
+  {
+   "label": "C33",
+   "text": "Sounds like a great idea. To be honest, my expectations are very low for this group. We'll see what happens, I suppose. I'll send the first piece of my piece soon. The editors have asked me to do a \"quick\" piece, so it'll be a bit of a challenge.\n\nBest, Jeff"
+  },
+  {
+   "label": "C34",
+   "text": "Have these letters been sent? If so, Linda, would it be possible to have overnighted to me \"official versions\" of the letters? Greatly appreciated.\n\nBest, Jeff"
+  },
+  {
+   "label": "C35",
+   "text": "don't know. check out the website, which is where registration is. there's lots on B2B, e.g., biz models/technologies. i registered. if i win the lottery you can likely persuade me to give you my ticket, or i can try to get one from someone who wins but can't go, or hopefully you can register and win one for yourself. check out the site.\n\nCameron Sellers <[EMAIL]> on 09/14/2000 06:24:24 PM"
+  },
+  {
+   "label": "C36",
+   "text": "If you would like me to attend and think that it would be useful, just let me know. And thanks very much for the tip on the WSJ story.\n\nEnron Energy Services"
+  },
+  {
+   "label": "C37",
+   "text": "How about Friday night to pick up Annie for the game, and I can return Monday for wine and cards.\n\nBest, Jeff"
+  },
+  {
+   "label": "C38",
+   "text": "Mary: Now that Ms. Mara is back, please include me on all communications."
+  },
+  {
+   "label": "C39",
+   "text": "holy shit, are we going to the play tonite? if so, i'm in big trouble, since i'm meeting with my mba group tonite. holy shit. otherwise, we'll be there. let's talk."
+  },
+  {
+   "label": "C40",
+   "text": "Can you define \"off line?\" You mean they're going to \"island' themselves, no longer taking power from the grid? To get the standby service, they'll need to sign an agreement under PG&E's standby tariffs (the tariff for cogens if the cogens getting the standby, or for the University, if UC's taking the standby)."
+  }
+ ]
+}

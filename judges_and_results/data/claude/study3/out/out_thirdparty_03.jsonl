@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":80,"reason":"Typo 'issued', casual sign-off, plausible Jeff"}
+{"c":"C2","verdict":"author","confidence":88,"reason":"Specific California regulatory detail, Greetings opener, natural voice"}
+{"c":"C3","verdict":"not_author","confidence":62,"reason":"Generic polished phrasing, 'Let me know what works'"}
+{"c":"C4","verdict":"not_author","confidence":58,"reason":"Smooth summary, generic wording, lacks Jeff's quirks"}
+{"c":"C5","verdict":"not_author","confidence":68,"reason":"Generic managerial instructions, overly tidy"}
+{"c":"C6","verdict":"author","confidence":90,"reason":"Idiosyncratic dashes, specific PUC/QF content"}
+{"c":"C7","verdict":"author","confidence":80,"reason":"Class exam, teasing humor, matches school-era Jeff"}
+{"c":"C8","verdict":"not_author","confidence":60,"reason":"Generic scheduling note, tidy structure"}
+{"c":"C9","verdict":"not_author","confidence":72,"reason":"Polished generic questions, lacks specifics and voice"}
+{"c":"C10","verdict":"author","confidence":88,"reason":"Lowercase personal style, Eldon, travel banter"}
+{"c":"C11","verdict":"author","confidence":72,"reason":"'Today's been nuts' casual, typical review request"}
+{"c":"C12","verdict":"author","confidence":60,"reason":"Short casual, plausible thread note"}
+{"c":"C13","verdict":"author","confidence":85,"reason":"Sarcastic aside about IOUs, DWR creditworthiness topic"}
+{"c":"C14","verdict":"not_author","confidence":75,"reason":"Too neat, earnest exposure talk, unlike Jeff's voice"}
+{"c":"C15","verdict":"not_author","confidence":72,"reason":"Polished generic update, formulaic closing"}
+{"c":"C16","verdict":"author","confidence":85,"reason":"Specific coalition detail, parenthetical aside, direct"}
+{"c":"C17","verdict":"not_author","confidence":58,"reason":"Generic scheduling reply"}
+{"c":"C18","verdict":"author","confidence":80,"reason":"Numbered points, triple-dash, 'Your call'"}
+{"c":"C19","verdict":"author","confidence":70,"reason":"Odd quirky quote line, informal"}
+{"c":"C20","verdict":"not_author","confidence":62,"reason":"Generic reassurance, tidy and bland"}
+{"c":"C21","verdict":"not_author","confidence":60,"reason":"Generic request, formulaic thanks"}
+{"c":"C22","verdict":"author","confidence":75,"reason":"Quirky, trailing forwarded name, informal"}
+{"c":"C23","verdict":"author","confidence":93,"reason":"Dense quick-and-dirty analysis, 'sez', self-deprecating"}
+{"c":"C24","verdict":"author","confidence":92,"reason":"Wood/DWR hearings argument, 'not a lawyer' humor"}
+{"c":"C25","verdict":"author","confidence":88,"reason":"Detailed meeting list, Joseph Alamo, typical logistics"}
+{"c":"C26","verdict":"author","confidence":82,"reason":"Gas regulatory detail, dashes, 'sez'"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Dry wit, panel reference, no signature"}
+{"c":"C28","verdict":"not_author","confidence":55,"reason":"Bland generic acknowledgement"}
+{"c":"C29","verdict":"not_author","confidence":80,"reason":"Placeholder bracket text, synthetic"}
+{"c":"C30","verdict":"not_author","confidence":75,"reason":"Polished praise and apology, generic"}
+{"c":"C31","verdict":"not_author","confidence":58,"reason":"Generic, formulaic thanks"}
+{"c":"C32","verdict":"author","confidence":55,"reason":"Greetings all, DWR scheduling plausible"}
+{"c":"C33","verdict":"author","confidence":75,"reason":"Odd specific Sao Paolo contact, terse"}
+{"c":"C34","verdict":"author","confidence":85,"reason":"Typo 'conensus', playful opener"}
+{"c":"C35","verdict":"author","confidence":60,"reason":"Short casual, plausible personal"}
+{"c":"C36","verdict":"not_author","confidence":72,"reason":"Polished formal decline, unlike Jeff's style"}
+{"c":"C37","verdict":"author","confidence":90,"reason":"Squaw Valley, playful punctuation, Scott/Cameron"}
+{"c":"C38","verdict":"author","confidence":90,"reason":"ENA critique, colorful language, strategic wit"}
+{"c":"C39","verdict":"author","confidence":55,"reason":"Plain practical advice, plausible"}
+{"c":"C40","verdict":"author","confidence":70,"reason":"Joking tone, Eggers aside, personal"}

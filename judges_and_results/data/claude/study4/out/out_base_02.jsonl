@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"not_author","confidence":97,"reason":"Template with placeholders, generic LLM phrasing"}
+{"c":"C2","verdict":"author","confidence":85,"reason":"Short casual reply, Best, Jeff signoff"}
+{"c":"C3","verdict":"author","confidence":93,"reason":"Specific Wood/DWR hearings content, wry voice"}
+{"c":"C4","verdict":"not_author","confidence":97,"reason":"Placeholder template, LLM framing"}
+{"c":"C5","verdict":"author","confidence":88,"reason":"Informal profanity, post-9/11 political opinion, natural voice"}
+{"c":"C6","verdict":"author","confidence":88,"reason":"School finance case, Kim, natural style"}
+{"c":"C7","verdict":"not_author","confidence":98,"reason":"Generic placeholder email, verbose LLM style"}
+{"c":"C8","verdict":"author","confidence":95,"reason":"DA suspension appeal, Sue Mara, authentic detail"}
+{"c":"C9","verdict":"author","confidence":92,"reason":"Brief request with Thanks a bunch, Best, Jeff"}
+{"c":"C10","verdict":"not_author","confidence":98,"reason":"Placeholders and generic formal LLM prose"}
+{"c":"C11","verdict":"not_author","confidence":97,"reason":"Placeholder template, generated bullet assumptions"}
+{"c":"C12","verdict":"not_author","confidence":98,"reason":"Generic template, Best regards [Your Name]"}
+{"c":"C13","verdict":"author","confidence":93,"reason":"Apologetic casual tone, COB, Best, Jeff"}
+{"c":"C14","verdict":"not_author","confidence":97,"reason":"Placeholders, generic LLM structure"}
+{"c":"C15","verdict":"author","confidence":93,"reason":"Personal band/CD anecdote, caps emphasis, natural"}
+{"c":"C16","verdict":"not_author","confidence":98,"reason":"Draft email template with placeholders"}
+{"c":"C17","verdict":"author","confidence":94,"reason":"Detailed insider political intel, confidential memo style"}
+{"c":"C18","verdict":"author","confidence":92,"reason":"Technical PG&E standby tariff reply, authentic"}
+{"c":"C19","verdict":"author","confidence":92,"reason":"ARM filing, CMTA, specific regulatory context"}
+{"c":"C20","verdict":"author","confidence":90,"reason":"Ken Lay slide request, casual, Best, Jeff"}
+{"c":"C21","verdict":"author","confidence":92,"reason":"Core/noncore gas explanation, typos, authentic expertise"}
+{"c":"C22","verdict":"not_author","confidence":98,"reason":"Long generic LLM explainer with placeholders"}
+{"c":"C23","verdict":"not_author","confidence":98,"reason":"Placeholder executive memo, generic corporate prose"}
+{"c":"C24","verdict":"not_author","confidence":98,"reason":"Placeholders, fabricated anecdote, generic"}
+{"c":"C25","verdict":"author","confidence":92,"reason":"PG&E open season note, holler, natural"}
+{"c":"C26","verdict":"not_author","confidence":98,"reason":"LLM essay-like template with placeholders"}
+{"c":"C27","verdict":"not_author","confidence":98,"reason":"Generic placeholder market analysis, wrong facts"}
+{"c":"C28","verdict":"not_author","confidence":97,"reason":"Here's an email framing, placeholders"}
+{"c":"C29","verdict":"author","confidence":95,"reason":"Gas bill questions, fer and agin, authentic voice"}
+{"c":"C30","verdict":"not_author","confidence":97,"reason":"Placeholder dates, generic update template"}
+{"c":"C31","verdict":"author","confidence":92,"reason":"Idiomatic 'any there there', Best, Jeff"}
+{"c":"C32","verdict":"author","confidence":93,"reason":"Wry lawyer remark, FYI, natural voice"}
+{"c":"C33","verdict":"not_author","confidence":97,"reason":"Generic team reminder template with placeholder"}
+{"c":"C34","verdict":"author","confidence":90,"reason":"Terse lowercase scheduling, CDT, signed jeff"}
+{"c":"C35","verdict":"not_author","confidence":98,"reason":"Placeholder template, generic"}
+{"c":"C36","verdict":"not_author","confidence":98,"reason":"Placeholder template, LLM framing"}
+{"c":"C37","verdict":"not_author","confidence":98,"reason":"Sample email with placeholders, manager framing"}
+{"c":"C38","verdict":"not_author","confidence":98,"reason":"Placeholder insert fields, generic"}
+{"c":"C39","verdict":"author","confidence":94,"reason":"Specific lawyer arrangement, regulatory detail, natural"}
+{"c":"C40","verdict":"author","confidence":92,"reason":"Short note re Sue Mara, Thanks a million"}

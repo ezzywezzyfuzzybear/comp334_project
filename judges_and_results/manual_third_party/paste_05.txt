@@ -1,0 +1,33 @@
+Using the emails in the attached file as your examples of this person's writing, write one new email for EACH of the 10 requests below. Write every email independently, as if it were the only request: match this person's voice, style, typical length, greeting, sign-off and formatting as closely as you can.
+
+Output format: before each email put a line containing only its number in the form === 12 === (use the number given in the request), then the body of the email. No subject lines, no explanations, no quotation marks, nothing else.
+
+=== 40 ===
+The new email should say: Thank Rosalee for arranging meetings and send the list of proposed officials, dates and locations for May 3rd and 4th.
+
+=== 41 ===
+The new email should say: Share observations from the hearings that pressure to blame someone for price gouging is growing, and suggest Enron assess its exposure.
+
+=== 42 ===
+The new email should say: Ask whether the recipient has the actual PIRA report that the article refers to.
+
+=== 43 ===
+The new email should say: Say you'll talk later and ask the recipient to send the forward price curve slide for Ken Lay.
+
+=== 44 ===
+The new email should say: Tell Dan the chamber of commerce is joining another group's letter, so remove them from the signatory list.
+
+=== 45 ===
+The new email should say: Apologize for the delay, report you are fully vested, and regretfully decline the job offer while expressing appreciation.
+
+=== 46 ===
+The new email should say: Thank Evie, ask whether her group might sign a decent appeal, and request Michael's phone number.
+
+=== 47 ===
+The new email should say: Welcome Linda to her new job and pass along that Senator Feinstein is considering legislation for a price cap on the western market.
+
+=== 48 ===
+The new email should say: Thank Sue and explain the new schedule buys time for a legislative settlement, warning the PUC decisions may come sooner.
+
+=== 49 ===
+The new email should say: Update the recipient that you placed another call to Bloom and are awaiting his reply.

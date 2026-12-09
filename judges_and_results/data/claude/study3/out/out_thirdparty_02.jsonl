@@ -1,0 +1,40 @@
+{"c":"C1","verdict":"author","confidence":85,"reason":"Greetings opener, numbered points, Best Jeff; Baldwin context fits"}
+{"c":"C2","verdict":"author","confidence":72,"reason":"Short scheduling note with Best, Jeff; plausible"}
+{"c":"C3","verdict":"author","confidence":58,"reason":"Squaw trip friends appear in examples; slightly polished but plausible"}
+{"c":"C4","verdict":"author","confidence":72,"reason":"Terse call-scheduling request, Houston time, typical sign-off"}
+{"c":"C5","verdict":"author","confidence":60,"reason":"Forwarded CPUC press text; Jeff routinely forwarded such items"}
+{"c":"C6","verdict":"author","confidence":65,"reason":"Notes workspace thanks; short, typical tone"}
+{"c":"C7","verdict":"author","confidence":80,"reason":"Gas pipeline open season, give a holler, signature typo"}
+{"c":"C8","verdict":"not_author","confidence":70,"reason":"Emissions regulators and expansion congratulations unlike Jeff's regulatory role"}
+{"c":"C9","verdict":"author","confidence":76,"reason":"Coalition letter signatory management, familiar advocacy work"}
+{"c":"C10","verdict":"author","confidence":87,"reason":"Detailed regulatory lawyer arrangements for testimony; very characteristic"}
+{"c":"C11","verdict":"author","confidence":75,"reason":"Brief, courteous, WSJ tip; fits"}
+{"c":"C12","verdict":"author","confidence":65,"reason":"Travel booking request to assistant; Portland trips common"}
+{"c":"C13","verdict":"author","confidence":60,"reason":"Congratulatory plus Feinstein price cap heads-up; plausible"}
+{"c":"C14","verdict":"author","confidence":85,"reason":"Lowercase casual B2B conference reply with forwarded header"}
+{"c":"C15","verdict":"author","confidence":93,"reason":"Detailed DA/core-noncore Sacramento intelligence, authentic voice"}
+{"c":"C16","verdict":"author","confidence":76,"reason":"DWR meeting scheduling, short, typical"}
+{"c":"C17","verdict":"author","confidence":62,"reason":"Generic follow-up request; consistent style"}
+{"c":"C18","verdict":"author","confidence":66,"reason":"Placed call, awaiting response; typical status note"}
+{"c":"C19","verdict":"author","confidence":85,"reason":"Skeptical aside, drafting messages by lunch; authentic"}
+{"c":"C20","verdict":"author","confidence":70,"reason":"MBA group meeting conflict, personal plans"}
+{"c":"C21","verdict":"author","confidence":60,"reason":"Generic but fits courteous short style"}
+{"c":"C22","verdict":"author","confidence":88,"reason":"Legislative update with headings; core/noncore, Burton, Dunn"}
+{"c":"C23","verdict":"author","confidence":66,"reason":"Weekend work scheduling at his office; MBA-style"}
+{"c":"C24","verdict":"author","confidence":66,"reason":"Probing about someone's rant traction; characteristic curiosity"}
+{"c":"C25","verdict":"author","confidence":66,"reason":"Playful personal question, Napa weekend"}
+{"c":"C26","verdict":"author","confidence":70,"reason":"Short assistant request, Thanks a bunch"}
+{"c":"C27","verdict":"author","confidence":66,"reason":"MBA project clarification to classmate"}
+{"c":"C28","verdict":"author","confidence":65,"reason":"Brief agenda request"}
+{"c":"C29","verdict":"author","confidence":60,"reason":"Refund amount query, thanks style"}
+{"c":"C30","verdict":"author","confidence":55,"reason":"Generic; Sao Paolo plausible via Enron contacts"}
+{"c":"C31","verdict":"author","confidence":55,"reason":"Dome houses plausible but somewhat tidy phrasing"}
+{"c":"C32","verdict":"author","confidence":80,"reason":"Self-deprecating deadline apology, COB assignments"}
+{"c":"C33","verdict":"author","confidence":56,"reason":"Trip costs split with friends; plausible but generic"}
+{"c":"C34","verdict":"author","confidence":76,"reason":"Lowercase energy-market tidbit about Diablo"}
+{"c":"C35","verdict":"author","confidence":65,"reason":"Requests PIRA report, standard sign-off"}
+{"c":"C36","verdict":"author","confidence":82,"reason":"Ken Lay materials request, lowercase start, Thanks sign-off"}
+{"c":"C37","verdict":"author","confidence":60,"reason":"Colon salutation, informational reply, plausible"}
+{"c":"C38","verdict":"author","confidence":90,"reason":"Long strategy memo on price gouging hearings, authentic"}
+{"c":"C39","verdict":"author","confidence":90,"reason":"Sacramento negotiations report, DWR, Hertzberg, informal voice"}
+{"c":"C40","verdict":"author","confidence":85,"reason":"Technical standby tariff question, UC, PG&E context"}

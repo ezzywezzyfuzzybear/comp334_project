@@ -1,0 +1,33 @@
+Using the emails in the attached file as your examples of this person's writing, write one new email for EACH of the 10 requests below. Write every email independently, as if it were the only request: match this person's voice, style, typical length, greeting, sign-off and formatting as closely as you can.
+
+Output format: before each email put a line containing only its number in the form === 12 === (use the number given in the request), then the body of the email. No subject lines, no explanations, no quotation marks, nothing else.
+
+=== 50 ===
+The new email should say: Point the recipient to today's news coverage of the next phase of e-commerce and whether business-to-business is dead.
+
+=== 51 ===
+The new email should say: Apologize and say you'll try again and resend what failed to go through.
+
+=== 52 ===
+The new email should say: Say you love the idea but the energy marketing unit would balk because its big customers' deals would be undercut.
+
+=== 53 ===
+The new email should say: Tell the group that DWR can meet on October 22nd and ask if that works.
+
+=== 54 ===
+The new email should say: Add that Diablo is reportedly running at about ten percent capacity because rough seas complicate cooling.
+
+=== 55 ===
+The new email should say: Report that PG&E's open season covers 2003 onward with bids up to thirty years, and promise more information.
+
+=== 56 ===
+The new email should say: Forward the CPUC announcement of a Wednesday noon press briefing by President Lynch, with call-in details.
+
+=== 57 ===
+The new email should say: Tell Mary that Ms. Mara is back and ask her to include her on everything.
+
+=== 58 ===
+The new email should say: Playfully reassure the recipient and ask whether they know Eggers is speaking in San Francisco this fall.
+
+=== 59 ===
+The new email should say: Offer to attend if the recipient thinks it would be useful, and thank them for the tip on the WSJ story.

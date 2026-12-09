@@ -1,0 +1,39 @@
+{"c":"C1","verdict":"author","confidence":60,"reason":"Terse FYI forward, plausible energy-news style, no signature"}
+{"c":"C2","verdict":"author","confidence":85,"reason":"Short congratulatory note, Best, Jeff signoff, Enron regulatory joke"}
+{"c":"C3","verdict":"not_author","confidence":92,"reason":"Repetitive, listy house description; unlike Jeff's concise voice"}
+{"c":"C4","verdict":"author","confidence":85,"reason":"Casual wry tone, school waiting list, Best, Jeff"}
+{"c":"C5","verdict":"not_author","confidence":75,"reason":"Odd repetitive list of personal data requests, unnatural content"}
+{"c":"C6","verdict":"author","confidence":90,"reason":"Typical short request, 'Thanks a bunch', Best, Jeff"}
+{"c":"C7","verdict":"author","confidence":62,"reason":"Plausible regulatory commentary, direct access context, no signature"}
+{"c":"C8","verdict":"author","confidence":85,"reason":"Polite thanks, holiday wish, standard signoff"}
+{"c":"C9","verdict":"author","confidence":80,"reason":"Dry skepticism about California group, drafting messages, matches role"}
+{"c":"C10","verdict":"author","confidence":85,"reason":"Brief negotiation note, Best, Jeff"}
+{"c":"C11","verdict":"author","confidence":88,"reason":"Short conversational reply with typical signoff"}
+{"c":"C12","verdict":"author","confidence":85,"reason":"PG&E gas open season content, report-back style"}
+{"c":"C13","verdict":"author","confidence":85,"reason":"Lowercase request, 'Thanks a bunch'"}
+{"c":"C14","verdict":"author","confidence":85,"reason":"Brief practical reply, Best, Jeff"}
+{"c":"C15","verdict":"author","confidence":88,"reason":"Skilling/Governor meeting update, confidential, typical style"}
+{"c":"C16","verdict":"author","confidence":80,"reason":"Short question about PIRA report, plausible"}
+{"c":"C17","verdict":"author","confidence":85,"reason":"FYI draft caveat, 'Thanks very much', Best, Jeff"}
+{"c":"C18","verdict":"author","confidence":88,"reason":"Ken Lay materials request, casual phrasing, signoff"}
+{"c":"C19","verdict":"author","confidence":90,"reason":"Status questions on customer groups, legislative bill, signoff"}
+{"c":"C20","verdict":"author","confidence":90,"reason":"QF cap, PUC staff, Jeanne, parenthetical asides"}
+{"c":"C21","verdict":"not_author","confidence":90,"reason":"Repetitive, garbled self-introduction, email as [PHONE], generic content"}
+{"c":"C22","verdict":"author","confidence":88,"reason":"Brief dismissive note, typical signoff"}
+{"c":"C23","verdict":"author","confidence":85,"reason":"Edison bailout FYI with quoted detail"}
+{"c":"C24","verdict":"author","confidence":88,"reason":"Informal apology, deadlines, Best, Jeff"}
+{"c":"C25","verdict":"author","confidence":85,"reason":"Contempt action call note, Sanders, terse"}
+{"c":"C26","verdict":"not_author","confidence":88,"reason":"Repetitive circular bill explanation, implausible detail, unlike Jeff"}
+{"c":"C27","verdict":"author","confidence":85,"reason":"Gas core/noncore explanation, knowledgeable, typo, signoff"}
+{"c":"C28","verdict":"author","confidence":85,"reason":"Lowercase dome, Annie, wine, spades personal note"}
+{"c":"C29","verdict":"not_author","confidence":93,"reason":"Nonsensical recipe, generated content, absurd instructions"}
+{"c":"C30","verdict":"author","confidence":75,"reason":"DWR revenue requirement hearings question, plausible"}
+{"c":"C31","verdict":"author","confidence":75,"reason":"Short lowercase scheduling reply"}
+{"c":"C32","verdict":"author","confidence":85,"reason":"Lowercase, SF review group Sunday at office, matches school"}
+{"c":"C33","verdict":"not_author","confidence":60,"reason":"Pasted CPUC press release, no personal voice or signature"}
+{"c":"C34","verdict":"author","confidence":88,"reason":"Squaw charges, Scott and Cameron, friendly"}
+{"c":"C35","verdict":"author","confidence":90,"reason":"Hertzberg negotiations, DWR bozos, DA alive, signoff"}
+{"c":"C36","verdict":"author","confidence":85,"reason":"Wry self-deprecating wine remark, Woodbridge"}
+{"c":"C37","verdict":"author","confidence":85,"reason":"ARM filing, CMTA letter, PUC coalition details"}
+{"c":"C38","verdict":"author","confidence":88,"reason":"Farewell note matching example resignation replies"}
+{"c":"C39","verdict":"author","confidence":85,"reason":"Chamber ESP campaign, direct access, confidential update"}
